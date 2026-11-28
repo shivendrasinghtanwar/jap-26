@@ -87,8 +87,8 @@ const ITEMS = [
     link: 'https://app.nearme.jp/en_us/limo/airport' },
   { cat: 'Rail & transfers', jay: 'yes', kind: 'train', d: 30.4, date: '30 Dec', time: '09:15',
     from: 'Shin-Osaka', to: 'Tokyo', name: 'Nozomi Shinkansen',
-    detail: 'FREE oversized-luggage seats · early-bird −¥2,500 pp · arr ~11:45',
-    platform: 'SmartEX', price: '¥14,720 pp', inr: 17400, by: '30 Nov', rank: 1,
+    detail: 'SmartEX account READY (28 Nov) · window opens Mon 30 Nov 10:00 JST / 06:30 IST — book 2× reserved WITH oversized-baggage area · early-bird −¥2,500 pp · arr ~11:45',
+    platform: 'SmartEX', price: '¥14,720 pp', inr: 17400, by: '30 Nov 06:30 IST', rank: 1,
     link: 'https://smart-ex.jp/en/' },
 
   // ——— Parks & attractions ———
