@@ -1,7 +1,7 @@
 import './flights.css'
 
 /* The flight is TICKETED — booked 24 Nov 2026 on Goibibo (ICICI ····4004),
-   PNR ECPN6Z, ₹1,34,635 for two. The selector app retired the same day. */
+   PNR EC••••, ₹1,34,635 for two. The selector app retired the same day. */
 
 function Pass({ dir, date, from, to, total, legs }) {
   return (
@@ -47,7 +47,7 @@ function Pass({ dir, date, from, to, total, legs }) {
         <dl>
           <div className="fl2-stub-row">
             <dt>PNR</dt>
-            <dd className="fl2-pnr">ECPN6Z</dd>
+            <dd className="fl2-pnr">EC••••</dd>
           </div>
           <div className="fl2-stub-row">
             <dt>Passengers</dt>

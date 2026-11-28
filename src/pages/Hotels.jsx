@@ -241,7 +241,7 @@ const LEGS = [
         name: 'Hotel Forza Kanazawa',
         area: 'Yasue-cho — beside Omicho Market (3 min), 9–10 min walk to Kanazawa Stn',
         score: '9.0', reviews: 'Booking 6,760 · Google 4.5/1,352',
-        price: '₹4,027 all-in', total: 'BOOKED 28 Nov · Agoda #2071512374 · Comfort Double',
+        price: '₹4,027 all-in', total: 'BOOKED 28 Nov · Agoda #••••2374 · Comfort Double',
         chips: [
           ['yes', '✅ BOOKED — Agoda · ₹4,027 · 2 adults · free canc to 11 Dec · charged 9 Dec'],
           ['stn', '🚉 Kanazawa Stn — 9–10-min walk · Omicho Market 3 min'],
@@ -369,7 +369,7 @@ const LEGS = [
         name: 'Comfort Hotel ERA Kyoto Toji',
         area: 'Minami-ku — Kintetsu Toji 1 min, Kyoto Stn a flat 14-min walk (or 1 train stop)',
         score: '9.1', reviews: '5,950 · Google 4.5/735',
-        price: '₹21,697 all-in', total: 'BOOKED 28 Nov · Booking #6164128105 · Queen + breakfast · 3n',
+        price: '₹21,697 all-in', total: 'BOOKED 28 Nov · Booking #••••8105 · Queen + breakfast · 3n',
         chips: [
           ['yes', '✅ BOOKED — Booking.com · ¥37,231 · Queen + breakfast ×2 · free canc to 22 Dec'],
           ['stn', '🚉 Kintetsu Toji — 1-min walk · Kyoto Stn 14-min flat walk'],
@@ -437,7 +437,7 @@ const LEGS = [
         name: 'DEL style Osaka Shin-Umeda by Daiwa Roynet',
         area: 'Fukushima-ku — 10-min walk WEST of Osaka Stn · JR Fukushima (Loop line) 7 min',
         score: '8.4', reviews: 'Booking 4,947 · Rakuten 4.32/2,426 (re-audited 28 Nov)',
-        price: '₹25,350 all-in', total: 'BOOKED 28 Nov · Agoda #2071526610 · Standard Double Non-Smoking',
+        price: '₹25,350 all-in', total: 'BOOKED 28 Nov · Agoda #••••6610 · Standard Double Non-Smoking',
         chips: [
           ['yes', '✅ BOOKED — Agoda · $283.86 · queen 160 cm · free canc to 24 Dec · charged 22 Dec'],
           ['stn', '🚉 Osaka Stn 10-min walk · JR Fukushima 7 min — the USJ-morning station'],
@@ -562,7 +562,7 @@ const LEGS = [
         score: '8.8', reviews: '6,164',
         price: '₹71,647', total: '¥122,945 / 5n · QUEEN 160 cm · booked 28 Nov',
         chips: [
-          ['yes', '✅ BOOKED — Booking.com #6503665430 · free canc to 28 Dec · pay at property'],
+          ['yes', '✅ BOOKED — Booking.com #••••5430 · free canc to 28 Dec · pay at property'],
           ['yes', '✓ 160 cm QUEEN — nothing wider exists these dates'],
           ['yes', '✓ Zero unknowns — same room as nights 1–4 · FIELD TEST 18–22 Dec, rebook by 28 Dec if small'],
           ['stn', '🚉 JR Bakurocho 4 min · Tokyo Stn 1 Sobu-rapid stop'],

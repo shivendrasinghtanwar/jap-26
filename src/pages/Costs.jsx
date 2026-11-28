@@ -12,7 +12,7 @@ const inr = (n) => `₹${n.toLocaleString('en-IN')}`
 const BUDGET = [
   {
     label: 'Flights',
-    basis: 'All-Cathay via HKG, Narita both ways · PNR ECPN6Z · Goibibo 24 Nov',
+    basis: 'All-Cathay via HKG, Narita both ways · PNR EC•••• · Goibibo 24 Nov',
     low: 134635,
     high: 134635,
     actual: 134635,

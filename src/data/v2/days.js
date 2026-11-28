@@ -1,6 +1,6 @@
 // v2 day metadata + research flags (from JAP-26/itinerary-v2-proposal.md).
 // Dates: Fri 18 Dec 2026 → Mon 4 Jan 2027 · 18 days · Tokyo → Fuji → Kanazawa → Kyoto → Osaka → Tokyo.
-// Flights TICKETED 24 Nov 2026 (Cathay, PNR ECPN6Z): into NARITA T2 20:20 on 18 Dec, out of NARITA 14:25 on 4 Jan.
+// Flights TICKETED 24 Nov 2026 (Cathay, PNR EC••••): into NARITA T2 20:20 on 18 Dec, out of NARITA 14:25 on 4 Jan.
 
 export const CITY_COLORS = {
   tokyo: '#c93a2b',        // vermillion
@@ -55,7 +55,7 @@ export const RATINGS = {
 
 // level: 'alert' = can break the day as planned · 'info' = good to know
 export const FLAGS = {
-  1:  [{ level: 'info',  text: 'TICKETED (Cathay, PNR ECPN6Z, ₹1,34,635 for two): CX672 HYD 02:05 → HKG, then CX500 into NARITA T2 at 20:20 on 18 Dec. Economy Light — 1×23 kg checked + 7 kg cabin each. Car pickup ~21:15 after immigration; hotel by ~23:00.' }],
+  1:  [{ level: 'info',  text: 'TICKETED (Cathay, PNR EC••••, ₹1,34,635 for two): CX672 HYD 02:05 → HKG, then CX500 into NARITA T2 at 20:20 on 18 Dec. Economy Light — 1×23 kg checked + 7 kg cabin each. Car pickup ~21:15 after immigration; hotel by ~23:00.' }],
   2:  [{ level: 'info',  text: 'Confirm what’s booked: a stable morning-practice visit or the staged Asakusa sumo show, and the venue. Stables are active on 19 Dec; their break starts ~29 Dec.' }],
   3:  [{ level: 'alert', text: 'Shibuya Sky sunset tickets for 20 Dec drop ~6 Dec 00:00 JST (14-day window) and sell out in minutes — set the alarm. Seiko Museum Ginza opens 10:30 (not 10:00) — reserve the first slot online, free. Dream Square and Bic keep normal Sunday hours; call Bic ahead for the 100-piece Yukiakari.' }],
   4:  [{ level: 'alert', text: 'Dated DisneySea tickets for Mon 21 Dec are on sale NOW and Christmas week sells out — buy today. Monday is far lighter than the weekend, still a Premier Access day (¥1,500–2,500/ride).' }],

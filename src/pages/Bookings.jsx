@@ -35,22 +35,22 @@ const ITEMS = [
     link: 'https://secure.booking.com/mytrips' },
   { cat: 'Hotels', jay: 'no', kind: 'hotel', d: 23.6, date: '23 Dec', time: 'check-in',
     place: 'Kanazawa', name: 'Hotel Forza Kanazawa', sub: 'Comfort Double · 1n · 2 adults',
-    detail: 'CONFIRMED 28 Nov · Agoda #2071512374 · free canc to 11 Dec · card auto-charged 9 Dec · +₹233 city tax at desk',
+    detail: 'CONFIRMED 28 Nov · Agoda #••••2374 · free canc to 11 Dec · card auto-charged 9 Dec · +₹233 city tax at desk',
     platform: 'Agoda', price: '₹4,027', inr: 4027, by: 'BOOKED ✓', rank: 0, done: true,
     link: 'https://www.agoda.com/en-in/account/bookings.html' },
   { cat: 'Hotels', jay: 'no', kind: 'hotel', d: 24.6, date: '24 Dec', time: 'check-in',
     place: 'Toji, Kyoto', name: 'Comfort ERA Kyoto Toji', sub: 'Queen + breakfast ×2 · 3n',
-    detail: 'CONFIRMED 28 Nov · Booking #6164128105 · ¥37,231 · free canc to 22 Dec · requested: high floor WEST + takkyubin hold',
+    detail: 'CONFIRMED 28 Nov · Booking #••••8105 · ¥37,231 · free canc to 22 Dec · requested: high floor WEST + takkyubin hold',
     platform: 'Booking.com', price: '₹21,697', inr: 21697, by: 'BOOKED ✓', rank: 0, done: true,
     link: 'https://secure.booking.com/mytrips' },
   { cat: 'Hotels', jay: 'no', kind: 'hotel', d: 27.6, date: '27 Dec', time: 'check-in',
     place: 'Fukushima-ku, Osaka', name: 'DEL style Shin-Umeda', sub: 'Standard Double Non-Smoking (160 cm) · 3n · 2 adults',
-    detail: 'CONFIRMED 28 Nov · Agoda #2071526610 · USD 283.86 (coupon −₹4.8k) · free canc to 24 Dec · card charged 22 Dec · no housekeeping ≤3n · city tax at desk',
+    detail: 'CONFIRMED 28 Nov · Agoda #••••6610 · USD 283.86 (coupon −₹4.8k) · free canc to 24 Dec · card charged 22 Dec · no housekeeping ≤3n · city tax at desk',
     platform: 'Agoda', price: '₹25,350', inr: 25350, by: 'BOOKED ✓', rank: 0, done: true,
     link: 'https://www.agoda.com/en-in/account/bookings.html', _old: 'https://www.trivago.in/en-IN/lm/del-style-osaka-shin-umeda-by-daiwa-roynet-hotel?search=100-19759854%3Bdr-20261227-20261230%3Brc-1-2' },
   { cat: 'Hotels', jay: 'no', kind: 'hotel', d: 30.6, date: '30 Dec', time: 'check-in',
     place: 'Higashi-Kanda, Tokyo', name: 'Comfort ERA Tokyo Higashi Kanda — NY', sub: 'Queen 160cm · 5n · 2 adults',
-    detail: 'CONFIRMED 28 Nov · Booking #6503665430 · ¥122,945 (~₹71,647) · free canc to 28 Dec · FIELD TEST during leg 1: room feels small → cancel by 28 Dec, rebook cheaper · phone re breakfast 1–3 Jan',
+    detail: 'CONFIRMED 28 Nov · Booking #••••5430 · ¥122,945 (~₹71,647) · free canc to 28 Dec · FIELD TEST during leg 1: room feels small → cancel by 28 Dec, rebook cheaper · phone re breakfast 1–3 Jan',
     platform: 'Booking.com', price: '₹71,647', inr: 71647, by: 'BOOKED ✓', rank: 0, done: true,
     link: 'https://secure.booking.com/mytrips' },
 
@@ -104,9 +104,9 @@ const ITEMS = [
     link: 'https://www.usj.co.jp/web/en/us/tickets' },
   { cat: 'Parks & attractions', jay: 'no', kind: 'ticket', d: 31.4, date: '31 Dec', time: '09:00',
     place: 'Toyosu, Tokyo', name: 'teamLab Planets', sub: '09:00–09:30 entry · 2 adults',
-    detail: 'BOOKED 28 Nov · ¥11,600 · inquiry #90f336b0b02fbb0dfa · QR appears after 00:00 on 31 Dec — bookmark My Ticket URL + keep email · 3 date changes allowed, no refunds',
+    detail: 'BOOKED 28 Nov · ¥11,600 · QR appears after 00:00 on 31 Dec — My Ticket link is in email (kept private) · 3 date changes allowed, no refunds',
     platform: 'official site', price: '¥11,600', inr: 6850, by: 'BOOKED ✓', rank: 0, done: true,
-    link: 'https://teamlabplanets.dmm.com/en/mytickets/90f336b0b02fbb0dfa' },
+    link: 'https://teamlabplanets.dmm.com/en' },
   { cat: 'Parks & attractions', jay: 'no', kind: 'ticket', d: 20.7, date: '20 Dec', time: 'sunset',
     place: 'Shibuya, Tokyo', name: 'Shibuya Sky',
     detail: 'Drops 14 days ahead at 00:00 JST — gone in the hour',
@@ -313,7 +313,7 @@ export default function Bookings() {
         </section>
 
         <p className="bkg-foot">
-          Flights are TICKETED (PNR ECPN6Z) — not on this list. Hotel takkyubin (bags Tokyo → Kyoto,
+          Flights are TICKETED (PNR EC••••) — not on this list. Hotel takkyubin (bags Tokyo → Kyoto,
           ~¥2,500/bag) is paid at the ERA desk on 22 Dec, no pre-booking. ₹ figures are for TWO people
           (approx, ¥1 ≈ ₹0.59) and are for sorting/budget feel — the booking page price wins.
         </p>
