@@ -186,8 +186,6 @@ export default function Timeline({ meta, stops, flags, color, rating, dayCount, 
               <div className="tl-card-top">
                 <span className="tl-icn"><TypeIcon type={s.type} /></span>
                 <span className="tl-title">{s.title}</span>
-                {s.costIncluded === true && <span className="pill pill-in">included</span>}
-                {s.costIncluded === false && <span className="pill pill-ex">not included</span>}
                 <a
                   className="tl-pin"
                   href={gmapsUrl(s.place, s.lat, s.lng)}
