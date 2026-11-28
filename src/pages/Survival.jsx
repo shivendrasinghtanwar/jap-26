@@ -113,6 +113,14 @@ const BANDS = [
       { kind: 'fact', main: '4↓', lab: 'JUST TAP', mean: 'Suica it — works on JR' },
       { kind: 'fact', main: '5↑', lab: 'DAY PASS', mean: '¥1,000/24h · Metro+Toei, NOT JR' },
       { kind: 'app', main: 'GO / Uber', lab: 'TAXI', mean: '¥500–730 base · no tip · auto doors' },
+      {
+        kind: 'app', main: 'LUUP', chips: [{ t: 'E-BIKE + SCOOTER' }], lab: 'STREET WHEELS', mean: '¥50 + ¥15–20/min · EN app, intl cards',
+        back: ['e-scooter: 16+, pass in-app traffic quiz, NO license needed', 'ride on the ROAD, left side — never sidewalks', 'no tandem, no earphones, no bags dangling · helmet optional', 'best in flat Kyoto · skip in Tokyo rush traffic'],
+      },
+      {
+        kind: 'app', main: 'Docomo Bike', lab: 'RED E-BIKES', mean: 'ports everywhere · ¥165/30min',
+        back: ['no quiz, no scooter rules — it’s just a bicycle', 'day pass ~¥1,800', 'bikes follow the same road rules: left side, no sidewalk speeding'],
+      },
       { kind: 'glyph', main: '静', lab: 'SILENT TRAINS', mean: 'manner mode, whispers, no calls' },
       { kind: 'glyph', main: '並', lab: 'PAINTED LINES', mean: 'the door stops exactly there' },
       { kind: 'kana', main: '左 / 右', lab: 'ESCALATOR — IT FLIPS', mean: 'stand LEFT Tokyo · RIGHT Osaka', key: true },
