@@ -93,10 +93,10 @@ const ITEMS = [
 
   // ——— Parks & attractions ———
   { cat: 'Parks & attractions', jay: 'yes', kind: 'ticket', d: 21, date: '21 Dec', time: 'all day',
-    place: 'Maihama, Tokyo', name: 'Tokyo DisneySea', sub: '1-Day Passport ×2 · Mon tier ¥10,900 pp',
-    detail: 'buy on Klook (Indian cards OK, face value), link QR into the TDR app · + Premier Access in-park: Soaring ¥2,500 + Anna&Elsa ¥2,500 + Believe! seat ¥2,500 pp (~¥15k/2)',
-    platform: 'Klook', price: '¥21,800/2', inr: 12862, by: 'NOW · by 7 Dec', rank: 0,
-    link: 'https://www.klook.com/en-IN/search/?query=Tokyo%20DisneySea' },
+    place: 'Maihama, Tokyo', name: 'Tokyo DisneySea', sub: '1-Day Passport ×2',
+    detail: 'BOOKED 28 Nov · Klook #MJN•••• · link QRs into TDR app · ON THE DAY ~08:15 in app: DPA Soaring + Journey (+ Fantasy Springs standby pass) — sells out by ~09:30',
+    platform: 'Klook', price: '₹13,886', inr: 13886, by: 'BOOKED ✓', rank: 0, done: true,
+    link: 'https://www.klook.com/en-IN/bookings' },
   { cat: 'Parks & attractions', jay: 'yes', kind: 'ticket', d: 28, date: '28 Dec', time: 'all day',
     place: 'Osaka', name: 'USJ Studio Pass + EXPRESS 7 "Mine Cart & Selection"', sub: '¥11,900 pp + Express ~¥28–33k pp (peak)',
     detail: 'Express 4 has NO Mario Kart — Express 7 = Mario Kart + Mine-Cart + Yoshi + guaranteed Nintendo World entry · demand pricing RISES while you wait · official store first, Klook fallback',
