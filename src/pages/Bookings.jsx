@@ -201,6 +201,7 @@ export default function Bookings() {
   const [q, setQ] = useState('')
   const [cat, setCat] = useState('all')
   const [scope, setScope] = useState('all') // all | jay | ours
+  const [status, setStatus] = useState('all') // all | booked | open
   const [sort, setSort] = useState('by')
   const [asc, setAsc] = useState(true)
 
@@ -208,6 +209,8 @@ export default function Bookings() {
     let r = ITEMS
     if (cat !== 'all') r = r.filter(i => i.cat === cat)
     if (scope !== 'all') r = r.filter(i => i.jay === scope)
+    if (status === 'booked') r = r.filter(i => i.done)
+    if (status === 'open') r = r.filter(i => !i.done)
     if (q.trim()) {
       const t = q.trim().toLowerCase()
       r = r.filter(i =>
@@ -217,7 +220,7 @@ export default function Bookings() {
     r = [...r].sort(SORTS[sort])
     if (!asc) r.reverse()
     return r
-  }, [q, cat, scope, sort, asc])
+  }, [q, cat, scope, status, sort, asc])
 
   const totalINR = rows.reduce((s, i) => s + i.inr, 0)
   const onSort = (key) => {
@@ -246,13 +249,18 @@ export default function Bookings() {
             <option value="all">All categories</option>
             {CATS.map(c => <option key={c} value={c}>{c}</option>)}
           </select>
+          <select className="bk-select" value={status} onChange={e => setStatus(e.target.value)}>
+            <option value="all">Booked + open</option>
+            <option value="booked">Booked ✓</option>
+            <option value="open">Still to book</option>
+          </select>
           <select className="bk-select" value={scope} onChange={e => setScope(e.target.value)}>
             <option value="all">All</option>
             <option value="yes">Jay quoted ✓</option>
             <option value="no">Not quoted</option>
           </select>
-          {(q || cat !== 'all' || scope !== 'all') && (
-            <button className="bk-clear" onClick={() => { setQ(''); setCat('all'); setScope('all') }}>clear</button>
+          {(q || cat !== 'all' || scope !== 'all' || status !== 'all') && (
+            <button className="bk-clear" onClick={() => { setQ(''); setCat('all'); setScope('all'); setStatus('all') }}>clear</button>
           )}
         </div>
 
