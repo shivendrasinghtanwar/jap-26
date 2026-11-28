@@ -2069,9 +2069,9 @@
       "seq": 1,
       "time": "07:45",
       "title": "Konbini breakfast — pace yourself, big day",
-      "place": "APA Hotel Kanda Ekimae",
-      "lat": 35.69376,
-      "lng": 139.77229,
+      "place": "Comfort Hotel ERA Tokyo Higashi Kanda",
+      "lat": 35.6945,
+      "lng": 139.7797,
       "type": "food",
       "costIncluded": null,
       "notes": "NYE runs till 01:00 — eat, hydrate, layers ready"
@@ -2079,28 +2079,28 @@
     {
       "day": 14,
       "seq": 2,
-      "time": "08:05",
-      "title": "JR Kanda Station",
-      "place": "JR Kanda Station",
-      "lat": 35.69169,
-      "lng": 139.77088,
+      "time": "07:55",
+      "title": "Higashi-Nihombashi Station",
+      "place": "Higashi-Nihombashi Station",
+      "lat": 35.6922,
+      "lng": 139.7837,
       "type": "transit",
       "costIncluded": null,
       "notes": "",
-      "transit": "3-min walk from the hotel to JR Kanda."
+      "transit": "7-min walk from ERA. Toei Asakusa line toward Nishi-Magome/Haneda side."
     },
     {
       "day": 14,
       "seq": 3,
-      "time": "08:20",
-      "title": "Yurakucho Station",
-      "place": "Yurakucho Station",
-      "lat": 35.675,
-      "lng": 139.7632,
+      "time": "08:15",
+      "title": "Shimbashi → YURIKAMOME, front seats",
+      "place": "Shimbashi Station (Yurikamome)",
+      "lat": 35.6633,
+      "lng": 139.7636,
       "type": "transit",
       "costIncluded": null,
-      "notes": "",
-      "transit": "JR Yamanote (toward Tokyo/Shinagawa) 4 stops → Yurakucho, ~8 min, ¥170 pp."
+      "notes": "Tokyo’s first fully DRIVERLESS line (1995). No cab — the two FRONT seats get the full cockpit window. 270° loop climbing onto Rainbow Bridge, then the bay. If the front seats are taken, let one train go — next in minutes.",
+      "transit": "Asakusa line 5 stops → Shimbashi ~13 min ¥180, follow ゆりかもめ signs. Yurikamome to Shin-Toyosu ~31 min ¥390 — the scenic way in."
     },
     {
       "day": 14,
@@ -2114,7 +2114,7 @@
       "costIncluded": false,
       "notes": "BOOK NOW at teamlabplanets.dmm.com — 09:00 slot, ~¥3,800–4,900 pp (dynamic); 31 Dec hours 08:00–20:00; barefoot + knee-deep warm water (shorts/lockers provided). Closes end-2027 — this trip is the window.",
       "blurb": "A body-immersive digital-art museum you walk through barefoot — wading knee-deep through koi-lit water, drifting orchid gardens and mirror-infinity light rooms. Tokyo’s best date museum.",
-      "transit": "Tokyo Metro Yurakucho Line (toward Shin-Kiba) → Toyosu, ~9 min, ¥180 pp; exit 7, then a 10-min waterfront walk (or Yurikamome 1 stop to Shin-Toyosu, 3-min walk)."
+      "transit": "Yurikamome → Shin-Toyosu, station is 1 min from teamLab’s door. Arrive ~08:47 for the 09:00 slot."
     },
     {
       "day": 14,
