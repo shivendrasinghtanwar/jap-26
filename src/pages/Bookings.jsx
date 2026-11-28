@@ -106,7 +106,7 @@ const ITEMS = [
     place: 'Toyosu, Tokyo', name: 'teamLab Planets', sub: '09:00–09:30 entry · 2 adults',
     detail: 'BOOKED 28 Nov · ¥11,600 · inquiry #•••• · QR appears after 00:00 on 31 Dec — bookmark My Ticket URL + keep email · 3 date changes allowed, no refunds',
     platform: 'official site', price: '¥11,600', inr: 6850, by: 'BOOKED ✓', rank: 0, done: true,
-    link: 'https://teamlabplanets.dmm.com/en/mytickets/' },
+    link: 'https://teamlabplanets.dmm.com/en/mytickets/••••' },
   { cat: 'Parks & attractions', jay: 'no', kind: 'ticket', d: 20.7, date: '20 Dec', time: 'sunset',
     place: 'Shibuya, Tokyo', name: 'Shibuya Sky',
     detail: 'Drops 14 days ahead at 00:00 JST — gone in the hour',
