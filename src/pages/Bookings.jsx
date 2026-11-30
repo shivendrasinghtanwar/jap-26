@@ -186,13 +186,11 @@ const NO_BOOKING = [
   'Kenroku-en (¥640) · Osaka Castle (¥600) · Kiyomizu (¥400) · Toji — pay at the gate',
 ]
 
-const JAY_ORD = { yes: 2, other: 1, no: 0 }
 
 const SORTS = {
   d:    (a, b) => a.d - b.d || a.rank - b.rank,
   name: (a, b) => a.name.localeCompare(b.name),
   kind: (a, b) => KINDS[a.kind][1].localeCompare(KINDS[b.kind][1]) || a.d - b.d,
-  jay:  (a, b) => (JAY_ORD[b.jay] ?? 0) - (JAY_ORD[a.jay] ?? 0) || a.rank - b.rank,
   inr:  (a, b) => b.inr - a.inr,
   by:   (a, b) => a.rank - b.rank || a.inr - b.inr,
 }
@@ -200,7 +198,6 @@ const SORTS = {
 export default function Bookings() {
   const [q, setQ] = useState('')
   const [cat, setCat] = useState('all')
-  const [scope, setScope] = useState('all') // all | jay | ours
   const [status, setStatus] = useState('all') // all | booked | open
   const [sort, setSort] = useState('by')
   const [asc, setAsc] = useState(true)
@@ -208,7 +205,6 @@ export default function Bookings() {
   const rows = useMemo(() => {
     let r = ITEMS
     if (cat !== 'all') r = r.filter(i => i.cat === cat)
-    if (scope !== 'all') r = r.filter(i => i.jay === scope)
     if (status === 'booked') r = r.filter(i => i.done)
     if (status === 'open') r = r.filter(i => !i.done)
     if (q.trim()) {
@@ -220,7 +216,7 @@ export default function Bookings() {
     r = [...r].sort(SORTS[sort])
     if (!asc) r.reverse()
     return r
-  }, [q, cat, scope, status, sort, asc])
+  }, [q, cat, status, sort, asc])
 
   const totalINR = rows.reduce((s, i) => s + i.inr, 0)
   const onSort = (key) => {
@@ -254,13 +250,8 @@ export default function Bookings() {
             <option value="booked">Booked ✓</option>
             <option value="open">Still to book</option>
           </select>
-          <select className="bk-select" value={scope} onChange={e => setScope(e.target.value)}>
-            <option value="all">All</option>
-            <option value="yes">Jay quoted ✓</option>
-            <option value="no">Not quoted</option>
-          </select>
-          {(q || cat !== 'all' || scope !== 'all' || status !== 'all') && (
-            <button className="bk-clear" onClick={() => { setQ(''); setCat('all'); setScope('all'); setStatus('all') }}>clear</button>
+          {(q || cat !== 'all' || status !== 'all') && (
+            <button className="bk-clear" onClick={() => { setQ(''); setCat('all'); setStatus('all') }}>clear</button>
           )}
         </div>
 
@@ -271,7 +262,6 @@ export default function Bookings() {
             <button onClick={() => onSort('name')}>Item{arrow('name')}</button>
             <button onClick={() => onSort('kind')}>Type{arrow('kind')}</button>
             <span>Book via</span>
-            <button onClick={() => onSort('jay')}>Jay quote?{arrow('jay')}</button>
             <button onClick={() => onSort('inr')} className="num">Price{arrow('inr')}</button>
             <button onClick={() => onSort('by')}>Book by{arrow('by')}</button>
           </div>
@@ -293,7 +283,6 @@ export default function Bookings() {
               </div>
               <span className={'bk-kind bk-k-' + i.kind}>{KINDS[i.kind][0]} {KINDS[i.kind][1]}</span>
               <a className="bk-plat" href={i.link} target="_blank" rel="noopener">{i.platform} ↗</a>
-              <span className={'bk-badge ' + (i.jay === 'yes' ? 'jay' : 'ours')}>{i.jay === 'yes' ? 'QUOTED ✓' : 'NOT QUOTED'}</span>
               <span className="bk-price num">{i.price}<small>≈ ₹{i.inr.toLocaleString('en-IN')}</small></span>
               <span className={'bk-by' + (i.done ? ' done' : i.rank === 0 ? ' hot' : '')}>{i.by}</span>
             </div>
@@ -305,7 +294,6 @@ export default function Bookings() {
               <div className="bk-main"><b>Total · {rows.length} item{rows.length === 1 ? '' : 's'}</b></div>
               <span className="bk-kind-cell" />
               <span className="bk-plat-cell" />
-              <span className="bk-badge-cell" />
               <span className="bk-price num">≈ ₹{totalINR.toLocaleString('en-IN')}</span>
               <span className="bk-by" />
             </div>
