@@ -264,7 +264,22 @@
 }
 @media (max-width: 420px) {
   .costs-page { gap: 20px; }
-  .cost-table td { padding: 9px 6px; font-size: 0.84rem; }
-  .cost-table .num { font-size: 0.82rem; }
-  .table-wrap { padding: 14px 12px 4px; }
+  .table-wrap { padding: 14px 8px 4px; }
+}
+/* phones: compress so all four columns (incl. Actual) fit without sideways scroll */
+@media (max-width: 480px) {
+  .cost-table th { padding: 4px 3px 8px; font-size: 0.56rem; letter-spacing: 0.04em; }
+  .cost-table td { padding: 8px 3px; font-size: 0.78rem; }
+  .cost-table .num { font-size: 0.72rem; font-weight: 600; }
+  .item-label { font-size: 0.8rem; }
+  .item-basis { font-size: 0.68rem; }
+  .cost-table tfoot .num { font-size: 0.88rem; }
+  .cost-table tfoot .item-label { font-size: 0.9rem; }
+  .inr { font-size: 0.66rem; }
+  .cost-table { table-layout: fixed; width: 100%; }
+  .cost-table th:nth-child(2), .cost-table th:nth-child(3) { width: 62px; }
+  .cost-table th:nth-child(4) { width: 72px; }
+  .cost-table tfoot .num { font-size: 0.8rem; }
+  .cost-table th:first-child, .cost-table td:first-child { padding-left: 0; }
+  .cost-table th:last-child, .cost-table td:last-child { padding-right: 0; }
 }

@@ -237,15 +237,17 @@ export default function Bookings() {
           <input
             className="bk-search"
             type="search"
-            placeholder="Search… (hotel, teamLab, suica, 24 Dec, Eki-net)"
+            id="bk-search"
+            name="bk-search"
+            placeholder="Search bookings…"
             value={q}
             onChange={e => setQ(e.target.value)}
           />
-          <select className="bk-select" value={cat} onChange={e => setCat(e.target.value)}>
+          <select className="bk-select" id="bk-cat" name="bk-cat" value={cat} onChange={e => setCat(e.target.value)}>
             <option value="all">All categories</option>
             {CATS.map(c => <option key={c} value={c}>{c}</option>)}
           </select>
-          <select className="bk-select" value={status} onChange={e => setStatus(e.target.value)}>
+          <select className="bk-select" id="bk-status" name="bk-status" value={status} onChange={e => setStatus(e.target.value)}>
             <option value="all">Booked + open</option>
             <option value="booked">Booked ✓</option>
             <option value="open">Still to book</option>

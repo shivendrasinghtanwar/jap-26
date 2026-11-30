@@ -83,6 +83,11 @@ export default function MapView({ day, stops, vias = [], cities, color, days, ci
           }),
         }).addTo(layer)
       }
+      // phones: fit the whole route with side padding so the easternmost
+      // (Tokyo) city label isn't clipped by the map edge
+      if (elRef.current && elRef.current.clientWidth < 520) {
+        map.fitBounds(L.latLngBounds(pts), { padding: [36, 48] })
+      }
       // light dots for every attraction
       for (const s of stops) {
         if (s.type === 'attraction' || s.type === 'experience') {

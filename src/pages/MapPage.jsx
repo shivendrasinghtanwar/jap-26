@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react'
+import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { V2 } from '../data/bundles.js'
 import DayStrip from '../components/DayStrip.jsx'
 import Timeline from '../components/Timeline.jsx'
@@ -80,6 +80,40 @@ export default function MapPage() {
   const focusMarker = (idx) => setFocus({ kind: 'stop', idx, t: Date.now() })
   const focusVia = (idx) => setFocus({ kind: 'via', idx, t: Date.now() })
 
+  // mobile: draggable map height ("Pokedex" grip between map and timeline)
+  const mainRef = useRef(null)
+  const [mapH, setMapH] = useState(() => {
+    try {
+      const v = parseInt(localStorage.getItem('jap26.maph') || '', 10)
+      return Number.isFinite(v) && v >= 120 && v <= 900 ? v : null
+    } catch { return null }
+  })
+  const onGrip = (e) => {
+    e.preventDefault()
+    const main = mainRef.current
+    if (!main) return
+    const top = main.getBoundingClientRect().top
+    let last = null
+    const move = (ev) => {
+      const y = ev.clientY ?? (ev.touches && ev.touches[0].clientY)
+      if (y == null) return
+      const h = Math.min(Math.max(y - top - 12, 120), window.innerHeight - top - 160)
+      last = h
+      setMapH(h)
+      window.dispatchEvent(new Event('resize')) // Leaflet re-measures its box
+    }
+    const up = () => {
+      window.removeEventListener('pointermove', move)
+      window.removeEventListener('pointerup', up)
+      window.removeEventListener('pointercancel', up)
+      if (last != null) { try { localStorage.setItem('jap26.maph', String(Math.round(last))) } catch { /* private mode */ } }
+      window.dispatchEvent(new Event('resize'))
+    }
+    window.addEventListener('pointermove', move)
+    window.addEventListener('pointerup', up)
+    window.addEventListener('pointercancel', up)
+  }
+
   return (
     <>
       <div className="strip-row" style={{ display: 'flex', alignItems: 'center' }}>
@@ -93,7 +127,7 @@ export default function MapPage() {
           />
         </div>
       </div>
-      <main className="main">
+      <main className="main" ref={mainRef} style={mapH ? { '--maph': mapH + 'px' } : undefined}>
         <section className="pane-left" key={day}>
           {day === 0 ? (
             <Overview
@@ -123,6 +157,9 @@ export default function MapPage() {
             />
           )}
         </section>
+        <div className="map-drag" role="separator" aria-label="Drag to resize the map" onPointerDown={onGrip}>
+          <span />
+        </div>
         <section className="pane-map">
           <MapView
             day={day}
