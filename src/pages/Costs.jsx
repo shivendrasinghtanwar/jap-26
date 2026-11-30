@@ -33,20 +33,36 @@ const BUDGET = [
     high: 38000,
   },
   {
-    label: 'Rail + city transit',
-    basis: 'Hokuriku + Thunderbird + Nozomi point-to-point (no JR Pass), Fuji Excursion, Suica top-ups',
-    low: 72000,
-    high: 82000,
+    label: 'Intercity rail & bus · all 5 legs',
+    basis: 'Nozomi · Fuji Excursion · Kawaguchiko bus · Kagayaki · Tsurugi+Thunderbird — every seat reserved 30 Nov',
+    low: 55000,
+    high: 62000,
+    actual: 47584,
+    done: true,
   },
   {
-    label: 'Theme parks',
-    basis: 'DisneySea ¥21.8k + DPA ~¥15k; USJ ¥23.8k + Express 7 ~¥56–66k; teamLab, Shibuya Sky, Skytree, IMAX (audited 26 Nov, peak tiers)',
+    label: 'City transit · Suica & local fares',
+    basis: 'Suica top-ups, metro/bus days, Fuji Excursion base fares tap through, Kyoto↔Osaka Special Rapid',
+    low: 15000,
+    high: 22000,
+  },
+  {
+    label: 'Theme parks & teamLab',
+    basis: 'DisneySea ₹13,886 + USJ Studio+Express ₹47,396 + teamLab ₹6,850 — all booked 28 Nov',
     low: 80000,
     high: 95000,
+    actual: 68132,
+    done: true,
+  },
+  {
+    label: 'Sky decks & IMAX',
+    basis: 'Shibuya Sky (sale 5 Dec 20:30 IST) · Skytree 1 Jan (~28 Dec) · Doomsday IMAX GT (27–28 Dec)',
+    low: 9500,
+    high: 11000,
   },
   {
     label: 'Experiences & entries',
-    basis: 'Sumo, kimono + tea ceremony, Skytree, Shibuya Sky, boat, temples & castles',
+    basis: 'Kimono ₹5,820 + tea ceremony ₹4,630 BOOKED · still open: sumo, boat, temples & castles',
     low: 38000,
     high: 50000,
   },
@@ -114,7 +130,7 @@ const LINE_ITEMS = [
 const WATCH_OUTS = [
   {
     title: 'Book-now queue',
-    body: 'Tokiwa 24 Dec dinner + teamLab Planets 31 Dec 09:00: NOW. Nozomi via SmartEX: 30 Nov. USJ Studio Pass + EXPRESS 7 (not 4 — no Mario Kart on 4): by 3 Dec, demand-priced. Shibuya Sky: ~6 Dec 00:00 JST. DisneySea via Klook: by ~7 Dec. Doomsday IMAX (30 Dec show): opens 27–28 Dec. Hotels: DONE — all 6 legs booked.',
+    body: 'Tokiwa 24 Dec dinner: NOW — slots draining. Sumo practice 19 Dec: this week. Shibuya Sky: Sat 5 Dec 20:30 IST sharp. Doomsday IMAX (30 Dec show): opens 27–28 Dec. Skytree 1 Jan: ~28 Dec on weather. Hotels, all 5 trains, parks, teamLab, kimono, tea: DONE.',
   },
   {
     title: 'Dynamic park pricing',
@@ -159,12 +175,11 @@ export default function Costs() {
       <section className="notice" aria-label="Budget status">
         <span className="notice-mark" aria-hidden="true">&yen;</span>
         <div>
-          <p className="notice-title">Flights paid &middot; all 17 hotel nights booked (28 Nov) &mdash; rail, parks &amp; tables remain</p>
+          <p className="notice-title">Flights &middot; hotels &middot; all 5 trains &middot; parks &middot; kimono + tea &mdash; booked. Tables &amp; small tickets remain</p>
           <p>
             We dropped the agency package (quoted ~&#8377;11L) and self-book at
-            market rates. Flights + hotels are now locked at{' '}
-            <strong>&#8377;3.39L</strong> &mdash; same itinerary, roughly{' '}
-            <strong>half the price</strong>.
+            market rates. <strong>&#8377;4.65L</strong> of the trip is locked
+            &mdash; same itinerary, roughly <strong>half the price</strong>.
           </p>
         </div>
       </section>
