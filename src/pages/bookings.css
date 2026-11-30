@@ -46,7 +46,6 @@
     minmax(130px, 2.6fr)  /* item         */
     minmax(74px, 0.85fr)  /* type chip    */
     minmax(80px, 0.9fr)   /* book via     */
-    minmax(86px, 0.9fr)   /* jay quote    */
     minmax(82px, 0.9fr)   /* price        */
     minmax(70px, 0.8fr);  /* book by      */
   gap: 9px; align-items: center;
@@ -111,15 +110,6 @@
 }
 .bk-plat:hover { background: #c93a2b; }
 
-/* col 6 — Jay-quote badge */
-.bk-badge {
-  font: 800 0.54rem/1.3 var(--sans, sans-serif);
-  letter-spacing: 0.08em; text-transform: uppercase;
-  padding: 4px 7px; border-radius: 9px; text-align: center;
-}
-.bk-badge.jay  { background: #efe7d6; color: #7a5c17; border: 1px solid #e2d4b4; }
-.bk-badge.ours { background: #e7f0eb; color: #2d5c48; border: 1px solid #cfe0d6; }
-
 /* col 7 — price */
 .bk-price { font-weight: 700; white-space: nowrap; }
 .bk-price.num { text-align: right; }
@@ -170,11 +160,10 @@
   .bk-by { margin-left: auto; }
   .bkt-total .bk-when, .bkt-total .bk-route,
   .bkt-total .bk-kind-cell, .bkt-total .bk-plat-cell,
-  .bkt-total .bk-badge-cell, .bkt-total .bk-by { display: none; }
+  .bkt-total .bk-by { display: none; }
   .bkt-total .bk-main { flex: 1 1 auto; order: 0; }
   .bkt-total .bk-price { margin-left: auto; }
 }
-.bk-badge.oth { background: #f6ecd4; color: #8a5a00; border: 1px solid #ecdcb4; }
 
 /* booked rows */
 .bkt-row.is-done { background: #f3f8f3; border-color: #cfe0d6; }
