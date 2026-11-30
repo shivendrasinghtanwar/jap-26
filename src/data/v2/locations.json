@@ -556,7 +556,7 @@
     {
       "day": 5,
       "seq": 3,
-      "time": "09:00",
+      "time": "09:30",
       "title": "JR Asakusabashi Station",
       "place": "JR Asakusabashi Station",
       "lat": 35.69858,
@@ -569,21 +569,21 @@
     {
       "day": 5,
       "seq": 4,
-      "time": "09:00",
+      "time": "10:00",
       "title": "Shinjuku Station — limited-express platforms",
       "place": "Shinjuku Station",
       "lat": 35.6896,
       "lng": 139.7006,
       "type": "transit",
       "costIncluded": null,
-      "notes": "the Fuji Excursion (reserved, ~¥4,130 pp) leaves from here — direct to Shimoyoshida",
+      "notes": "BOOKED: Fuji Excursion 15, dep 10:30, Car 1 seats 12A+12B (¥3,240/2 ticketless — tap Suica at the gate, base fare from balance). Platform signs: 特急 Fuji Excursion.",
       "blurb": "Arakurayama Sengen Park is a hillside shrine park in Fujiyoshida whose pagoda-and-Mt.-Fuji panorama is one of Japan's most famous postcard views.",
       "transit": "Chuo-Sobu Local (yellow) direct to Shinjuku, ~25 min, ¥230 pp; inside Shinjuku follow the limited-express signs to the Fuji Excursion platforms, ~8 min."
     },
     {
       "day": 5,
       "seq": 5,
-      "time": "11:00",
+      "time": "12:15",
       "title": "Chureito Pagoda, Mt. Fuji views",
       "place": "Chureito Pagoda",
       "lat": 35.5016,
@@ -592,25 +592,25 @@
       "costIncluded": null,
       "notes": "approximate — pagoda sits ~400 steps uphill within Arakurayama Sengen Park",
       "blurb": "The Chureito Pagoda is a five-storey vermilion pagoda whose terrace frames Mt. Fuji in Japan's classic postcard composition, reached by a climb of about 400 steps.",
-      "transit": "Fuji Excursion (reserved) Shinjuku → Shimoyoshida direct, ~1h55m; off at Shimoyoshida — one small exit, follow the Chureito Pagoda signs: 15-min gentle uphill through town, then the 398 steps to the pagoda deck — Fuji behind you the whole climb."
+      "transit": "Fuji Excursion 15 (booked, Car 1 seats 12A/12B) Shinjuku 10:30 → Shimoyoshida 12:11; one small exit, follow the Chureito Pagoda signs: 15-min gentle uphill through town, then the 398 steps to the pagoda."
     },
     {
       "day": 5,
       "seq": 6,
-      "time": "13:00",
+      "time": "13:40",
       "title": "Shimoyoshida Station (Fujikyu)",
       "place": "Shimoyoshida Station (Fujikyu)",
       "lat": 35.4925,
       "lng": 138.7989,
       "type": "transit",
       "costIncluded": null,
-      "notes": "",
+      "notes": "Fujikyu locals to Kawaguchiko run roughly HOURLY — target the 13:52 (next is 14:39). Miss it and you lose ~50 min.",
       "transit": "Back down from the pagoda — 398 steps + 12-min downhill to Shimoyoshida Stn."
     },
     {
       "day": 5,
       "seq": 7,
-      "time": "13:00",
+      "time": "14:10",
       "title": "Kawaguchiko Station",
       "place": "Kawaguchiko Station",
       "lat": 35.4983,
@@ -623,7 +623,7 @@
     {
       "day": 5,
       "seq": 8,
-      "time": "14:00",
+      "time": "14:30",
       "title": "Lake Kawaguchi sightseeing boat experience",
       "place": "Lake Kawaguchi sightseeing boat pier",
       "lat": 35.5108,
@@ -689,34 +689,34 @@
     {
       "day": 6,
       "seq": 4,
-      "time": "09:15",
+      "time": "08:15",
       "title": "Kawaguchiko Station — shuttle drop",
       "place": "Kawaguchiko Station",
       "lat": 35.4983,
       "lng": 138.7648,
       "type": "transit",
       "costIncluded": true,
-      "notes": "",
-      "transit": "Free Mizno shuttle to the station — every 30 min, 08:00–11:00, no reservation needed (or ~¥1,500 taxi)."
+      "notes": "BOOKED: Fujikyu highway bus 1312, 08:40 → Busta Shinjuku 10:25 (Klook QR, ₹2,442/2). No morning train exists — first Fuji Excursion back is 14:08.",
+      "transit": "Free Mizno shuttle to the station — take the 08:00 run (every 30 min from 08:00; or ~¥1,500 taxi). Bus 1312 to Shinjuku leaves 08:40 from the highway-bus stops in front of the station."
     },
     {
       "day": 6,
       "seq": 5,
-      "time": "09:30",
+      "time": "11:00",
       "title": "Tokyo Station — Hokuriku Shinkansen gates",
       "place": "Tokyo Station",
       "lat": 35.6812,
       "lng": 139.7671,
       "type": "transit",
       "costIncluded": true,
-      "notes": "change here for the ~12:20 Kagayaki to Kanazawa",
+      "notes": "BOOKED: Kagayaki 531, dep 11:48, Car 3 seats 9D+9E (¥28,400/2 e-ticket — link both Suica numbers in Eki-net before today, gates open on IC tap). Ekiben run before boarding.",
       "blurb": "Kawaguchiko Station is the gateway terminus of the Fuji Five Lakes region, linked to Tokyo by the direct Fuji Excursion limited express and highway buses.",
-      "transit": "Fuji Excursion (reserved) Kawaguchiko → Shinjuku, ~1h55m, ¥4,130 pp; stay inside the JR gates, cross to the Chuo Rapid platform (~5 min) → Tokyo Stn, 14 min, ¥210; then follow the blue Hokuriku Shinkansen signs ~10 min to the gates."
+      "transit": "Highway bus 1312 (booked) Kawaguchiko Stn 08:40 → Busta Shinjuku 10:25; escalator down into JR Shinjuku, Chuo Rapid → Tokyo Stn, 14 min, ¥210 (Suica); follow the blue Hokuriku Shinkansen signs ~10 min to the gates."
     },
     {
       "day": 6,
       "seq": 6,
-      "time": "14:50",
+      "time": "14:22",
       "title": "Kanazawa Station — arrival",
       "place": "Kanazawa Station",
       "lat": 36.578,
@@ -725,7 +725,7 @@
       "costIncluded": true,
       "notes": "take the EAST (Kenrokuen) exit — under the wooden Tsuzumi-mon drum gate",
       "blurb": "Kanazawa Station's Tsuzumi-mon gate, shaped like two hand-drums, is routinely ranked among the world's most beautiful station entrances.",
-      "transit": "Kagayaki Shinkansen (all reserved) Tokyo → Kanazawa, 2h28m · ¥14,380 pp (Eki-net Tokudane early-bird cuts up to 30%; luggage racks at car ends, no oversized rule); arrive ~14:50 at Kanazawa Station."
+      "transit": "Kagayaki 531 (booked, Car 3 seats 9D/9E) Tokyo 11:48 → Kanazawa 14:22 — Mt Asama near Karuizawa then full snow country; luggage overhead, no oversized rule."
     },
     {
       "day": 6,
@@ -1918,7 +1918,7 @@
     {
       "day": 13,
       "seq": 2,
-      "time": "09:15",
+      "time": "08:45",
       "title": "Osaka Station",
       "place": "Osaka Station",
       "lat": 34.7025,
@@ -1931,7 +1931,7 @@
     {
       "day": 13,
       "seq": 3,
-      "time": "09:15",
+      "time": "09:00",
       "title": "Shin-Osaka Station — Shinkansen gates",
       "place": "Shin-Osaka Station",
       "lat": 34.7335,
@@ -1944,7 +1944,7 @@
     {
       "day": 13,
       "seq": 4,
-      "time": "09:15",
+      "time": "09:30",
       "title": "Tokyo Station — off the Nozomi",
       "place": "Tokyo Station",
       "lat": 35.6812,
@@ -1953,7 +1953,7 @@
       "costIncluded": true,
       "notes": "follow the Sobu Rapid (Yokosuka/Sobu) signs DOWN — deep platforms, ~10 min inside the station",
       "blurb": "The Tokaido Shinkansen, opened in 1964, is the world's first high-speed railway, whisking passengers between Osaka and Tokyo in about two and a half hours.",
-      "transit": "Nozomi Shinkansen (reserved + the free oversized-luggage seats) → Tokyo, 2h27m · ¥14,720 pp (≈ ₹8,700); SmartEX early-bird saves ~¥2,500 pp — books 30 Nov."
+      "transit": "NOZOMI 342 (booked, Car 1 seats 11D/11E — E is the Mt Fuji window ~75 min in) Shin-Osaka 09:30 → Tokyo 11:57 · ¥29,840/2 on SmartEX Res #2000, QR-Ticket in email; big bags went takkyubin from Osaka yesterday."
     },
     {
       "day": 13,
