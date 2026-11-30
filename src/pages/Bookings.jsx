@@ -85,10 +85,10 @@ const ITEMS = [
     detail: 'Shared shuttle = the smart pick by day · door-to-door',
     platform: 'NearMe', price: '¥13–27k', inr: 15500, by: 'NOW', rank: 0,
     link: 'https://app.nearme.jp/en_us/limo/airport' },
-  { cat: 'Rail & transfers', jay: 'yes', kind: 'train', d: 30.4, date: '30 Dec', time: '09:15',
-    from: 'Shin-Osaka', to: 'Tokyo', name: 'Nozomi Shinkansen',
-    detail: 'SmartEX account READY (28 Nov) · window opens Mon 30 Nov 10:00 JST / 06:30 IST — book 2× reserved WITH oversized-baggage area · early-bird −¥2,500 pp · arr ~11:45',
-    platform: 'SmartEX', price: '¥14,720 pp', inr: 17400, by: '30 Nov 06:30 IST', rank: 1,
+  { cat: 'Rail & transfers', jay: 'yes', kind: 'train', d: 30.4, date: '30 Dec', time: '09:30',
+    from: 'Shin-Osaka', to: 'Tokyo', name: 'Nozomi 342 Shinkansen',
+    detail: 'BOOKED 30 Nov · SmartEX Res #2000 · Car 1, seats 11-D + 11-E (E = Mt Fuji window) · arr 11:57 · QR-Ticket in email / My Trips · big bags go takkyubin from Osaka 29 Dec (~¥5,800) · free changes till departure',
+    platform: 'SmartEX', price: '¥29,840 · ₹17,600', inr: 17600, by: 'BOOKED ✓', rank: 1, done: true,
     link: 'https://smart-ex.jp/en/' },
 
   // ——— Parks & attractions ———
