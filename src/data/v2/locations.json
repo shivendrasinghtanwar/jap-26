@@ -650,7 +650,7 @@
   {
    "day": 6,
    "seq": 1,
-   "time": "07:00",
+   "time": "06:45",
    "title": "Breakfast",
    "place": "Mizno Hotel (Kawaguchiko)",
    "lat": 35.5117,
@@ -662,7 +662,7 @@
   {
    "day": 6,
    "seq": 2,
-   "time": "07:45",
+   "time": "07:15",
    "title": "Oishi Park — sunrise Fuji light",
    "place": "Oishi Park",
    "lat": 35.525,
@@ -676,14 +676,14 @@
   {
    "day": 6,
    "seq": 3,
-   "time": "08:45",
+   "time": "07:50",
    "title": "Hotel check-out",
    "place": "Mizno Hotel (Kawaguchiko)",
    "lat": 35.5117,
    "lng": 138.7756,
    "type": "hotel",
    "costIncluded": null,
-   "notes": "Mizno Hotel — every room faces Fuji over the lake; private rooftop onsen for two; the anniversary night",
+   "notes": "Mizno Hotel — every room faces Fuji over the lake; private rooftop onsen for two; the anniversary night · Tight but clean: back from Oishi by ~07:45, grab bags, out by 07:55 for the 08:00 shuttle.",
    "transit": "Same taxi back from Oishi Park — ask the driver to wait (10 min each way, ~¥3,500 round trip) or have Mizno's desk book the return the night before."
   },
   {
