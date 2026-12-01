@@ -1,5 +1,52 @@
 import React from 'react'
 import { TypeIcon, AlertIcon, InfoIcon, PinIcon } from './icons.jsx'
+import EATS from '../data/v2/eats.json'
+
+// "HH:MM" → sortable minutes; hours < 4 are past-midnight (D14 NYE) → +24 h
+function tmin(t) {
+  const [h, m] = (t || '0:0').split(':').map(Number)
+  return (h < 4 ? h + 24 : h) * 60 + m
+}
+
+// Red eat/coffee cards for this day, grouped by which stop they render AFTER:
+// an eat lands after the last stop whose time <= its own.
+function eatsAfterStop(day, stops) {
+  const eats = (EATS[String(day)] || []).slice().sort((a, b) => tmin(a.time) - tmin(b.time))
+  const byIdx = {}
+  for (const e of eats) {
+    let idx = -1
+    for (let i = 0; i < stops.length; i++) if (tmin(stops[i].time) <= tmin(e.time)) idx = i
+    ;(byIdx[idx] = byIdx[idx] || []).push(e)
+  }
+  return byIdx
+}
+
+function EatCard({ e }) {
+  const coffee = e.kind === 'coffee'
+  return (
+    <li className={'tl-row tl-row-eat' + (coffee ? ' tl-row-coffee' : '')}>
+      <span className="tl-time">{e.time}</span>
+      <span className="tl-dot tl-dot-eat" aria-hidden="true" />
+      <div className="tl-card tl-card-eat">
+        <div className="tl-card-top">
+          <span className="tl-eat-chip">{coffee ? '☕ ' : '🍽 '}{e.label}</span>
+          <span className="tl-title">{e.title}</span>
+          <a
+            className="tl-pin"
+            href={gmapsUrl(e.place)}
+            target="_blank"
+            rel="noopener"
+            aria-label="Open in Google Maps"
+            onClick={(ev) => ev.stopPropagation()}
+          >
+            <PinIcon />
+          </a>
+        </div>
+        <p className="tl-eat-text">{e.text}</p>
+      </div>
+    </li>
+  )
+}
 
 // Prefer a place-name search when the stop has a distinctive place; fall back to coords.
 export function gmapsUrl(place, lat, lng) {
@@ -88,6 +135,7 @@ function DayMeters({ rating }) {
 
 export default function Timeline({ meta, stops, flags, color, rating, dayCount, seqToMarker = {}, seqToVia = {}, focusIdx = null, onFocusStop, onFocusVia, onPrev, onNext }) {
   const listRef = React.useRef(null)
+  const eatsByIdx = React.useMemo(() => eatsAfterStop(meta.day, stops), [meta.day, stops])
 
   // when a map marker is clicked, bring its first timeline row into view
   React.useEffect(() => {
@@ -121,6 +169,7 @@ export default function Timeline({ meta, stops, flags, color, rating, dayCount, 
       ))}
 
       <ol className="tl-list" style={{ '--c': color }} ref={listRef}>
+        {(eatsByIdx[-1] || []).map((e, i) => <EatCard key={'e-pre-' + i} e={e} />)}
         {stops.map((s, si) => {
           const mkr = seqToMarker[s.seq]
           const prev = stops[si - 1]
@@ -202,6 +251,7 @@ export default function Timeline({ meta, stops, flags, color, rating, dayCount, 
               {s.notes && <p className="tl-note">{s.notes}</p>}
             </div>
           </li>
+          {(eatsByIdx[si] || []).map((e, i) => <EatCard key={'e-' + si + '-' + i} e={e} />)}
           </React.Fragment>
           )
         })}

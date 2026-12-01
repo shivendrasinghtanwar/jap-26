@@ -485,3 +485,32 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 }
 .tl-transit-body b { color: #2d5c48; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; }
 .tl-transit-icn { flex: none; font-size: 0.9rem; line-height: 1.4; }
+
+/* ── red "places to eat" cards ─────────────────────────────── */
+.tl-row-eat { cursor: default; }
+.tl-dot-eat {
+  background: #fdf0ed;
+  box-shadow: 0 0 0 1.5px #b5231f;
+}
+.tl-card-eat {
+  background: #fdf1ee;
+  border: 1px solid #ecc5b8;
+  border-left: 3px solid #b5231f;
+}
+.tl-row-eat:hover .tl-card-eat { border-color: #ecc5b8; border-left-color: #b5231f; }
+.tl-eat-chip {
+  font: 700 0.6rem var(--sans);
+  letter-spacing: 0.08em;
+  color: #fff;
+  background: #b5231f;
+  border-radius: 99px;
+  padding: 2.5px 9px;
+  white-space: nowrap;
+}
+.tl-row-coffee .tl-eat-chip { background: #6f4123; }
+.tl-row-coffee .tl-card-eat { border-left-color: #6f4123; }
+.tl-row-coffee .tl-dot-eat { box-shadow: 0 0 0 1.5px #6f4123; }
+.tl-card-eat .tl-title { color: #7c2d1c; }
+.tl-row-coffee .tl-card-eat .tl-title { color: #4c2d16; }
+.tl-eat-text { font-size: 0.76rem; line-height: 1.5; color: #6d4a3a; margin-top: 4px; }
+.tl-card-eat .tl-pin { color: #b5231f; }
