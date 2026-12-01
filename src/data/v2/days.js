@@ -50,7 +50,7 @@ export const RATINGS = {
   15: { score: 8, word: 'First day of 2027', note: 'Hatsumode at Meiji Jingu ~15:00 through the forest approach; Skytree for the first night view.', cost: [11000, 18000], costNote: 'meals + Skytree ¥6,200' },
   16: { score: 8, word: 'Once-a-year doors', note: 'The palace’s inner grounds open and the Imperial family appears on the balcony; free afternoon to recover before the farewell dinner.', cost: [5000, 11000],  costNote: 'meals' },
   17: { score: 8, word: 'Bought back',      note: 'The bonus day the 4-Jan flight bought — Harajuku morning for the Converse flagship (Made-in-Japan · Addict lines), Cat Street lunch, then the Ginza Line straight to the NY sales. Nothing to haul — you fly tomorrow at 14:25.', cost: [10000, 30000], costNote: 'meals + sneakers (¥7–18k a pair); fukubukuro separate' },
-  18: { score: 7, word: 'Fly home',        note: 'Relaxed exit: breakfast, 10:00 checkout, car at 10:30, Narita T2 by noon — customs tax refund with the watches in hand before the 14:25 CX departure; Hyderabad 00:50.', cost: [2000, 4000],   costNote: 'breakfast + airport lunch' },
+  18: { score: 7, word: 'Fly home',        note: 'Relaxed exit: breakfast, 10:00 checkout, car at 10:15, Narita T2 by noon — customs tax refund with the watches in hand before the 14:25 CX departure; Hyderabad 00:50.', cost: [2000, 4000],   costNote: 'breakfast + airport lunch' },
 }
 
 // level: 'alert' = can break the day as planned · 'info' = good to know
@@ -70,12 +70,12 @@ export const FLAGS = {
   11: [{ level: 'info',  text: 'BUY BY ~3 DEC: Studio Pass ¥11,900 pp + EXPRESS 7 “Mine Cart & Selection” (~¥28–33k pp peak) — Express 4 has NO Mario Kart. Demand pricing rises while you wait; NY-week Express sells out. Gates: be there 07:00 — USJ opens 15–45 min before the posted time.' }],
   12: [{ level: 'info',  text: '29 Dec is Kuromon Ichiba’s year-end peak — arrive hungry. (Jan 1–2 it’s shut; your date is the good one.)' }],
   13: [{ level: 'alert', text: 'Two bookings: 09:15 Nozomi opens 30 Nov (SmartEX). Doomsday IMAX GT for THIS evening (~16:30, 字幕) — window opens ~27–28 Dec 00:00 JST at Grand Cinema Sunshine.' }],
-  14: [{ level: 'alert', text: 'teamLab Planets 31 Dec 09:00 — book NOW at teamlabplanets.dmm.com (08:00 slot = the backup lever). IMAX moved to 30 Dec; the afternoon is deliberately EMPTY.' }],
+  14: [{ level: 'alert', text: 'teamLab Planets 31 Dec 09:00 BOOKED — QR appears after 00:00 on 31 Dec; screenshot it on hotel Wi-Fi before leaving. IMAX moved to 30 Dec; the afternoon is deliberately EMPTY.' }],
   15: [{ level: 'info',  text: 'Meiji Jingu stays open all night for hatsumode; mid-afternoon ≈ 1.5–2 h queue through the forest. Skytree open to 22:00 on Jan 1–2 (¥3,100 advance).' }],
   16: [{ level: 'info',  text: 'Ippan Sanga: arrive Nijubashi Main Gate ~08:15; 2026 pattern was entry 09:30–14:10 with balcony appearances ~10:10/11:00/11:50 — the 2027 notice lands late Dec. The palace is the headline; afternoon is deliberately free (the Ginza NY-sale stroll moved to Day 17) — you’ll have stood in crowds for ~4 hours.' }],
   17: [
     { level: 'alert', text: 'Book the Tokyo hotel through the night of 3 Jan (checkout 4 Jan) — the flight home is 14:25 from NARITA on Mon 4 Jan.' },
     { level: 'info',  text: 'Day-trip placeholder: decide Kamakura vs Nikko (or skip) by ~20 Dec and book a Klook from/to-Tokyo tour. 3 Jan = U-turn rush; pack-tonight rule stands.' },
   ],
-  18: [{ level: 'info',  text: 'Tax-free refunds are claimed at customs WITH the goods — watches, boxes and receipts in hand before check-in. Leave the hotel by 10:30; Narita T2 check-in closes ~13:25 for the 14:25 CX527.' }],
+  18: [{ level: 'info',  text: 'Tax-free refunds are claimed at customs WITH the goods — watches, boxes and receipts in hand before check-in. Car pickup 10:15; Narita T2 check-in closes ~13:25 for the 14:25 CX527.' }],
 }
