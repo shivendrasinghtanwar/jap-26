@@ -1,86 +1,447 @@
 {
   "_comment": "Red 'places to eat' layer. kind: meal|coffee. Injected into Timeline by time; never map markers. Chain cheat-sheet (IG chart): Saint Marc ¥390 < Doutor ¥500 < Veloce ¥550 < Excelsior ¥550 < Komeda ¥680 incl. free morning toast till 11:00 (the ace) < Tully's ¥700 (skip).",
   "1": [
-    { "time": "23:00", "kind": "meal", "label": "LATE BITE", "title": "Landing-night fuel", "place": "FamilyMart Higashi Kanda", "text": "Konbini run by ERA: onigiri, egg sando, Pocari. If genuinely hungry, Hidakaya and Yoshinoya around Akihabara run 24 h. Eat light — jet-lag sleep wins tonight." }
+    {
+      "time": "23:00",
+      "kind": "meal",
+      "label": "LATE BITE",
+      "title": "Landing-night fuel",
+      "place": "FamilyMart Higashi Kanda",
+      "text": "Konbini run by ERA: onigiri, egg sando, Pocari. If genuinely hungry, Hidakaya and Yoshinoya around Akihabara run 24 h. Eat light — jet-lag sleep wins tonight."
+    }
   ],
   "2": [
-    { "time": "07:00", "kind": "meal", "label": "BREAKFAST", "title": "Pre-sumo quick fuel", "place": "Doutor Higashi-Nihombashi", "text": "Doutor morning set (~¥500, chart-approved underrated) or konbini. Keep it fast — sumo at 08:30. The good coffee comes in Asakusa after." },
-    { "time": "12:35", "kind": "meal", "label": "LUNCH", "title": "Asakusa classics on Nakamise", "place": "Daikokuya Tempura Asakusa", "text": "Daikokuya (1887) black-sauce tendon · Sometaro DIY okonomiyaki · Kagetsudo jumbo melonpan warm from the oven for the walk. All within 5 min of Senso-ji." },
-    { "time": "13:30", "kind": "coffee", "label": "COFFEE", "title": "Fuglen Asakusa ☕", "place": "Fuglen Asakusa", "text": "Oslo's cult roaster in a 2-floor timber house, 8 min from Senso-ji — one of Tokyo's best light-roast pour-overs. Aeropress world-champ lineage. The vintage Norwegian furniture is all for sale." },
-    { "time": "18:30", "kind": "meal", "label": "DINNER", "title": "Soba night near the hotel", "place": "Kanda Matsuya", "text": "Kanda is Tokyo's old soba heartland: Kanda Matsuya (1884, hand-cut, closes ~20:00) or Yabu Soba (1880, rebuilt after fire, gorgeous). Both ~15 min walk from ERA. Else: Akihabara's under-track izakaya lanes." }
+    {
+      "time": "07:00",
+      "kind": "meal",
+      "label": "BREAKFAST",
+      "title": "Pre-sumo quick fuel",
+      "place": "Doutor Higashi-Nihombashi",
+      "text": "Doutor morning set (~¥500, chart-approved underrated) or konbini. Keep it fast — sumo at 08:30. The good coffee comes in Asakusa after."
+    },
+    {
+      "time": "12:35",
+      "kind": "meal",
+      "label": "LUNCH",
+      "title": "Asakusa classics on Nakamise",
+      "place": "Daikokuya Tempura Asakusa",
+      "text": "Daikokuya (1887) black-sauce tendon · Sometaro DIY okonomiyaki · Kagetsudo jumbo melonpan warm from the oven for the walk. All within 5 min of Senso-ji. 🌱 HER: Marugoto Vegan Dining Asakusa — all-vegan sushi/tempura, Skytree view (book on TableCheck; closed Mon, Sat fine)."
+    },
+    {
+      "time": "13:30",
+      "kind": "coffee",
+      "label": "COFFEE",
+      "title": "Fuglen Asakusa ☕",
+      "place": "Fuglen Asakusa",
+      "text": "Oslo's cult roaster in a 2-floor timber house, 8 min from Senso-ji — one of Tokyo's best light-roast pour-overs. Aeropress world-champ lineage. The vintage Norwegian furniture is all for sale."
+    },
+    {
+      "time": "18:30",
+      "kind": "meal",
+      "label": "DINNER",
+      "title": "Soba night near the hotel",
+      "place": "Kanda Matsuya",
+      "text": "Kanda is Tokyo's old soba heartland: Kanda Matsuya (1884, hand-cut, closes ~20:00) or Yabu Soba (1880, rebuilt after fire, gorgeous). Both ~15 min walk from ERA. Else: Akihabara's under-track izakaya lanes. 🌱 soba tsuyu contains fish dashi — her zero-risk dinner: CoCo Ichibanya vegetarian curry (vegan roux, labeled) in Akihabara."
+    }
   ],
   "3": [
-    { "time": "08:30", "kind": "meal", "label": "BREAKFAST", "title": "Shokupan before the watches", "place": "Centre The Bakery Ginza", "text": "Centre The Bakery (from 09:00) — Japan's cult shokupan, order the toast set with 3 breads + jams. Queue forms early; fallback Saint Marc ¥390 set (the chart's best-value ace) near the station." },
-    { "time": "12:20", "kind": "coffee", "label": "COFFEE", "title": "Café de l'Ambre ☕ since 1948", "place": "Cafe de l'Ambre Ginza", "text": "Coffee-only kissaten, same copper kettles for 75+ years, beans aged up to a decade. Order the Blanc & Noir (flash-chilled, over sugared condensed milk). 6 min from Seiko Dream Square — the single most worthwhile coffee detour in Ginza." },
-    { "time": "17:40", "kind": "coffee", "label": "COFFEE", "title": "Chatei Hatou ☕ — Shibuya's slow room", "place": "Chatei Hatou Shibuya", "text": "The kissaten that inspired Blue Bottle's founder: theatrical 10-minute pour-overs into antique porcelain, chiffon cake. 7 min from Shibuya Sky exit — perfect gap-filler before dinner." },
-    { "time": "18:30", "kind": "meal", "label": "DINNER", "title": "Shibuya dinner picks", "place": "Uobei Shibuya Dogenzaka", "text": "Uobei — sushi fired at you on bullet-train rails (¥110+/plate, peak fun) · Ichiran flagship for solo-booth tonkotsu · Shibuya Yokocho alley stalls if you want noise and highballs." }
+    {
+      "time": "08:30",
+      "kind": "meal",
+      "label": "BREAKFAST",
+      "title": "Shokupan before the watches",
+      "place": "Centre The Bakery Ginza",
+      "text": "Centre The Bakery (from 09:00) — Japan's cult shokupan, order the toast set with 3 breads + jams. Queue forms early; fallback Saint Marc ¥390 set (the chart's best-value ace) near the station."
+    },
+    {
+      "time": "12:20",
+      "kind": "coffee",
+      "label": "COFFEE",
+      "title": "Café de l'Ambre ☕ since 1948",
+      "place": "Cafe de l'Ambre Ginza",
+      "text": "Coffee-only kissaten, same copper kettles for 75+ years, beans aged up to a decade. Order the Blanc & Noir (flash-chilled, over sugared condensed milk). 6 min from Seiko Dream Square — the single most worthwhile coffee detour in Ginza."
+    },
+    {
+      "time": "17:40",
+      "kind": "coffee",
+      "label": "COFFEE",
+      "title": "Chatei Hatou ☕ — Shibuya's slow room",
+      "place": "Chatei Hatou Shibuya",
+      "text": "The kissaten that inspired Blue Bottle's founder: theatrical 10-minute pour-overs into antique porcelain, chiffon cake. 7 min from Shibuya Sky exit — perfect gap-filler before dinner."
+    },
+    {
+      "time": "18:30",
+      "kind": "meal",
+      "label": "DINNER",
+      "title": "Shibuya dinner picks",
+      "place": "Uobei Shibuya Dogenzaka",
+      "text": "Uobei — sushi fired at you on bullet-train rails (¥110+/plate, peak fun) · Ichiran flagship for solo-booth tonkotsu · Shibuya Yokocho alley stalls if you want noise and highballs. 🌱 HER: same Parco B1 'Chaos Kitchen' floor — Izakaya Masaka (ALL-vegan, famous soy karaage fried 'chicken') + Jikasei Mensho's labeled vegan tantanmen. Best split in Tokyo: she orders Masaka, you raid the floor."
+    }
   ],
   "4": [
-    { "time": "06:00", "kind": "meal", "label": "PARK DAY", "title": "DisneySea food strategy", "place": "Tokyo DisneySea", "text": "Konbini onigiri at Bakurocho before the train. In-park musts: gyoza sausage bun (Refreshment Station), Cassata ice sandwich, popcorn flavor-hunting. Dinner on exit: Ikspiari mall floors by Maihama, or konbini + bath at the hotel — tomorrow starts early." }
+    {
+      "time": "06:00",
+      "kind": "meal",
+      "label": "PARK DAY",
+      "title": "DisneySea food strategy",
+      "place": "Tokyo DisneySea",
+      "text": "Konbini onigiri at Bakurocho before the train. In-park musts: gyoza sausage bun (Refreshment Station), Cassata ice sandwich, popcorn flavor-hunting. Dinner on exit: Ikspiari mall floors by Maihama, or konbini + bath at the hotel — tomorrow starts early. 🌱 HER: TDR is thin on veg — pack konbini onigiri/bakery; in-park ask cast for the low-allergen menu items and stick to rice/bread/veg dishes."
+    }
   ],
   "5": [
-    { "time": "07:00", "kind": "meal", "label": "BREAKFAST", "title": "Fuel before the Fuji train", "place": "BERG Shinjuku", "text": "Hotel-side konbini is fine. If the Shinjuku transfer goes smoothly and you have 15 min: BERG (Lumine Est B1, by the east gates) — legendary standing kissaten, ¥400 morning plate, zero tourists. A Shinjuku institution since 1970." },
-    { "time": "14:40", "kind": "meal", "label": "LUNCH", "title": "Hoto — THE Fuji dish", "place": "Hoto Fudou Kawaguchiko ekimae", "text": "Hoto Fudou (dome building near the station): flat udon in miso-pumpkin stew, served volcanic-hot in an iron pot — engineered for −5 °C days. ~¥1,300. One pot each; you will not need dinner-sized portions after." },
-    { "time": "15:10", "kind": "coffee", "label": "COFFEE", "title": "CISCO Coffee ☕ Kawaguchiko", "place": "CISCO Coffee Kawaguchiko", "text": "Local roastery with Fuji views from the counter — proper flat whites in a town of vending machines. 5 min from the station, on the way to the boat pier. Mizno dinner is booked tonight, so this is the afternoon treat." }
+    {
+      "time": "07:00",
+      "kind": "meal",
+      "label": "BREAKFAST",
+      "title": "Fuel before the Fuji train",
+      "place": "BERG Shinjuku",
+      "text": "Hotel-side konbini is fine. If the Shinjuku transfer goes smoothly and you have 15 min: BERG (Lumine Est B1, by the east gates) — legendary standing kissaten, ¥400 morning plate, zero tourists. A Shinjuku institution since 1970."
+    },
+    {
+      "time": "14:40",
+      "kind": "meal",
+      "label": "LUNCH",
+      "title": "Hoto — THE Fuji dish",
+      "place": "Hoto Fudou Kawaguchiko ekimae",
+      "text": "Hoto Fudou (dome building near the station): flat udon in miso-pumpkin stew, volcanic-hot iron pot — engineered for −5 °C. ~¥1,300. ⚠ VERIFIED: the standard broth contains MEAT stock, not plain miso. 🌱 HER: they make a vegetarian kombu-dashi version ON REQUEST — say 'bejitarian de, kombu-dashi de onegaishimasu' (reviewers confirm they do it; 0555-72-5560). Full-vegan fallback 5 min away: Vegan Nation (soy-katsu burger, Funatsu, ~11:00–20:00)."
+    },
+    {
+      "time": "15:10",
+      "kind": "coffee",
+      "label": "COFFEE",
+      "title": "CISCO Coffee ☕ Kawaguchiko",
+      "place": "CISCO Coffee Kawaguchiko",
+      "text": "Local roastery with Fuji views from the counter — proper flat whites in a town of vending machines. 5 min from the station, on the way to the boat pier. Mizno dinner is booked tonight, so this is the afternoon treat."
+    }
   ],
   "6": [
-    { "time": "11:05", "kind": "meal", "label": "LUNCH", "title": "Ekiben for the Kagayaki", "place": "Ekibenya Matsuri Tokyo Station", "text": "Ekibenya Matsuri (Central Street, inside gates): 150+ bento — grab the gyutan (beef tongue) or seasonal kaisen box + tea, eat it rolling past the mountains at 260 km/h. Boarding 11:48; buy by 11:35. This IS the lunch experience." },
-    { "time": "17:10", "kind": "coffee", "label": "GOLD-LEAF BREAK", "title": "Hakuichi gold-leaf ice cream ✨", "place": "Hakuichi Higashiyama Kanazawa", "text": "Kanazawa makes 99% of Japan's gold leaf — Hakuichi in Higashi Chaya serves soft-serve wrapped in a full sheet of edible gold (¥891). Peak quirk, great photo in the lantern-lit street. Kaikaro teahouse next door does gold-dusted matcha if you want to sit." },
-    { "time": "18:30", "kind": "meal", "label": "DINNER", "title": "Kanazawa oden + Katamachi", "place": "Oden Akadama Honten Kanazawa", "text": "Kanazawa oden is a winter religion: Akadama Honten (since 1927, Katamachi) — car-fu (crab shell loaded with roe, Dec specialty) if they have it. Fallback: Maimon or Morimori kaiten sushi for Ishikawa fish at half Tokyo prices." }
+    {
+      "time": "11:05",
+      "kind": "meal",
+      "label": "LUNCH",
+      "title": "Ekiben for the Kagayaki",
+      "place": "Ekibenya Matsuri Tokyo Station",
+      "text": "Ekibenya Matsuri (Central Street, inside gates): 150+ bento — grab the gyutan (beef tongue) or seasonal kaisen box + tea, eat it rolling past the mountains at 260 km/h. Boarding 11:48; buy by 11:35. This IS the lunch experience."
+    },
+    {
+      "time": "17:10",
+      "kind": "coffee",
+      "label": "GOLD-LEAF BREAK",
+      "title": "Hakuichi gold-leaf ice cream ✨",
+      "place": "Hakuichi Higashiyama Kanazawa",
+      "text": "Kanazawa makes 99% of Japan's gold leaf — Hakuichi in Higashi Chaya serves soft-serve wrapped in a full sheet of edible gold (¥891). Peak quirk, great photo in the lantern-lit street. Kaikaro teahouse next door does gold-dusted matcha if you want to sit."
+    },
+    {
+      "time": "18:30",
+      "kind": "meal",
+      "label": "DINNER",
+      "title": "Kanazawa oden + Katamachi",
+      "place": "Oden Akadama Honten Kanazawa",
+      "text": "Kanazawa oden is a winter religion: Akadama Honten (since 1927, Katamachi) — car-fu (crab shell loaded with roe, Dec specialty) if they have it. Fallback: Maimon or Morimori kaiten sushi for Ishikawa fish at half Tokyo prices. ⚠ Oden reality: every Kanazawa pot is bonito-dashi, simmered for years — HIM-only dish. 🌱 HER dinner: Aashirwad (Indian/Nepali, Nagamachi, 8-min walk from Katamachi; veg/vegan/Jain-aware; reserve 076-262-2170, open Wed) or Ippudo Katamachi's official plant-based ramen. Eat together at Aashirwad if oden loses the vote."
+    }
   ],
   "7": [
-    { "time": "14:40", "kind": "coffee", "label": "COFFEE", "title": "% Arabica Higashiyama ☕ — in kimono", "place": "% Arabica Kyoto Higashiyama", "text": "On the Yasaka Pagoda lane you're already walking — world-ranked espresso, the % cup IS the Kyoto photo, doubly so in kimono. Short queue moves fast. Kyoto latte in hand, pagoda behind: that's the shot." }
+    {
+      "time": "07:50",
+      "kind": "meal",
+      "label": "HER BREAKFAST",
+      "title": "🌱 Veg plan while he eats crab",
+      "place": "Curio Espresso and Vintage Design Kanazawa",
+      "text": "Omicho at 07:45 is fish-first. Her plays: fruit stall cups + roasted sweet potato in the market, or Curio Espresso (veggie sandwich, vegan if egg dropped) / Higashide Coffee near the market from ~08:00. Tamagoyaki looks veg but contains dashi — skip."
+    },
+    {
+      "time": "14:40",
+      "kind": "coffee",
+      "label": "COFFEE",
+      "title": "% Arabica Higashiyama ☕ — in kimono",
+      "place": "% Arabica Kyoto Higashiyama",
+      "text": "On the Yasaka Pagoda lane you're already walking — world-ranked espresso, the % cup IS the Kyoto photo, doubly so in kimono. Short queue moves fast. Kyoto latte in hand, pagoda behind: that's the shot."
+    }
   ],
   "8": [
-    { "time": "08:00", "kind": "meal", "label": "BREAKFAST", "title": "Komeda's morning service — the ¥680 ace", "place": "Komeda's Coffee Kyoto Ekimae", "text": "Komeda's (Kyoto Ekimae, 7:00 open): buy any coffee before 11:00, thick toast + egg comes FREE — the chart's underrated champion. Nagoya ritual, deep booths, newspapers on sticks. Fast enough for the 08:46 train." },
-    { "time": "10:15", "kind": "coffee", "label": "COFFEE", "title": "Vermillion ☕ at the torii exit", "place": "Vermillion Espresso Bar Fushimi Inari", "text": "Melbourne-style espresso bar 3 min from Fushimi Inari's exit — flat whites and banana bread in a quiet garden room facing a pond. The exact right landing after 10,000 torii. Cash-friendly, opens 09:30." },
-    { "time": "11:50", "kind": "meal", "label": "LUNCH", "title": "Quick bowl before Sanjusangendo", "place": "Shichijo Kawaramachi", "text": "Thin pickings near Sanjusangendo by design — grab udon/soba around Shichijo or a depachika bento at Kyoto Station before heading over. Save room: Gion sweets at 15:00 and ramen tonight." },
-    { "time": "15:00", "kind": "coffee", "label": "SWEETS", "title": "Kagizen Yoshifusa — Gion's 300-year tearoom", "place": "Kagizen Yoshifusa Gion", "text": "Kyoto confectionery royalty on Hanamikoji's north end: kuzukiri (chilled arrowroot noodles in black-sugar syrup) + matcha in a room of Kitaoji Rosanjin art. The quirkiest, most Kyoto 30 minutes money can buy (~¥1,400)." }
+    {
+      "time": "08:00",
+      "kind": "meal",
+      "label": "BREAKFAST",
+      "title": "Komeda's morning service — the ¥680 ace",
+      "place": "Komeda's Coffee Kyoto Ekimae",
+      "text": "Komeda's (Kyoto Ekimae, 7:00 open): buy any coffee before 11:00, thick toast + egg comes FREE — the chart's underrated champion. Nagoya ritual, deep booths, newspapers on sticks. Fast enough for the 08:46 train."
+    },
+    {
+      "time": "10:15",
+      "kind": "coffee",
+      "label": "COFFEE",
+      "title": "Vermillion ☕ at the torii exit",
+      "place": "Vermillion Espresso Bar Fushimi Inari",
+      "text": "Melbourne-style espresso bar 3 min from Fushimi Inari's exit — flat whites and banana bread in a quiet garden room facing a pond. The exact right landing after 10,000 torii. Cash-friendly, opens 09:30. 🌱 Vegetarian kitchen with vegan items marked (avo toast, soups, muffins) — kitchen closes ~14:00, so this doubles as her proper brunch."
+    },
+    {
+      "time": "11:50",
+      "kind": "meal",
+      "label": "LUNCH",
+      "title": "Shama — pure-veg Indian, Higashiyama",
+      "place": "Shama vegetarian Indian restaurant Kyoto Higashiyama",
+      "text": "🌱 Shama (near Kawai Kanjiro's House, ~8 min from Sanjusangendo): 100% vegetarian sattvic Indian — no meat/fish/egg, even a no-onion-garlic option; every dish has a vegan version. ~¥1,500–2,500, 11:00–15:00 (call +81-70-9022-6669 re holidays). Comfort food for BOTH of you mid-temple-day."
+    },
+    {
+      "time": "15:00",
+      "kind": "coffee",
+      "label": "SWEETS",
+      "title": "Kagizen Yoshifusa — Gion's 300-year tearoom",
+      "place": "Kagizen Yoshifusa Gion",
+      "text": "Kyoto confectionery royalty on Hanamikoji's north end: kuzukiri (chilled arrowroot noodles in black-sugar syrup) + matcha in a room of Kitaoji Rosanjin art. The quirkiest, most Kyoto 30 minutes money can buy (~¥1,400). 🌱 All-vegan alternative 15 min west: Ain Soph. Journey (off Teramachi) — famous fluffy matcha pancakes; hours irregular, check their Instagram."
+    },
+    {
+      "time": "18:35",
+      "kind": "meal",
+      "label": "🌱 HER DINNER",
+      "title": "UNO RAMEN — vegan, INSIDE Ramen Koji",
+      "place": "Kyoto Ramen Koji Kyoto Station",
+      "text": "The planned ramen hall (Station 10F) now contains UNO RAMEN: 100% vegan AND gluten-free soy-milk ramen + vegan gyoza (opened Dec 2025). He picks any legendary stall, she eats UNO, same table hall, nobody compromises. Backup in the hall: Men-ya Iroha's clearly-marked vegan black-shoyu ramen."
+    }
   ],
   "9": [
-    { "time": "07:30", "kind": "meal", "label": "BREAKFAST", "title": "Walden Woods — the white-steps café", "place": "Walden Woods Kyoto", "text": "All-white amphitheater café in a converted warehouse, 12 min walk from the hotel (07:30 doors? — usually 09:00; if too late, Komeda's morning service again and hit Walden another slot). Doughnuts + single-origin drip." },
-    { "time": "12:30", "kind": "meal", "label": "LUNCH", "title": "Arashiyama lunch", "place": "Arashiyama Yoshimura", "text": "Yoshimura soba — handmade zaru + tempura with a Togetsukyo river view (queue ~20–30 min, worth it). Splurge alternative: Unagi Hirokawa (Michelin bib eel — needs the line or a booking). Street bite: Nakamura-ya croquettes ¥90." },
-    { "time": "13:50", "kind": "coffee", "label": "COFFEE", "title": "% Arabica Arashiyama ☕ — the original", "place": "% Arabica Kyoto Arashiyama", "text": "The riverbank shop that launched the whole % empire — espresso with the Hozu river + bridge directly behind the counter glass. You're crossing Togetsukyo at 13:45; it's RIGHT there. Possibly the most photographed coffee bar on earth." },
-    { "time": "18:30", "kind": "meal", "label": "DINNER", "title": "Kyoto Station-side ramen legend", "place": "Honke Daiichi-Asahi Takabashi Honten", "text": "Honke Daiichi-Asahi (5 min from the hotel): Kyoto's defining shoyu ramen since 1947, locals queue past midnight. Next door Shinpuku Saikan does jet-black broth that tastes gentler than it looks. Cheap, fast, perfect rest-day dinner." }
+    {
+      "time": "07:30",
+      "kind": "meal",
+      "label": "BREAKFAST",
+      "title": "Walden Woods — the white-steps café",
+      "place": "Walden Woods Kyoto",
+      "text": "All-white amphitheater café in a converted warehouse, 12 min walk from the hotel (07:30 doors? — usually 09:00; if too late, Komeda's morning service again and hit Walden another slot). Doughnuts + single-origin drip."
+    },
+    {
+      "time": "12:30",
+      "kind": "meal",
+      "label": "LUNCH",
+      "title": "Arashiyama lunch",
+      "place": "Arashiyama Yoshimura",
+      "text": "Yoshimura soba — handmade zaru + tempura with a Togetsukyo river view (queue ~20–30 min, worth it). Splurge alternative: Unagi Hirokawa (Michelin bib eel — needs the line or a booking). Street bite: Nakamura-ya croquettes ¥90. ⚠ If Shigetsu (next card) is booked, THAT is lunch — skip this."
+    },
+    {
+      "time": "13:00",
+      "kind": "meal",
+      "label": "🌱 BOOK NOW",
+      "title": "Shigetsu — shojin ryori inside Tenryu-ji",
+      "place": "Shigetsu Tenryu-ji Arashiyama",
+      "text": "Buddhist temple cuisine served IN Tenryu-ji's garden — zero fish, zero dashi games, kombu/shiitake stock, Michelin Bib Gourmand. Sets ¥3,800/¥6,500 + ¥500 garden entry; lunch only 11:00–14:00, closed Thu (your Sat ✓). Sells out — RESERVE ~2 weeks ahead: tenryuji.com form or +81-75-882-9725. The best vegetarian meal of the whole trip, zero detour. (Lighter alt: Seigen-in yudofu inside Ryoan-ji this morning, ~¥1,500 cash — don't book both.)"
+    },
+    {
+      "time": "13:50",
+      "kind": "coffee",
+      "label": "COFFEE",
+      "title": "% Arabica Arashiyama ☕ — the original",
+      "place": "% Arabica Kyoto Arashiyama",
+      "text": "The riverbank shop that launched the whole % empire — espresso with the Hozu river + bridge directly behind the counter glass. You're crossing Togetsukyo at 13:45; it's RIGHT there. Possibly the most photographed coffee bar on earth."
+    },
+    {
+      "time": "18:30",
+      "kind": "meal",
+      "label": "DINNER",
+      "title": "Kyoto Station-side ramen legend",
+      "place": "Honke Daiichi-Asahi Takabashi Honten",
+      "text": "Honke Daiichi-Asahi (5 min from the hotel): Kyoto's defining shoyu ramen since 1947, locals queue past midnight. Next door Shinpuku Saikan does jet-black broth that tastes gentler than it looks. Cheap, fast, perfect rest-day dinner. 🌱 HER: these broths are pork/chicken — her picks: UNO RAMEN again (Station 10F), Vege Deli Kanna (Kyoto Tower Sando B1 vegan deli, 2 min), or Soniya Indian-Nepali on the hotel side of the station (075-662-7688)."
+    }
   ],
   "10": [
-    { "time": "08:00", "kind": "meal", "label": "BREAKFAST", "title": "Fast set, big day", "place": "Doutor Kyoto Ekimae", "text": "Doutor/Saint Marc morning set near the station — keep it to 30 min, the 09:15 train and a full Osaka day are waiting. Komeda's if you want the free-toast ritual one more time." },
-    { "time": "13:30", "kind": "meal", "label": "LUNCH", "title": "Hanadako takoyaki — Umeda's best", "place": "Hanadako Shin-Umeda Shokudogai", "text": "Hanadako (Shin-Umeda Shokudogai, LITERALLY next to your hotel): negi-mayo takoyaki buried in spring onion — Osaka's most respected stand. Standing room, ~¥700. The whole retro alley under the tracks is your hotel's food hall this stay." },
-    { "time": "18:45", "kind": "meal", "label": "DINNER", "title": "Kiji okonomiyaki — under Umeda Sky", "place": "Kiji Okonomiyaki Takimikoji Umeda Sky Building", "text": "Kiji (Takimikoji retro alley, Umeda Sky basement — the building you toured at 14:30): the okonomiyaki Osakans argue is the city's best; modan-yaki is the order. If the queue's silly, fall back to the Shokudogai alleys at the hotel." }
+    {
+      "time": "08:00",
+      "kind": "meal",
+      "label": "BREAKFAST",
+      "title": "Fast set, big day",
+      "place": "Doutor Kyoto Ekimae",
+      "text": "Doutor/Saint Marc morning set near the station — keep it to 30 min, the 09:15 train and a full Osaka day are waiting. Komeda's if you want the free-toast ritual one more time."
+    },
+    {
+      "time": "13:30",
+      "kind": "meal",
+      "label": "LUNCH",
+      "title": "Hanadako takoyaki — Umeda's best",
+      "place": "Hanadako Shin-Umeda Shokudogai",
+      "text": "Hanadako (Shin-Umeda Shokudogai, LITERALLY next to your hotel): negi-mayo takoyaki buried in spring onion — Osaka's most respected stand. Standing room, ~¥700. The whole retro alley under the tracks is your hotel's food hall this stay. 🌱 HER: takoyaki = octopus + dashi batter — hers is BINDU (Indian, Grand Front Osaka or Hankyu Grand Bldg 30F with night views) or Cosme Kitchen Adaptation (Hanshin bldg, organic veg plates)."
+    },
+    {
+      "time": "18:45",
+      "kind": "meal",
+      "label": "DINNER",
+      "title": "Kiji okonomiyaki — under Umeda Sky",
+      "place": "Kiji Okonomiyaki Takimikoji Umeda Sky Building",
+      "text": "Kiji (Takimikoji retro alley, Umeda Sky basement — the building you toured at 14:30): the okonomiyaki Osakans argue is the city's best; modan-yaki is the order. If the queue's silly, fall back to the Shokudogai alleys at the hotel. 🌱 HER: okonomiyaki batter is dashi-based. Her Umeda dinner: BINDU Hankyu 30F (Indian, ~¥2–3.5k) near the hotel, or bills (Lucua 7F) which runs veg menus. Split dinners are fine — everything is within 10 min."
+    }
   ],
   "11": [
-    { "time": "06:00", "kind": "meal", "label": "PARK DAY", "title": "USJ food strategy", "place": "Universal Studios Japan", "text": "Konbini breakfast on the Loop line platform. In-park: butterbeer (hot version in Dec!), Kinopio's Café inside Nintendo World (17:40 entry) for the mushroom soup photo-op. Dinner on exit: Kinryu ramen or Ichiran at CityWalk, or the Shokudogai by the hotel." }
+    {
+      "time": "06:00",
+      "kind": "meal",
+      "label": "PARK DAY",
+      "title": "USJ food strategy",
+      "place": "Universal Studios Japan",
+      "text": "Konbini breakfast on the Loop line platform. In-park: butterbeer (hot version in Dec!), Kinopio's Café inside Nintendo World (17:40 entry) for the mushroom soup photo-op. Dinner on exit: Kinryu ramen or Ichiran at CityWalk, or the Shokudogai by the hotel. 🌱 HER — BIG WIN: USJ runs an official park-wide PLANT-BASED menu (green leaf icon): Kinopio's Cafe Fire Flower spaghetti ¥2,500 + Giant Mushroom pizza, Three Broomsticks Vegetable Irish Stew ¥2,700 + Butterbeer (veg), Saido plant-based tempura set, veg curry at several counters. She eats better IN the park than outside it. CityWalk: Mos Burger plant-based patty; skip McDonald's fries in Japan (beef-extract oil)."
+    }
   ],
   "12": [
-    { "time": "10:05", "kind": "meal", "label": "GRAZE", "title": "Kuromon hit-list", "place": "Kuromon Ichiba Market", "text": "Year-end frenzy day — eat the market: grilled scallop with uni butter, wagyu skewers, fresh-cut fugu if brave, strawberry daifuku to finish. Pay-as-you-go, ~¥3–5k each gets a feast. This IS lunch." },
-    { "time": "13:30", "kind": "coffee", "label": "COFFEE", "title": "Maruhuku Coffee ☕ since 1934", "place": "Marufuku Coffee Sennichimae Honten", "text": "Osaka's great Showa kissaten, 5 min off Dotonbori: syphon-brewed blend so dark it borders on chocolate, hotcakes with a pat of melting butter. Stained glass, leather booths, time machine. The anti-Starbucks." },
-    { "time": "17:30", "kind": "meal", "label": "DINNER", "title": "Kushikatsu Daruma — the 1929 original", "place": "Kushikatsu Daruma Shinsekai Honten", "text": "The Shinsekai honten where kushikatsu was invented: beef first (the original skewer), then run the menu. ONE RULE: no double-dipping the communal sauce. Doteyaki (miso-stewed tendon) is the sleeper hit. Tsutenkaku neon outside = peak Osaka." }
+    {
+      "time": "10:05",
+      "kind": "meal",
+      "label": "GRAZE",
+      "title": "Kuromon hit-list",
+      "place": "Kuromon Ichiba Market",
+      "text": "Year-end frenzy day — eat the market: grilled scallop with uni butter, wagyu skewers, fresh-cut fugu if brave, strawberry daifuku to finish. Pay-as-you-go, ~¥3–5k each gets a feast. This IS lunch. 🌱 HER at Kuromon: fruit cups, strawberries, roasted sweet potato, daifuku/mochi, fresh soymilk at the tofu shop. The famous tamagoyaki has dashi — skip. He grazes the seafood freely."
+    },
+    {
+      "time": "13:30",
+      "kind": "coffee",
+      "label": "COFFEE",
+      "title": "Maruhuku Coffee ☕ since 1934",
+      "place": "Marufuku Coffee Sennichimae Honten",
+      "text": "Osaka's great Showa kissaten, 5 min off Dotonbori: syphon-brewed blend so dark it borders on chocolate, hotcakes with a pat of melting butter. Stained glass, leather booths, time machine. The anti-Starbucks."
+    },
+    {
+      "time": "12:50",
+      "kind": "meal",
+      "label": "🌱 HER LUNCH",
+      "title": "Vegan Dotonbori — takoyaki & okonomiyaki, solved",
+      "place": "Pivot Base Dotonbori",
+      "text": "Pivot Base (ON Dotonbori, Nakaza Kuidaore bldg): VEGAN takoyaki 6pc ¥700 — she gets the full Dotonbori ritual. Sit-down upgrades: Mizuno (Michelin okonomiyaki — makes a vegan version on request, confirm 'dashi nuki' at counter) or Vim (dedicated vegan+GF okonomiyaki shop near Namba). Pure-veg Indian thali: Shama, 1 stop away at Yotsubashi (no onion-garlic Jain-style, ~¥1–2k)."
+    },
+    {
+      "time": "17:30",
+      "kind": "meal",
+      "label": "DINNER",
+      "title": "Kushikatsu Daruma — the 1929 original",
+      "place": "Kushikatsu Daruma Shinsekai Honten",
+      "text": "The Shinsekai honten where kushikatsu was invented: beef first (the original skewer), then run the menu. ONE RULE: no double-dipping the communal sauce. Doteyaki (miso-stewed tendon) is the sleeper hit. Tsutenkaku neon outside = peak Osaka. ⚠ Daruma fries EVERYTHING in a beef-tallow oil blend — him-only. 🌱 HER: Shinsekai Paprika Shokudo Vegan, a backstreet away — all-vegan kushikatsu, 5 skewers from ¥1,000 (closed Wed; 29 Dec is Tue ✓, check Instagram day-of). Same ritual, both happy."
+    }
   ],
   "13": [
-    { "time": "08:05", "kind": "meal", "label": "BREAKFAST", "title": "Ekiben round 2 — Nozomi edition", "place": "Shin-Osaka Station ekiben", "text": "Ekiben + hot tea from the Shin-Osaka concourse for the 09:30 Nozomi. Osaka exclusive: Hanshin-sho beef bento. Mt Fuji shows up ~40 min before Tokyo on the E-seat side — your booked 10D/E IS the Fuji side. Coffee in hand for it." },
-    { "time": "14:05", "kind": "meal", "label": "LUNCH", "title": "Harajuku gyoza + Cat Street", "place": "Harajuku Gyozaro", "text": "Harajuku Gyozaro (on Cat Street itself): 6 gyoza for ~¥350, pan-fried or steamed, zero decor, permanent line that moves in minutes. Cult since the 90s. Or Afuri (yuzu-shio ramen) 3 min away if you want a bowl." },
-    { "time": "14:50", "kind": "coffee", "label": "COFFEE", "title": "Koffee Mameya ☕ — the bean omakase", "place": "Koffee Mameya Omotesando", "text": "6 min off Cat Street: a bar of white coats and 20+ beans from the world's top roasters, brewed omakase-style to your taste. No seats, no food, just the best cup-to-cup conversation in Tokyo. For two coffee obsessives this is the pilgrimage." },
-    { "time": "20:00", "kind": "meal", "label": "DINNER", "title": "Kanda winter one-pot — Isegen", "place": "Isegen Kanda", "text": "Isegen (1830, wooden landmark building, 12 min walk from ERA): Tokyo's last great anko-nabe (monkfish hot pot) house, winter-only tradition. Splurge-ish (~¥4–5k pp), zero English, unforgettable. Fallback: the planned izakaya alleys." }
+    {
+      "time": "08:05",
+      "kind": "meal",
+      "label": "BREAKFAST",
+      "title": "Ekiben round 2 — Nozomi edition",
+      "place": "Shin-Osaka Station ekiben",
+      "text": "Ekiben + hot tea from the Shin-Osaka concourse for the 09:30 Nozomi. Osaka exclusive: Hanshin-sho beef bento. Mt Fuji shows up ~40 min before Tokyo on the E-seat side — your booked 10D/E IS the Fuji side. Coffee in hand for it."
+    },
+    {
+      "time": "14:05",
+      "kind": "meal",
+      "label": "LUNCH",
+      "title": "Harajuku gyoza + Cat Street",
+      "place": "Harajuku Gyozaro",
+      "text": "Harajuku Gyozaro (on Cat Street itself): 6 gyoza for ~¥350, pan-fried or steamed, zero decor, permanent line that moves in minutes. Cult since the 90s. Or Afuri (yuzu-shio ramen) 3 min away if you want a bowl. 🌱 HER: Vegan Bistro Jangara (Harajuku, daily 11:00–21:00) — all-vegan 'tonkotsu-style' ramen from the famous Kyushu Jangara family. 5 min from Cat Street."
+    },
+    {
+      "time": "14:50",
+      "kind": "coffee",
+      "label": "COFFEE",
+      "title": "Koffee Mameya ☕ — the bean omakase",
+      "place": "Koffee Mameya Omotesando",
+      "text": "6 min off Cat Street: a bar of white coats and 20+ beans from the world's top roasters, brewed omakase-style to your taste. No seats, no food, just the best cup-to-cup conversation in Tokyo. For two coffee obsessives this is the pilgrimage."
+    },
+    {
+      "time": "20:00",
+      "kind": "meal",
+      "label": "DINNER",
+      "title": "Kanda winter one-pot — Isegen",
+      "place": "Isegen Kanda",
+      "text": "Isegen (1830, wooden landmark building, 12 min walk from ERA): Tokyo's last great anko-nabe (monkfish hot pot) house, winter-only tradition. Splurge-ish (~¥4–5k pp), zero English, unforgettable. Fallback: the planned izakaya alleys. 🌱 HER: monkfish is him-territory. Her comfort anchor near the hotel: Vege Herb Saga (PURE-VEG Indian institution, Jain-friendly, Okachimachi, daily 17:15–23:00, 03-5818-4154) — 15 min; or CoCo Ichi vegan curry in Akihabara."
+    }
   ],
   "14": [
-    { "time": "12:35", "kind": "meal", "label": "LUNCH", "title": "Ameyoko year-end feast", "place": "Ameyoko Market Ueno", "text": "31 Dec is Ameyoko's wildest day: maguro don at Minatoya (¥500!), grilled crab legs, kebab chaos, dried-fruit stalls shouting prices down by the hour. Eat standing, keep moving. (Hinoya denim is in this arcade — flag above.)" },
-    { "time": "18:00", "kind": "meal", "label": "DINNER", "title": "Toshikoshi soba — the NYE ritual 🎍", "place": "Kanda Yabu Soba", "text": "Year-crossing soba for a long life — Japan's 400-year-old NYE custom, and you're sleeping in its soba heartland: Kanda Yabu Soba (1880) or Matsuya (1884), both ~15 min walk. Go EARLY evening (17:00–19:00) — NYE queues are real and you have a 21:30 train to Zojoji. One warm kamo-nanban each and the year is properly closed." }
+    {
+      "time": "12:35",
+      "kind": "meal",
+      "label": "LUNCH",
+      "title": "Ameyoko year-end feast",
+      "place": "Ameyoko Market Ueno",
+      "text": "31 Dec is Ameyoko's wildest day: maguro don at Minatoya (¥500!), grilled crab legs, kebab chaos, dried-fruit stalls shouting prices down by the hour. Eat standing, keep moving. (Hinoya denim is in this arcade — flag above.) 🌱 HER: fruit stalls + daifuku in the arcade; Vege Herb Saga is 5 min from Ameyoko if she wants a real lunch (call first — NYE hours)."
+    },
+    {
+      "time": "18:00",
+      "kind": "meal",
+      "label": "DINNER",
+      "title": "Toshikoshi soba — the NYE ritual 🎍",
+      "place": "Kanda Yabu Soba",
+      "text": "Year-crossing soba for a long life — Japan's 400-year-old NYE custom, and you're sleeping in its soba heartland: Kanda Yabu Soba (1880) or Matsuya (1884), both ~15 min walk. Go EARLY evening (17:00–19:00) — NYE queues are real and you have a 21:30 train to Zojoji. One warm kamo-nanban each and the year is properly closed. 🌱 HER: soba tsuyu is fish-dashi — no clean way around it at the old houses. Her year-crossing bowl: T's Tantan vegan ramen (Tokyo Stn GRANSTA, to 22:00, likely reduced NYE hours) earlier, or a symbolic taste of his soba + CoCo Ichi. The ritual photo still happens."
+    }
   ],
   "15": [
-    { "time": "10:00", "kind": "meal", "label": "BRUNCH", "title": "1 Jan reality: chains are the heroes", "place": "Komeda's Coffee Akihabara", "text": "Indie cafés sleep off NYE today — Komeda's morning service (coffee buys free toast + egg till 11:00) is the move, Doutor and konbini as backup. At Meiji Jingu this afternoon the food stalls ARE lunch: amazake, yakisoba, taiyaki in the cold." },
-    { "time": "20:30", "kind": "meal", "label": "DINNER", "title": "Solamachi floors — open on New Year's Day", "place": "Tokyo Solamachi restaurants", "text": "Skytree's Solamachi 6F/7F runs on 1 Jan: Rokurinsha (the famous tsukemen, branch of the Tokyo Station legend — thick dip, no queue hell up here) or Kirby Café if whimsy wins (needs advance booking). Zero transit: it's the building you're standing in." }
+    {
+      "time": "10:00",
+      "kind": "meal",
+      "label": "BRUNCH",
+      "title": "1 Jan reality: chains are the heroes",
+      "place": "Komeda's Coffee Akihabara",
+      "text": "Indie cafés sleep off NYE today — Komeda's morning service (coffee buys free toast + egg till 11:00) is the move, Doutor and konbini as backup. At Meiji Jingu this afternoon the food stalls ARE lunch: amazake, yakisoba, taiyaki in the cold. 🌱 1-Jan veg insurance: CoCo Ichibanya vegetarian curry — vegan-spec roux, many branches open even New Year's Day. The one chain that never leaves her hungry."
+    },
+    {
+      "time": "20:30",
+      "kind": "meal",
+      "label": "DINNER",
+      "title": "Solamachi floors — open on New Year's Day",
+      "place": "Tokyo Solamachi restaurants",
+      "text": "Skytree's Solamachi 6F/7F runs on 1 Jan: Rokurinsha (the famous tsukemen, branch of the Tokyo Station legend — thick dip, no queue hell up here) or Kirby Café if whimsy wins (needs advance booking). Zero transit: it's the building you're standing in. 🌱 HER at Solamachi: pick labeled-veg items on 6F/7F; stronger option: Gonpachi Asakusa Azumabashi (riverside izakaya with a DEDICATED vegan menu + vegan tempura, Skytree view, 12 min away — big chain so likely open 1 Jan, confirm) — he eats sushi/yakitori, she orders vegan. "
+    }
   ],
   "16": [
-    { "time": "07:15", "kind": "meal", "label": "BREAKFAST", "title": "Fast fuel before the Palace", "place": "Doutor Bakurocho", "text": "Doutor morning set at Bakurocho or konbini — you want to be at Nijubashi by 08:15. Proper coffee reward comes after the balcony." },
-    { "time": "12:35", "kind": "meal", "label": "LUNCH", "title": "Tokyo Ramen Street — below Tokyo Station", "place": "Tokyo Ramen Street First Avenue Tokyo Station", "text": "8 famous shops in one basement strip, 10 min from the Palace exit: Rokurinsha HQ (the tsukemen that started the cult — if the queue is sane on 2 Jan) or T's Tantan for a lighter bowl. Hatsu-uri crowds possible; any line >30 min, pick the next shop." },
-    { "time": "13:45", "kind": "coffee", "label": "COFFEE", "title": "Glitch Coffee ☕ — if it's awake", "place": "Glitch Coffee and Roasters Jinbocho", "text": "Jinbocho, 10 min cab toward Akihabara: one of the world's most awarded roasters — single-origin geisha pour-overs that taste like tea and apricots. CAVEAT: small shops often rest until ~4–5 Jan; check Instagram that morning. If shut, it's 15 min from ERA any other day." },
-    { "time": "18:30", "kind": "meal", "label": "DINNER", "title": "Farewell dinner — Ginza/Hibiya", "place": "Ginza Lion Beer Hall", "text": "Ginza Lion (1934) — Japan's oldest beer hall, cathedral mosaics, roast beef and perfect draft pours; open through NY and takes walk-ins. Classier pivot: Hibiya Midtown restaurant floors (open 2 Jan) on your illuminations walk. Book nothing, follow the mood." }
+    {
+      "time": "07:15",
+      "kind": "meal",
+      "label": "BREAKFAST",
+      "title": "Fast fuel before the Palace",
+      "place": "Doutor Bakurocho",
+      "text": "Doutor morning set at Bakurocho or konbini — you want to be at Nijubashi by 08:15. Proper coffee reward comes after the balcony."
+    },
+    {
+      "time": "12:35",
+      "kind": "meal",
+      "label": "LUNCH",
+      "title": "Tokyo Ramen Street — below Tokyo Station",
+      "place": "Tokyo Ramen Street First Avenue Tokyo Station",
+      "text": "Two-ramen solution at Tokyo Station: HIM — Rokurinsha HQ tsukemen (Ramen Street B1, the cult original; any line >30 min, next shop). 🌱 HER — T's Tantan (GRANSTA Keiyo St, INSIDE the JR gates): Tokyo's famous 100%-vegan ramen bar — tantanmen, vegan gyoza, karaage (10:00–22:00, open through NY in past years). Also on Ramen Street: Soranoiro's labeled-VEGAN shoyu — but ONLY items marked vegan; its plain 'veggie' dishes have contained chicken per reviewers."
+    },
+    {
+      "time": "13:45",
+      "kind": "coffee",
+      "label": "COFFEE",
+      "title": "Glitch Coffee ☕ — if it's awake",
+      "place": "Glitch Coffee and Roasters Jinbocho",
+      "text": "Jinbocho, 10 min cab toward Akihabara: one of the world's most awarded roasters — single-origin geisha pour-overs that taste like tea and apricots. CAVEAT: small shops often rest until ~4–5 Jan; check Instagram that morning. If shut, it's 15 min from ERA any other day."
+    },
+    {
+      "time": "18:30",
+      "kind": "meal",
+      "label": "DINNER",
+      "title": "Farewell dinner — Ginza/Hibiya",
+      "place": "Ginza Lion Beer Hall",
+      "text": "Ginza Lion (1934) — Japan's oldest beer hall, cathedral mosaics, roast beef and perfect draft pours; open through NY and takes walk-ins. Classier pivot: Hibiya Midtown restaurant floors (open 2 Jan) on your illuminations walk. Book nothing, follow the mood. 🌱 HER: Ain Soph. Ginza (Tokyo's flagship vegan — pancakes legendary; reserve on TableCheck, CONFIRM NY break 03-6228-4241) or KOMEDA is… Higashi-Ginza — the 100% plant-based Komeda's branch, daily ~7:00–22:00, zero-risk and right by your station."
+    }
   ],
   "17": [
-    { "time": "09:00", "kind": "coffee", "label": "SLOW COFFEE", "title": "Berth Coffee ☕ — the neighborhood secret", "place": "Berth Coffee Citan Nihonbashi", "text": "Ground floor of CITAN hostel, 6 min walk from ERA: serious specialty roaster hiding in your own backstreet — flat whites + pastry, calm room, no itinerary pressure. The right way to start the no-alarm day. (If day-tripping, grab it on return instead.)" },
-    { "time": "19:00", "kind": "meal", "label": "DINNER", "title": "Last-night dinner — Ginza finale", "place": "Ginza Lion Beer Hall", "text": "If Ginza Lion didn't happen yesterday, it's the perfect last night (you're already on the Ginza stroll). Otherwise: Nemuro Hanamaru (KITTE 5F, Tokyo Stn) — Hokkaido conveyor sushi locals actually queue for, as the closing meal. Pack tonight, so keep it to one sitting." }
+    {
+      "time": "09:00",
+      "kind": "coffee",
+      "label": "SLOW COFFEE",
+      "title": "Berth Coffee ☕ — the neighborhood secret",
+      "place": "Berth Coffee Citan Nihonbashi",
+      "text": "Ground floor of CITAN hostel, 6 min walk from ERA: serious specialty roaster hiding in your own backstreet — flat whites + pastry, calm room, no itinerary pressure. The right way to start the no-alarm day. (If day-tripping, grab it on return instead.)"
+    },
+    {
+      "time": "19:00",
+      "kind": "meal",
+      "label": "DINNER",
+      "title": "Last-night dinner — Ginza finale",
+      "place": "Ginza Lion Beer Hall",
+      "text": "If Ginza Lion didn't happen yesterday, it's the perfect last night (you're already on the Ginza stroll). Otherwise: Nemuro Hanamaru (KITTE 5F, Tokyo Stn) — Hokkaido conveyor sushi locals actually queue for, as the closing meal. Pack tonight, so keep it to one sitting. 🌱 HER: KOMEDA is… (plant-based, Higashi-Ginza) or a last Vege Herb Saga Indian dinner near home. If Ain Soph Ginza reopened post-NY, the vegan pancakes are the dessert finale."
+    }
   ],
   "18": [
-    { "time": "12:15", "kind": "meal", "label": "AIRPORT LUNCH", "title": "Narita T2 send-off", "place": "Sushi Kyotatsu Narita Terminal 2", "text": "After customs/tax-free: Sushi Kyotatsu (T2, pre-security 4F) — genuinely good airport sushi, last proper meal on Japanese soil. Airside fallback: TATSU ramen. Buy a Royce chocolate brick at duty-free; it survives the flight." }
+    {
+      "time": "12:15",
+      "kind": "meal",
+      "label": "AIRPORT LUNCH",
+      "title": "Narita T2 send-off",
+      "place": "Sushi Kyotatsu Narita Terminal 2",
+      "text": "After customs/tax-free: Sushi Kyotatsu (T2, pre-security 4F) — genuinely good airport sushi, last proper meal on Japanese soil. Airside fallback: TATSU ramen. Buy a Royce chocolate brick at duty-free; it survives the flight. 🌱 HER at Narita: airport soba/udon = dashi. Safe: bakery + fruit + onigiri (ume/kombu), or eat properly before the 10:15 car."
+    }
   ]
 }

@@ -91,12 +91,40 @@ const BANDS = [
       },
       { kind: 'app', main: '7-Eleven ATM', lab: 'CASH REFILL', mean: 'Indian Visa/MC · 24/7' },
       {
-        kind: 'fact', main: '10%', lab: 'TAX-FREE', mean: 'look for the red sign',
-        back: ['passport required', '¥5,500 min · one store · same day', 'Uniqlo · Bic · Don Quijote'],
+        kind: 'fact', main: '10%', lab: 'TAX REFUND', mean: 'NEW system — see the 免税 band below',
+        back: ['pay FULL price in store, passport shown', 'refund claimed at Narita, not the till', '¥5,000 pre-tax min per store per day'],
       },
       { kind: 'app', main: 'Suica tap', lab: 'PAYS AT SHOPS', mean: 'konbini, vending machines, lockers' },
       { kind: 'kana', main: 'トレー', lab: 'MONEY TRAY', mean: 'on the tray, never hands' },
       { kind: 'app', main: 'Card + Apple Pay', lab: 'EVERYTHING ELSE', mean: 'hotels, trains, Uniqlo, chains' },
+    ],
+  },
+  {
+    en: 'TAX REFUND — NEW SYSTEM', jp: '免税', wide: true,
+    tiles: [
+      {
+        kind: 'fact', main: '1 Nov 2026', lab: 'THE RULES CHANGED', mean: 'instant tax-free is GONE — whole trip = refund system', key: true,
+        back: ['pay the full 10%-tax price at every store', 'show passport (or Visit Japan Web QR) at the till', 'store registers the sale digitally', 'you choose refund method AT purchase: airport cash vs card'],
+      },
+      {
+        kind: 'fact', main: '3F', lab: 'NARITA T2 · THE CLAIM', mean: 'customs kiosk, landside, BEFORE check-in',
+        back: ['ALL tax-free goods physically on you', 'scan passport → GREEN = done in seconds', 'RED = show goods at the counter beside it', 'after green, goods may go into checked bags', 'or Visit Japan Web on SSID Customs_WiFi_For_TaxRefund'],
+      },
+      { kind: 'fact', main: 'BAGS LAST', lab: 'CHECK IN AFTER', mean: 'bag checked before the kiosk = refund gone forever', danger: true },
+      {
+        kind: 'fact', main: '1 receipt', lab: 'ALL-OR-NOTHING', mean: 'one missing item voids the whole receipt',
+        back: ['customs confirms per RECEIPT', 'a snack eaten in Japan poisons its receipt', 'never tax-free the stuff you’ll use up here', 'sealed-bag + ¥500k consumable rules: abolished'],
+      },
+      { kind: 'fact', main: 'USE = OK', lab: 'iPHONE · WATCHES · KICKS', mean: 'open, wear, use in Japan — still refundable (non-consumables)' },
+      {
+        kind: 'app', main: 'Bic Camera', lab: 'ELECTRONICS PLAY', mean: 'Bic refund fee ¥0 · coupon excludes Apple',
+        back: ['10% back later + member coupon at register', 'coupon ~7% watches/cameras — NOT Apple', 'register Cathay miles link BEFORE buying', 'pick CARD refund to dodge the cash-machine operator fee'],
+      },
+      {
+        kind: 'fact', main: '¥ or 💳', lab: 'CASH vs CARD REFUND', mean: 'cash = instant yen, small fee · card = days–weeks to INR',
+        back: ['cash: GLORY machine T2 3F landside 06–24h, Cash Japan airside 24h', 'only pays stores partnered with THAT operator', 'split: cash for the big Bic refund, card for Uniqlo/ASICS', 'decide per store at purchase — it locks in'],
+      },
+      { kind: 'fact', main: '+60 min', lab: '4 JAN BUFFER', mean: 'NY-rush Monday — kiosk is fast, red-light queue isn’t' },
     ],
   },
   {
@@ -129,6 +157,12 @@ const BANDS = [
   {
     en: 'EAT', jp: '食',
     tiles: [
+      { kind: 'romaji', main: 'Dashi nuki de dekimasu ka?', lab: 'NO FISH STOCK?', mean: 'her magic words — dashi hides in everything', key: true },
+      {
+        kind: 'app', main: 'HappyCow', lab: 'VEG FINDER', mean: 'every vegan spot + live closures',
+        back: ['the red 🌱 cards came from here', 'check a shop’s page day-of — indie vegan places close unannounced', 'filter: vegan · veg-options'],
+      },
+      { kind: 'app', main: 'CoCo Ichibanya', lab: 'VEG-CURRY CHAIN', mean: 'vegan-spec roux · open even 1 Jan' },
       { kind: 'glyph', main: '食券', lab: 'TICKET MACHINE FIRST', mean: 'buy at the door, then sit' },
       { kind: 'kana', main: 'サンプル', lab: 'WINDOW FOOD', mean: 'take the staff out, point' },
       { kind: 'romaji', main: 'Osusume', lab: 'CHEF’S PICK', mean: 'ask it — get the best' },
