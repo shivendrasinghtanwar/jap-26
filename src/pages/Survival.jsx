@@ -121,8 +121,8 @@ const BANDS = [
         back: ['10% back later + member coupon at register', 'coupon ~7% watches/cameras — NOT Apple', 'register Cathay miles link BEFORE buying', 'pick CARD refund to dodge the cash-machine operator fee'],
       },
       {
-        kind: 'fact', main: '¥ or 💳', lab: 'CASH vs CARD REFUND', mean: 'cash = instant yen, small fee · card = days–weeks to INR',
-        back: ['cash: GLORY machine T2 3F landside 06–24h, Cash Japan airside 24h', 'only pays stores partnered with THAT operator', 'split: cash for the big Bic refund, card for Uniqlo/ASICS', 'decide per store at purchase — it locks in'],
+        kind: 'fact', main: '•4905', lab: 'REFUND → THIS CARD. ALWAYS.', mean: 'locked rule: every store, card refund to the Visa •4905', key: true,
+        back: ['say “credit card refund” at EVERY tax-free till', 'same card all trip — •4905 — never mix', 'arrives as JPY→INR in days–weeks (~2–3% FX, ~₹500–900 total)', 'zero cash machines at Narita — the kiosk scan is the only step'],
       },
       { kind: 'fact', main: '+60 min', lab: '4 JAN BUFFER', mean: 'NY-rush Monday — kiosk is fast, red-light queue isn’t' },
     ],
