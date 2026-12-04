@@ -89,7 +89,7 @@
     {
       "day": 2,
       "seq": 1,
-      "time": "07:00",
+      "time": "08:00",
       "title": "Breakfast",
       "place": "Comfort Hotel ERA Tokyo Higashi Kanda",
       "lat": 35.6945,
@@ -101,7 +101,7 @@
     {
       "day": 2,
       "seq": 2,
-      "time": "08:30",
+      "time": "09:35",
       "title": "JR Asakusabashi Station",
       "place": "JR Asakusabashi Station",
       "lat": 35.69858,
@@ -114,16 +114,16 @@
     {
       "day": 2,
       "seq": 3,
-      "time": "08:30",
-      "title": "Sumo wrestling experience",
-      "place": "Ryogoku / Kokugikan area",
-      "lat": 35.6967,
-      "lng": 139.7935,
+      "time": "10:00",
+      "title": "Sumo show — SUMOLAND EXPRESS (booked)",
+      "place": "SUMOLAND TOKYO EXPRESS, Eiko Building 2F, 3-25-8 Ryogoku, Sumida",
+      "lat": 35.6951,
+      "lng": 139.7939,
       "type": "experience",
       "costIncluded": true,
-      "notes": "approximate — venue not named; Ryogoku Kokugikan area",
+      "notes": "BOOKED ✓ 4 Dec — Japanticket #••3691, e-ticket ••1380, ¥18,000/2 PAID. 60-min show + wrestler photo session, doors ~09:45 — show the QR from the notice@japanticket.com email. Eiko Bldg 2-3F, 1 min from JR Ryogoku EAST exit. No refund on the day itself.",
       "blurb": "Ryogoku is the historic heartland of sumo, home to the Kokugikan national stadium and the training stables where visitors can watch wrestlers' intense morning practice.",
-      "transit": "Chuo-Sobu Local (yellow, toward Chiba) 1 stop to Ryogoku, ¥150 pp — West exit faces the Kokugikan. (Or skip the train: it's a 20-min walk all the way.)"
+      "transit": "Chuo-Sobu Local (yellow, toward Chiba) 1 stop Asakusabashi → Ryogoku, ~3 min, ¥150 pp. At Ryogoku take the EAST exit (東口) — NOT the West exit that faces the Kokugikan. Out of the East exit turn right along the station-front street: the Eiko Building (エイコービル) is ~60 m on the station side of the street, SUMOLAND sign at the door — reception on 2F. Total walk under 1 minute; doors 09:45."
     },
     {
       "day": 2,

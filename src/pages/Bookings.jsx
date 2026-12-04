@@ -124,11 +124,11 @@ const ITEMS = [
     link: 'https://www.tokyo-skytree.jp/en/ticket/' },
 
   // ——— Experiences & dining ———
-  { cat: 'Experiences & dining', jay: 'yes', kind: 'exp', d: 19.3, date: '19 Dec', time: 'morning',
-    place: 'Ryogoku, Tokyo', name: 'Sumo morning practice',
-    detail: 'Stables break from ~29 Dec · confirm venue',
-    platform: 'GetYourGuide', price: '~¥13,000 pp', inr: 15900, by: 'NOW', rank: 0,
-    link: 'https://www.getyourguide.com/s/?q=sumo%20morning%20practice%20tokyo' },
+  { cat: 'Experiences & dining', jay: 'yes', kind: 'exp', d: 19.3, date: '19 Dec', time: '10:00',
+    place: 'Ryogoku, Tokyo', name: 'Sumo show + wrestler photos', sub: 'SUMOLAND TOKYO EXPRESS',
+    detail: 'BOOKED 4 Dec · Japanticket #••3691 · e-ticket ••1380 · 60-min show + photo session, ex-pros, supervised by the 63rd Yokozuna · Eiko Bldg 2-3F, 1 min JR Ryogoku EAST exit · doors 09:45, show QR email · no refund on the day',
+    platform: 'Japanticket', price: '¥18,000/2 PAID', inr: 10390, by: 'BOOKED ✓', rank: 0, done: true,
+    link: 'https://e.japanticket.com/shops/SUMOLANDTOKYOEXPRESS/products/14889/' },
   { cat: 'Experiences & dining', jay: 'yes', kind: 'exp', d: 24.45, date: '24 Dec', time: '13:00',
     place: 'Gojozaka, Kyoto', name: 'Kimono rental', sub: 'Okamoto Main Shop',
     detail: 'BOOKED 30 Nov · Customer Code DPZ•••• · Couples Plan (Select × Men’s) + her hair styling · ¥9,856 PAY AT SHOP · dress 13:00 → Kiyomizu in kimono → return by 17:30 (same-day) → Tokiwa 18:30',
