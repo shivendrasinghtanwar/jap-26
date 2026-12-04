@@ -161,12 +161,25 @@ export default function Timeline({ meta, stops, flags, color, rating, dayCount, 
 
       <DayMeters rating={rating} />
 
-      {flags.map((f, i) => (
-        <div key={i} className={'flag flag-' + f.level}>
-          <span className="flag-icn">{f.level === 'alert' ? <AlertIcon /> : <InfoIcon />}</span>
-          <p>{f.text}</p>
-        </div>
-      ))}
+      {flags.length > 0 && (() => {
+        const nAlert = flags.filter(f => f.level === 'alert').length
+        return (
+          <details className={'flagbox' + (nAlert ? ' flagbox-alert' : '')}>
+            <summary className="flagbox-h">
+              <span className="flag-icn"><AlertIcon /></span>
+              HEADS-UP
+              <span className="flagbox-n">
+                {nAlert ? `${nAlert} alert${nAlert > 1 ? 's' : ''} · ` : ''}{flags.length} point{flags.length > 1 ? 's' : ''} — tap
+              </span>
+            </summary>
+            <ul>
+              {flags.map((f, i) => (
+                <li key={i} className={f.level === 'alert' ? 'fb-alert' : undefined}>{f.text}</li>
+              ))}
+            </ul>
+          </details>
+        )
+      })()}
 
       <ol className="tl-list" style={{ '--c': color }} ref={listRef}>
         {(eatsByIdx[-1] || []).map((e, i) => <EatCard key={'e-pre-' + i} e={e} />)}

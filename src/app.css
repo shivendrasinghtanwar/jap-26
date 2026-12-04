@@ -514,3 +514,30 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .tl-row-coffee .tl-card-eat .tl-title { color: #4c2d16; }
 .tl-eat-text { font-size: 0.76rem; line-height: 1.5; color: #6d4a3a; margin-top: 4px; }
 .tl-card-eat .tl-pin { color: #b5231f; }
+
+/* ── single heads-up box per day (replaces per-flag paragraphs) ── */
+.flagbox {
+  margin: 10px 0 2px;
+  padding: 9px 12px 10px;
+  border-radius: 10px;
+  background: #edf1e6;
+  border: 1px solid #d2dcc0;
+  color: #43522e;
+}
+.flagbox-alert { background: #fbeae4; border-color: #ecc5b8; color: #7c2d1c; }
+.flagbox-h {
+  display: flex; align-items: center; gap: 6px;
+  font: 700 0.62rem var(--sans); letter-spacing: 0.1em;
+  margin-bottom: 5px;
+}
+.flagbox ul { margin: 0; padding-left: 16px; }
+.flagbox li { font-size: 0.78rem; line-height: 1.45; margin: 3px 0; }
+.flagbox li.fb-alert { font-weight: 700; }
+.flagbox li::marker { color: currentColor; }
+.flagbox summary { cursor: pointer; list-style: none; user-select: none; }
+.flagbox summary::-webkit-details-marker { display: none; }
+.flagbox-h { margin-bottom: 0; }
+.flagbox[open] .flagbox-h { margin-bottom: 5px; }
+.flagbox-n { font-weight: 600; letter-spacing: 0.02em; opacity: 0.75; text-transform: none; margin-left: auto; }
+.flagbox summary::after { content: '▸'; margin-left: 6px; transition: transform 0.15s ease; }
+.flagbox[open] summary::after { transform: rotate(90deg); }
