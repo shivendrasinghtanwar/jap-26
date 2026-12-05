@@ -62,7 +62,7 @@ const BUDGET = [
   },
   {
     label: 'Experiences & entries',
-    basis: 'Kimono ₹5,820 + tea ceremony ₹4,630 BOOKED · still open: sumo, boat, temples & castles',
+    basis: 'Kimono ₹5,820 + tea ₹4,630 + sumo show ₹10,390 BOOKED · still open: boat, temples & castles, Shigetsu lunch',
     low: 38000,
     high: 50000,
   },
@@ -130,7 +130,7 @@ const LINE_ITEMS = [
 const WATCH_OUTS = [
   {
     title: 'Book-now queue',
-    body: 'Tokiwa 24 Dec dinner: NOW — slots draining. Sumo practice 19 Dec: this week. Shibuya Sky: Sat 5 Dec 20:30 IST sharp. Doomsday IMAX (30 Dec show): opens 27–28 Dec. Skytree 1 Jan: ~28 Dec on weather. Hotels, all 5 trains, parks, teamLab, kimono, tea: DONE.',
+    body: 'Tokiwa 24 Dec dinner: NOW — slots draining. Shibuya Sky: Sat 5 Dec 20:30 IST sharp. Shigetsu temple lunch: by ~12 Dec. Doomsday IMAX (30 Dec show): opens 27–28 Dec. Skytree 1 Jan: ~28 Dec on weather. Hotels, all 5 trains, parks, teamLab, kimono, tea, SUMO: DONE.',
   },
   {
     title: 'Dynamic park pricing',
@@ -175,7 +175,7 @@ export default function Costs() {
       <section className="notice" aria-label="Budget status">
         <span className="notice-mark" aria-hidden="true">&yen;</span>
         <div>
-          <p className="notice-title">Flights &middot; hotels &middot; all 5 trains &middot; parks &middot; kimono + tea &mdash; booked. Tables &amp; small tickets remain</p>
+          <p className="notice-title">Flights &middot; hotels &middot; all 5 trains &middot; parks &middot; kimono + tea + sumo &mdash; booked. Tables &amp; small tickets remain</p>
           <p>
             We dropped the agency package (quoted ~&#8377;11L) and self-book at
             market rates. <strong>&#8377;4.65L</strong> of the trip is locked
