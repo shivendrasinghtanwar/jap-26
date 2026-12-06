@@ -35,7 +35,7 @@ export const DAYS = [
 export const RATINGS = {
   1:  { score: 8, word: 'Smooth landing',  note: 'CX500 lands Narita T2 at 20:20 (ticketed); private car ~90 min to the hotel. Grab Welcome Suica at T2 arrivals; an early night beats jet lag.', cost: [6000, 12000],  costNote: 'dinner + Suica load' },
   2:  { score: 8, word: 'Strong day',      note: 'Saturday — sumo show BOOKED (10:00 Ryogoku, SUMOLAND Express). The staged show over a silent stable visit was the right call: English intro, real ex-pros, photos with the wrestlers.', cost: [5000, 18000],  costNote: 'meals + optional Skytree decks; sumo ¥18,000 prepaid' },
-  3:  { score: 9, word: 'Watches & sunset', note: 'Both anniversary watches bought on a normal retail day — Seiko Museum, Dream Square, then Bic for hers — and Shibuya Sky at golden hour to end it.', cost: [11000, 20000], costNote: 'meals + Shibuya Sky ¥5,200; watch budget separate' },
+  3:  { score: 9, word: 'Watches & blue hour', note: 'Both anniversary watches bought on a normal retail day — Seiko Museum, Dream Square, then Bic for hers — then the Scramble at street level and Shibuya Sky (BOOKED 16:40) as the city lights come on.', cost: [11000, 20000], costNote: 'meals; Shibuya Sky ¥6,800 prepaid; watch budget separate' },
   4:  { score: 8, word: 'Park on a school day', note: 'Monday inside the Christmas event — busy, but nothing like the weekend. Rope-drop at 07:50 (posted open 09:00 but gates move early); Premier Access now ¥2–2.5k/ride — budget ~¥15k for Soaring + Anna&Elsa + Believe! seats.', cost: [31000, 41000], costNote: 'tickets ¥24,800 + transfer + park food' },
   5:  { score: 9, word: 'Postcard day',    note: 'Late-December Fuji visibility is the best of the year; 398 steps to Chureito — dress for −5 °C.', cost: [5000, 11000],  costNote: 'meals' },
   6:  { score: 8, word: 'Sunrise to snow garden', note: 'Oishi Park at first light for Fuji, then the ride to Kanazawa — Kenrokuen’s yukitsuri at golden hour, Higashi Chaya after dark.', cost: [6000, 13000],  costNote: 'meals + Kenrokuen ¥640' },
@@ -69,7 +69,8 @@ export const FLAGS = {
     { level: 'info',  text: 'No refund on the day itself; cancel link lives in the email until then.' },
   ],
   3:  [
-    { level: 'alert', text: '⏰ Shibuya Sky 20 Dec tickets drop 6 Dec 00:00 JST = Sat 5 Dec 20:30 IST — sell out in minutes.' },
+    { level: 'info',  text: 'Shibuya Sky BOOKED ✓ — 16:40–16:59 entry (#••99WE). PASSPORTS at the gate, no QR. Be on 14F by 16:35; late = reassigned.' },
+    { level: 'info',  text: 'Order flipped: Hachiko + Scramble at 16:00 FIRST, then up for blue hour — sunset 16:32, city lights switch on while you are on the roof.' },
     { level: 'info',  text: 'Seiko Museum opens 10:30 — reserve the free first slot online.' },
     { level: 'info',  text: 'Call Bic ahead for the 100-piece Yukiakari.' },
     { level: 'alert', text: '💳 Every tax-free till: “credit card refund” → Visa •4905. Never cash, never mix.' },
@@ -95,7 +96,7 @@ export const FLAGS = {
     { level: 'info',  text: 'Kenrokuen ¥320 pp — daytime yukitsuri is the show (night light-up is February).' },
   ],
   7:  [
-    { level: 'alert', text: 'Book Tokiwa Christmas-Eve dinner NOW — TableCheck, slots draining.' },
+    { level: 'alert', text: 'Xmas-Eve dinner: Okura/Tokiwa DROPPED. Book Vegan Ramen UZU 18:00 course (¥8,800 pp, TableCheck) NOW — backup Tousuiro Kiyamachi via hotel phone.' },
     { level: 'info',  text: 'Zero-slack day: leave Kiyomizu slopes by 15:05 — tea DOORS 15:25 SHARP, latecomers forfeit.' },
     { level: 'info',  text: 'Wear the dinner outfit to the kimono shop — they locker your clothes.' },
     { level: 'info',  text: 'Midnight mass 21:00, Kawaramachi Cathedral (400 m from the Okura) — confirm +81 75-231-4785.' },
