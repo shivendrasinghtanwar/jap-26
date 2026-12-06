@@ -59,12 +59,14 @@ const BUDGET = [
     basis: 'Shibuya Sky ₹3,920 BOOKED · Skytree 1 Jan (~28 Dec) · Doomsday IMAX GT (27–28 Dec)',
     low: 9500,
     high: 11000,
+    paid: 3920,
   },
   {
     label: 'Experiences & entries',
     basis: 'Kimono ₹5,820 + tea ₹4,630 + sumo show ₹10,390 BOOKED · still open: boat, temples & castles, Shigetsu lunch',
     low: 38000,
     high: 50000,
+    paid: 20840,
   },
   {
     label: 'Fuji-day guide (optional)',
@@ -153,7 +155,7 @@ const WATCH_OUTS = [
 export default function Costs() {
   const budgetLow = BUDGET.reduce((s, b) => s + b.low, 0)
   const budgetHigh = BUDGET.reduce((s, b) => s + b.high, 0)
-  const actualSoFar = BUDGET.reduce((s, b) => s + (b.actual || 0), 0)
+  const actualSoFar = BUDGET.reduce((s, b) => s + (b.actual ?? b.paid ?? 0), 0)
   // live range: actual where locked, predicted range for the rest
   const effLow = BUDGET.reduce((s, b) => s + (b.actual ?? b.low), 0)
   const effHigh = BUDGET.reduce((s, b) => s + (b.actual ?? b.high), 0)
@@ -178,7 +180,7 @@ export default function Costs() {
           <p className="notice-title">Flights &middot; hotels &middot; all 5 trains &middot; parks &middot; kimono + tea + sumo &mdash; booked. Tables &amp; small tickets remain</p>
           <p>
             We dropped the agency package (quoted ~&#8377;11L) and self-book at
-            market rates. <strong>&#8377;4.65L</strong> of the trip is locked
+            market rates. <strong>&#8377;{(actualSoFar / 100000).toFixed(2)}L</strong> of the trip is locked
             &mdash; same itinerary, roughly <strong>half the price</strong>.
           </p>
         </div>
@@ -210,7 +212,9 @@ export default function Costs() {
                 <td className="num">
                   {item.actual != null
                     ? <strong className="actual">{inr(item.actual)}</strong>
-                    : <span className="pending">—</span>}
+                    : item.paid
+                      ? <><strong className="actual">{inr(item.paid)}</strong><span className="pending"> so far</span></>
+                      : <span className="pending">—</span>}
                 </td>
               </tr>
             ))}
