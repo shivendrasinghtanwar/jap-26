@@ -56,7 +56,7 @@ const BUDGET = [
   },
   {
     label: 'Sky decks & IMAX',
-    basis: 'Shibuya Sky ₹3,920 BOOKED · Skytree 1 Jan (~28 Dec) · Doomsday IMAX GT (27–28 Dec)',
+    basis: 'Shibuya Sky ₹3,920 BOOKED · Skytree 1 Jan (~28 Dec) · Doomsday Dolby/Infinity Vision Shinjuku (sale 27 Dec 20:30 IST)',
     low: 9500,
     high: 11000,
     paid: 3920,
@@ -114,7 +114,7 @@ const LINE_ITEMS = [
     tag: null,
   },
   {
-    label: 'Doomsday IMAX GT · 30 Dec',
+    label: 'Doomsday Dolby Cinema · 30 Dec',
     basis: '2 tickets, Grand Cinema Sunshine Ikebukuro — booking opens 27–28 Dec',
     low: 6000,
     high: 7000,
@@ -132,7 +132,7 @@ const LINE_ITEMS = [
 const WATCH_OUTS = [
   {
     title: 'Book-now queue',
-    body: 'Christmas-Eve dinner (UZU vegan ramen course, TableCheck): NOW. Shigetsu temple lunch: by ~12 Dec. Doomsday IMAX (30 Dec show): opens 27–28 Dec. Skytree 1 Jan: ~28 Dec on weather. Hotels, all 5 trains, parks, teamLab, kimono, tea, sumo, Shibuya Sky: DONE.',
+    body: 'Christmas-Eve dinner (UZU vegan ramen course, TableCheck): NOW. Shigetsu temple lunch: by ~12 Dec. Doomsday Shinjuku Dolby/IV (30 Dec show): sale 27 Dec 20:30 IST. Skytree 1 Jan: ~28 Dec on weather. Hotels, all 5 trains, parks, teamLab, kimono, tea, sumo, Shibuya Sky: DONE.',
   },
   {
     title: 'Dynamic park pricing',
