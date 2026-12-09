@@ -7,82 +7,6 @@ import React, { useState } from 'react'
 
 const BANDS = [
   {
-    en: 'TOILET', jp: '便所',
-    tiles: [
-      { kind: 'glyph', main: '流す', lab: 'FLUSH', mean: 'often a wall button / sensor', key: true },
-      { kind: 'glyph', main: '大', lab: 'BIG FLUSH' },
-      { kind: 'glyph', main: '小', lab: 'SMALL FLUSH' },
-      { kind: 'glyph', main: '止', lab: 'STOP', mean: 'your undo button' },
-      { kind: 'kana', main: 'おしり', lab: 'REAR WASH' },
-      { kind: 'kana', main: 'ビデ', lab: 'FRONT WASH' },
-      { kind: 'kana', main: '乾燥', lab: 'DRYER' },
-      { kind: 'kana', main: '音姫', lab: 'FAKE SOUND', mean: 'privacy sound — does NOT flush' },
-      { kind: 'glyph', main: '呼出', lab: 'STAFF CALL', mean: 'never the flush. it’s red.', danger: true },
-      { kind: 'glyph', main: '👋', ja: false, lab: 'NO BUTTON?', mean: 'wave at the wall sensor' },
-      { kind: 'app', main: 'Flush', chips: [{ t: 'iOS' }, { t: 'AND' }], lab: 'TOILET FINDER', mean: '200k+ mapped, works offline' },
-    ],
-  },
-  {
-    en: 'PHRASES', jp: '言葉',
-    tiles: [
-      { kind: 'romaji', main: 'Sumimasen', lab: 'EXCUSE ME · SORRY', mean: 'the word that does everything', key: true },
-      { kind: 'romaji', main: 'Arigatou gozaimasu', lab: 'THANK YOU', mean: '(polite)' },
-      { kind: 'romaji', main: 'Kore kudasai', lab: 'THIS ONE, PLEASE', mean: '+ point. orders anything' },
-      { kind: 'romaji', main: 'Daijoubu desu', lab: 'NO THANKS', mean: 'refuses the bag, the upsell' },
-      { kind: 'romaji', main: 'Toire wa doko?', lab: 'WHERE’S THE TOILET' },
-      { kind: 'romaji', main: 'Oishii!', lab: 'DELICIOUS', mean: 'say it — chefs light up' },
-      { kind: 'romaji', main: 'Moshi moshi', lab: 'HELLO', mean: 'PHONE only, never in person' },
-    ],
-  },
-  {
-    en: 'APPS · EVERY DAY', jp: 'アプリ', wide: true,
-    tiles: [
-      { kind: 'app', main: 'Google Maps', lab: 'NAVIGATION', mean: 'platforms, car positions, exact fares' },
-      {
-        kind: 'app', main: 'Google Translate', chips: [{ t: 'OFFLINE PACK' }], lab: 'TRANSLATE', mean: 'camera mode = live English',
-        back: ['download the Japanese offline pack', 'camera mode: menus, signs, machines', 'conversation mode: hand over the phone', 'or type English, show the screen'],
-      },
-      {
-        kind: 'app', main: 'NAVITIME', lab: 'JAPAN TRAVEL', mean: 'where Google Maps runs thin',
-        back: ['tells you which car to board', 'Fuji / Kawaguchiko bus times', 'free tier is enough'],
-      },
-      { kind: 'app', main: 'GO', lab: 'TAXI', mean: 'English UI, foreign cards OK' },
-      { kind: 'app', main: 'Flush', lab: 'TOILETS', mean: 'nearest toilet, works offline' },
-      { kind: 'app', main: 'Kuli Kuli', lab: 'MENU DECODER', mean: 'handwritten signs, labels, fortune slips' },
-      { kind: 'app', main: 'Tabelog', lab: 'FOOD RATINGS', mean: '3.5+ = queue-worthy' },
-      { kind: 'app', main: 'Payke', lab: 'BARCODES', mean: 'scan → English at drugstores' },
-    ],
-  },
-  {
-    en: 'APPS · TICKET DAYS', jp: '指定日', wide: true,
-    tiles: [
-      {
-        kind: 'app', main: 'Disney Resort', chips: [{ t: 'IN-PARK ONLY', park: true }], lab: 'DPA', mean: 'Premier Access sold in-app only',
-        back: ['MyDisney account before the flight', 'load BOTH cards', 'foreign cards flaky — backup ready'],
-      },
-      {
-        kind: 'app', main: 'USJ', chips: [{ t: 'APP-ONLY', park: true }], lab: 'NINTENDO WORLD', mean: 'timed entry lives in-app',
-        back: ['register the pass 28 Dec morning', 'paper machines gone since Jan 2026', 'uninstall mid-day = ticket voids'],
-      },
-      {
-        kind: 'app', main: 'teamLab', chips: [{ t: 'IN-MUSEUM' }], lab: 'QUEUE TICKETS', mean: 'skips lines for big rooms',
-        back: ['entry itself = QR e-ticket', 'app issues numbered queue tickets', 'download before NYE crowds'],
-      },
-      {
-        kind: 'app', main: 'smartEX', chips: [{ t: 'TEST AT HOME' }], lab: 'SHINKANSEN', mean: 'Tokaido seats, booked from India',
-        back: ['Amex best — foreign Visa/MC flaky', 'Klook is the fallback', 'links her Wallet Suica → tap gates'],
-      },
-      {
-        kind: 'app', main: 'Eki-net', chips: [{ t: 'WEBSITE' }], lab: 'KANAZAWA LEG', mean: 'English website, not the app',
-        back: ['books the Kanazawa trains', 'the app is JP-store-only', 'use the English website'],
-      },
-      {
-        kind: 'app', main: 'Visit Japan Web', chips: [{ t: 'WEB' }], lab: 'ARRIVAL', mean: 'immigration + customs QR',
-        back: ['both of us', 'fill in before landing', 'QR at Narita counters'],
-      },
-    ],
-  },
-  {
     en: 'MONEY', jp: '金',
     tiles: [
       {
@@ -131,8 +55,8 @@ const BANDS = [
     en: 'TRANSIT', jp: '駅',
     tiles: [
       {
-        kind: 'app', main: 'Suica · her iPhone', chips: [{ t: 'PRE-FLIGHT' }], lab: 'MOBILE SUICA', mean: 'add to Wallet before flying',
-        back: ['Wallet → + → Transit → Suica', 'do it before flying', 'top up with Apple Pay'],
+        kind: 'app', main: 'Suica · her iPhone', chips: [{ t: 'NARITA T2' }], lab: 'PLASTIC → WALLET', mean: 'buy a regular Suica, transfer it in',
+        back: ['JR East machine: regular Suica ¥500 + ¥1,500', 'Wallet → + → Transit → Suica → Transfer Existing Card', 'top up with CASH at 7-Eleven ATMs'],
       },
       {
         kind: 'app', main: 'Welcome Suica · him', chips: [{ t: 'NARITA T2' }], lab: 'PHYSICAL CARD', mean: 'his S23 has no FeliCa',
@@ -152,6 +76,54 @@ const BANDS = [
       { kind: 'glyph', main: '静', lab: 'SILENT TRAINS', mean: 'manner mode, whispers, no calls' },
       { kind: 'glyph', main: '並', lab: 'PAINTED LINES', mean: 'the door stops exactly there' },
       { kind: 'kana', main: '左 / 右', lab: 'ESCALATOR — IT FLIPS', mean: 'stand LEFT Tokyo · RIGHT Osaka', key: true },
+    ],
+  },
+  {
+    en: 'APPS · TICKET DAYS', jp: '指定日', wide: true,
+    tiles: [
+      {
+        kind: 'app', main: 'Disney Resort', chips: [{ t: 'IN-PARK ONLY', park: true }], lab: 'DPA', mean: 'Premier Access sold in-app only',
+        back: ['MyDisney account before the flight', 'load BOTH cards', 'foreign cards flaky — backup ready'],
+      },
+      {
+        kind: 'app', main: 'USJ', chips: [{ t: 'APP-ONLY', park: true }], lab: 'NINTENDO WORLD', mean: 'timed entry lives in-app',
+        back: ['register the pass 28 Dec morning', 'paper machines gone since Jan 2026', 'uninstall mid-day = ticket voids'],
+      },
+      {
+        kind: 'app', main: 'teamLab', chips: [{ t: 'IN-MUSEUM' }], lab: 'QUEUE TICKETS', mean: 'skips lines for big rooms',
+        back: ['entry itself = QR e-ticket', 'app issues numbered queue tickets', 'download before NYE crowds'],
+      },
+      {
+        kind: 'app', main: 'smartEX', chips: [{ t: 'TEST AT HOME' }], lab: 'SHINKANSEN', mean: 'Tokaido seats, booked from India',
+        back: ['Amex best — foreign Visa/MC flaky', 'Klook is the fallback', 'tap gates with the Suica attached to the ticket'],
+      },
+      {
+        kind: 'app', main: 'Eki-net', chips: [{ t: 'WEBSITE' }], lab: 'KANAZAWA LEG', mean: 'English website, not the app',
+        back: ['books the Kanazawa trains', 'the app is JP-store-only', 'use the English website'],
+      },
+      {
+        kind: 'app', main: 'Visit Japan Web', chips: [{ t: 'WEB' }], lab: 'ARRIVAL', mean: 'immigration + customs QR',
+        back: ['both of us', 'fill in before landing', 'QR at Narita counters'],
+      },
+    ],
+  },
+  {
+    en: 'APPS · EVERY DAY', jp: 'アプリ', wide: true,
+    tiles: [
+      { kind: 'app', main: 'Google Maps', lab: 'NAVIGATION', mean: 'platforms, car positions, exact fares' },
+      {
+        kind: 'app', main: 'Google Translate', chips: [{ t: 'OFFLINE PACK' }], lab: 'TRANSLATE', mean: 'camera mode = live English',
+        back: ['download the Japanese offline pack', 'camera mode: menus, signs, machines', 'conversation mode: hand over the phone', 'or type English, show the screen'],
+      },
+      {
+        kind: 'app', main: 'NAVITIME', lab: 'JAPAN TRAVEL', mean: 'where Google Maps runs thin',
+        back: ['tells you which car to board', 'Fuji / Kawaguchiko bus times', 'free tier is enough'],
+      },
+      { kind: 'app', main: 'GO', lab: 'TAXI', mean: 'English UI, foreign cards OK' },
+      { kind: 'app', main: 'Flush', lab: 'TOILETS', mean: 'nearest toilet, works offline' },
+      { kind: 'app', main: 'Kuli Kuli', lab: 'MENU DECODER', mean: 'handwritten signs, labels, fortune slips' },
+      { kind: 'app', main: 'Tabelog', lab: 'FOOD RATINGS', mean: '3.5+ = queue-worthy' },
+      { kind: 'app', main: 'Payke', lab: 'BARCODES', mean: 'scan → English at drugstores' },
     ],
   },
   {
@@ -176,12 +148,15 @@ const BANDS = [
     ],
   },
   {
-    en: 'STREET', jp: '道',
+    en: 'PHRASES', jp: '言葉',
     tiles: [
-      { kind: 'fact', main: '0', lab: 'TRASH BINS', mean: 'carry a konbini bag' },
-      { kind: 'kana', main: '食べ歩き', lab: 'NO EAT-AND-WALK', mean: 'stand aside, finish, then move' },
-      { kind: 'glyph', main: '旅券', lab: 'PASSPORT ON YOU', mean: 'the law — and the discount' },
-      { kind: 'kana', main: 'コンビニ', lab: '24/7 LIFELINE', mean: 'breakfast · ATM · toilet · coffee' },
+      { kind: 'romaji', main: 'Sumimasen', lab: 'EXCUSE ME · SORRY', mean: 'the word that does everything', key: true },
+      { kind: 'romaji', main: 'Arigatou gozaimasu', lab: 'THANK YOU', mean: '(polite)' },
+      { kind: 'romaji', main: 'Kore kudasai', lab: 'THIS ONE, PLEASE', mean: '+ point. orders anything' },
+      { kind: 'romaji', main: 'Daijoubu desu', lab: 'NO THANKS', mean: 'refuses the bag, the upsell' },
+      { kind: 'romaji', main: 'Toire wa doko?', lab: 'WHERE’S THE TOILET' },
+      { kind: 'romaji', main: 'Oishii!', lab: 'DELICIOUS', mean: 'say it — chefs light up' },
+      { kind: 'romaji', main: 'Moshi moshi', lab: 'HELLO', mean: 'PHONE only, never in person' },
     ],
   },
   {
@@ -204,6 +179,31 @@ const BANDS = [
       { kind: 'app', main: 'NERV', lab: 'QUAKE WARNING', mean: 'fastest early-warning in English' },
       { kind: 'app', main: 'Uber Eats', lab: 'SAFETY NET', mean: 'home account works · NYE dinner' },
       { kind: 'app', main: 'WeatherJapan', lab: 'SEE FUJI?', mean: 'pair with Windy’s cloud layer' },
+    ],
+  },
+  {
+    en: 'STREET', jp: '道',
+    tiles: [
+      { kind: 'fact', main: '0', lab: 'TRASH BINS', mean: 'carry a konbini bag' },
+      { kind: 'kana', main: '食べ歩き', lab: 'NO EAT-AND-WALK', mean: 'stand aside, finish, then move' },
+      { kind: 'glyph', main: '旅券', lab: 'PASSPORT ON YOU', mean: 'the law — and the discount' },
+      { kind: 'kana', main: 'コンビニ', lab: '24/7 LIFELINE', mean: 'breakfast · ATM · toilet · coffee' },
+    ],
+  },
+  {
+    en: 'TOILET', jp: '便所',
+    tiles: [
+      { kind: 'glyph', main: '流す', lab: 'FLUSH', mean: 'often a wall button / sensor', key: true },
+      { kind: 'glyph', main: '大', lab: 'BIG FLUSH' },
+      { kind: 'glyph', main: '小', lab: 'SMALL FLUSH' },
+      { kind: 'glyph', main: '止', lab: 'STOP', mean: 'your undo button' },
+      { kind: 'kana', main: 'おしり', lab: 'REAR WASH' },
+      { kind: 'kana', main: 'ビデ', lab: 'FRONT WASH' },
+      { kind: 'kana', main: '乾燥', lab: 'DRYER' },
+      { kind: 'kana', main: '音姫', lab: 'FAKE SOUND', mean: 'privacy sound — does NOT flush' },
+      { kind: 'glyph', main: '呼出', lab: 'STAFF CALL', mean: 'never the flush. it’s red.', danger: true },
+      { kind: 'glyph', main: '👋', ja: false, lab: 'NO BUTTON?', mean: 'wave at the wall sensor' },
+      { kind: 'app', main: 'Flush', chips: [{ t: 'iOS' }, { t: 'AND' }], lab: 'TOILET FINDER', mean: '200k+ mapped, works offline' },
     ],
   },
 ]

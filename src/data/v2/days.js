@@ -57,11 +57,10 @@ export const RATINGS = {
 // One SHORT point per entry — Timeline renders each day's flags as a single heads-up box.
 export const FLAGS = {
   1:  [
-    { level: 'info',  text: 'TICKETED: CX672 HYD 02:05 → HKG → CX500 lands NRT T2 20:20 (PNR EC••••).' },
-    { level: 'info',  text: 'Bags: 1×23 kg checked + 7 kg cabin each (Economy Light).' },
-    { level: 'info',  text: '🚕 CAR BOOKED (Klook/Miu Tours, Alphard): name board at the T2 arrivals gate, waits 90 min from landing. WhatsApp the operator via the Klook app once through customs. Hotel ~23:00, eat light, sleep.' },
-    { level: 'info',  text: 'Grab a PHYSICAL Welcome Suica for Shivendra at T2 arrivals tonight.' },
-    { level: 'alert', text: '🛂 Immigration: make sure BOTH passports get the landing-permission SEAL (ask if e-gate skips it). At the hotel: photo the seals → Visit Japan Web → Tax-free shopping → register both. Stores scan this QR.' },
+    { level: 'info',  text: 'TICKETED: CX672 HYD 02:05 → HKG → CX500 lands NRT T2 20:20 (PNR EC••••). Bags: 1×23 kg + 7 kg cabin each.' },
+    { level: 'alert', text: '🛬 ARRIVALS CHECKLIST (20 min, in order): immigration QR + landing STICKER in both passports → customs QR → ¥30,000 from the Seven Bank ATM with Divyani\'s Niyo card → Suica for both at B1 (his Welcome Suica · her regular Suica, then transfer it into Apple Wallet) → WhatsApp the car operator → find the Tanwar name board.' },
+    { level: 'info',  text: '🚕 CAR BOOKED (Klook / Miu Tours, Alphard): driver at the T2 arrivals gate with a name board, waits 90 min from landing. Hotel ~23:00.' },
+    { level: 'alert', text: '🏨 AT THE HOTEL, 10 min before sleep: (a) photo the landing stickers → Visit Japan Web → Tax-free shopping → register both. (b) ' + 'Attach both Suica numbers to the 22-Dec and 23-Dec train tickets on the JR East site (Eki-net → Your Reservations). Her number: Wallet → Suica → ⓘ. His: printed on the card back.' },
     { level: 'info',  text: '📱 From tomorrow, 08:30 daily: Burgundy-512 stock check (Yodobashi app · Bic · Apple).' },
   ],
   2:  [
@@ -90,7 +89,7 @@ export const FLAGS = {
     { level: 'info',  text: 'After Chureito: target the 13:52 Fujikyu local (hourly — miss it, lose ~50 min).' },
   ],
   6:  [
-    { level: 'alert', text: 'LINK BOTH SUICA NUMBERS in Eki-net before today — Kagayaki gate = Suica tap.' },
+    { level: 'alert', text: 'Both Suica numbers must already be attached to this ticket on the JR East site (done night 1). Gate opens on the Suica tap — no paper.' },
     { level: 'info',  text: 'Shuttle 08:00 → station for the booked 08:40 bus (Klook QR).' },
     { level: 'info',  text: 'Bus late? Eki-net seats change FREE before departure — rebook the next Kagayaki.' },
     { level: 'info',  text: 'Evening: collect 24-Dec paper tickets at the Kanazawa machine (physical Visa •4905 + PIN).' },

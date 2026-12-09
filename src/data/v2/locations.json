@@ -76,7 +76,20 @@
     {
       "day": 1,
       "seq": 2,
-      "time": "21:15",
+      "time": "21:00",
+      "title": "Narita T2 arrivals — the 20-minute checklist",
+      "place": "Narita Airport Terminal 2 arrivals hall",
+      "lat": 35.7719,
+      "lng": 140.3929,
+      "type": "airport",
+      "costIncluded": null,
+      "notes": "1) IMMIGRATION: show the Visit Japan Web immigration QR. Make sure BOTH passports get the landing-permission sticker — if the e-gate skips it, ask the officer. 2) CUSTOMS: show the Visit Japan Web customs QR, one per person. 3) CASH: Seven Bank ATM in the arrivals hall → Divyani's Niyo DCB card → English → Withdrawal → Savings → ¥30,000. If it offers to convert to INR, say NO (charge in yen). 4) SUICA, down the escalator to the station level (B1): Shivendra → Welcome Suica from the red machine (no deposit, load ¥3,000). Divyani → a REGULAR Suica from the JR East black ticket machine or the JR EAST Travel Service Center (¥500 deposit + ¥1,500 load), then on her iPhone: Wallet → + → Transit Card → Suica → TRANSFER EXISTING CARD → hold the plastic card to the top of the phone. The plastic is now dead, the Wallet card is live; top it up later with cash at any 7-Eleven ATM or konbini till. 5) PHONE: roaming/eSIM on → WhatsApp the Miu Tours operator 'through customs, coming out'. 6) Find the 'Tanwar' name board at the arrivals gate. RUNNING LATE (immigration took over 60 min)? Skip step 4 — buy both Suica at Bakurocho JR station tomorrow morning instead.",
+      "blurb": "Six small jobs between the plane and the car. The 90-minute driver wait starts at landing, so keep it to 20 minutes."
+    },
+    {
+      "day": 1,
+      "seq": 3,
+      "time": "21:25",
       "title": "Private car to the hotel — check-in & sleep",
       "place": "Comfort Hotel ERA Tokyo Higashi Kanda",
       "lat": 35.6945,
@@ -709,7 +722,7 @@
       "lng": 139.7671,
       "type": "transit",
       "costIncluded": true,
-      "notes": "BOOKED: Kagayaki 531, dep 11:48, Car 3 seats 9D+9E (¥28,400/2 e-ticket — link both Suica numbers in Eki-net before today, gates open on IC tap). Ekiben run before boarding. If the bus runs late: Eki-net reserved seats change FREE before departure — rebook the next Kagayaki in the app instead of panicking.",
+      "notes": "BOOKED: Kagayaki 531, dep 11:48, Car 3 seats 9D+9E (¥28,400/2 e-ticket — both Suica numbers were attached to this ticket on the JR East site on night 1 — the gate opens on the Suica tap). Ekiben run before boarding. If the bus runs late: Eki-net reserved seats change FREE before departure — rebook the next Kagayaki in the app instead of panicking.",
       "blurb": "Kawaguchiko Station is the gateway terminus of the Fuji Five Lakes region, linked to Tokyo by the direct Fuji Excursion limited express and highway buses.",
       "transit": "Highway bus 1312 (booked) Kawaguchiko Stn 08:40 → Busta Shinjuku 10:25; escalator down into JR Shinjuku, Chuo Rapid → Tokyo Stn, 14 min, ¥210 (Suica); follow the blue Hokuriku Shinkansen signs ~10 min to the gates."
     },

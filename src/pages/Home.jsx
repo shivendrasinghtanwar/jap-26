@@ -91,7 +91,7 @@ export default function Home() {
         </a>
         <a className="home-card" href="#/survival">
           <h3>Survival</h3>
-          <p>Toilet kanji, seven phrases, the app stack, Suica rules — one fact per card.</p>
+          <p>Money & tax refund first, then Suica, the app stack, veg phrases, toilet kanji — one fact per card.</p>
           <span className="home-card-go">The decoder →</span>
         </a>
       </section>
