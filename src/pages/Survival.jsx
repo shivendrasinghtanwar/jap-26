@@ -91,7 +91,7 @@ const BANDS = [
     tiles: [
       {
         kind: 'app', main: 'Welcome Suica ×2', chips: [{ t: 'NARITA T2 · B1' }], lab: 'ONE CARD EACH', mean: 'plastic, no deposit, valid 28 days', key: true,
-        back: ['red machine at the station level', 'load ¥3,000 each, cash or card', 'top up at any station machine / konbini', 'no refund — spend it down on day 18'],
+        back: ['red machine at the station level', 'load ¥6,000 each — Fuji fare comes off it', 'top up at any station machine / konbini', 'no refund — spend it down on day 18'],
       },
       {
         kind: 'app', main: 'Tap in · tap out', chips: [{ t: 'EVERY GATE' }], lab: 'HOW IT WORKS', mean: 'fare is taken at the exit gate',
