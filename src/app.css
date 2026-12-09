@@ -411,6 +411,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 
 /* ——— responsive ——— */
 .map-drag { display: none; }
+.map-toggle { display: none; }
 @media (max-width: 880px) {
   .main { grid-template-columns: 1fr; grid-template-rows: var(--maph, 38vh) 24px 1fr; }
   .pane-map { order: -2; border-left: none; }
@@ -426,6 +427,19 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
     background: color-mix(in srgb, var(--ink-soft) 55%, var(--line));
   }
   .map-drag:active span { background: var(--shu); }
+  /* "Hide map": collapse the map row and hand the screen to the timeline */
+  .map-drag { position: relative; }
+  .map-toggle {
+    display: inline-flex; align-items: center; position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+    font: 600 11px/1 var(--sans); letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--ink-soft); background: var(--paper); border: 1px solid var(--line); border-radius: 99px;
+    padding: 5px 10px; min-height: 24px; cursor: pointer; touch-action: manipulation;
+  }
+  .main.map-off { grid-template-rows: 0 34px 1fr; }
+  .main.map-off .pane-map { display: none; }
+  .main.map-off .map-drag { cursor: default; }
+  .main.map-off .map-drag > span { display: none; }
+  .main.map-off .map-toggle { position: static; transform: none; color: var(--shu); border-color: var(--shu); }
   .pane-left { order: 1; }
   .chip { height: 40px; min-width: 42px; }
 }

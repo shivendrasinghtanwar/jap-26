@@ -88,6 +88,18 @@ export default function MapPage() {
       return Number.isFinite(v) && v >= 120 && v <= 900 ? v : null
     } catch { return null }
   })
+  // mobile: hide the map entirely and give the whole screen to the day's timeline
+  const [mapOff, setMapOff] = useState(() => {
+    try { return localStorage.getItem('jap26.mapoff') === '1' } catch { return false }
+  })
+  const toggleMap = () => {
+    setMapOff(v => {
+      const n = !v
+      try { localStorage.setItem('jap26.mapoff', n ? '1' : '0') } catch { /* private mode */ }
+      setTimeout(() => window.dispatchEvent(new Event('resize')), 60) // Leaflet re-measures when shown again
+      return n
+    })
+  }
   const onGrip = (e) => {
     e.preventDefault()
     const main = mainRef.current
@@ -127,7 +139,7 @@ export default function MapPage() {
           />
         </div>
       </div>
-      <main className="main" ref={mainRef} style={mapH ? { '--maph': mapH + 'px' } : undefined}>
+      <main className={'main' + (mapOff ? ' map-off' : '')} ref={mainRef} style={mapH ? { '--maph': mapH + 'px' } : undefined}>
         <section className="pane-left" key={day}>
           {day === 0 ? (
             <Overview
@@ -157,8 +169,17 @@ export default function MapPage() {
             />
           )}
         </section>
-        <div className="map-drag" role="separator" aria-label="Drag to resize the map" onPointerDown={onGrip}>
+        <div className="map-drag" role="separator" aria-label="Drag to resize the map" onPointerDown={mapOff ? undefined : onGrip}>
           <span />
+          <button
+            type="button"
+            className="map-toggle"
+            onPointerDown={(e) => e.stopPropagation()}
+            onClick={(e) => { e.stopPropagation(); toggleMap() }}
+            aria-pressed={mapOff}
+          >
+            {mapOff ? '▲ Show map' : 'Hide map ▼'}
+          </button>
         </div>
         <section className="pane-map">
           <MapView
