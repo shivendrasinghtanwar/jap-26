@@ -58,10 +58,11 @@ export const RATINGS = {
 export const FLAGS = {
   1:  [
     { level: 'info',  text: 'TICKETED: CX672 HYD 02:05 → HKG → CX500 lands NRT T2 20:20 (PNR EC••••). Bags: 1×23 kg + 7 kg cabin each.' },
-    { level: 'alert', text: '🛬 ARRIVALS CHECKLIST (20 min, in order): immigration QR + landing STICKER in both passports → customs QR → ¥30,000 from the Seven Bank ATM with Divyani\'s Niyo card → Suica for both at B1 (his Welcome Suica · her regular Suica, then transfer it into Apple Wallet) → WhatsApp the car operator → find the Tanwar name board.' },
+    { level: 'alert', text: '🛬 ARRIVALS CHECKLIST (20 min, in order): immigration QR + landing STICKER in both passports → customs QR → ¥30,000 from the Seven Bank ATM with Divyani\'s Niyo card → two Welcome Suicas from the red machine at B1 (¥3,000 each) → WhatsApp the car operator → find the Tanwar name board.' },
     { level: 'info',  text: '🚕 CAR BOOKED (Klook / Miu Tours, Alphard): driver at the T2 arrivals gate with a name board, waits 90 min from landing. Hotel ~23:00.' },
-    { level: 'alert', text: '🏨 AT THE HOTEL, 10 min before sleep: (a) photo the landing stickers → Visit Japan Web → Tax-free shopping → register both. (b) ' + 'Attach both Suica numbers to the 22-Dec and 23-Dec train tickets on the JR East site (Eki-net → Your Reservations). Her number: Wallet → Suica → ⓘ. His: printed on the card back.' },
+    { level: 'alert', text: '🏨 AT THE HOTEL, 10 min before sleep: (a) photo the landing stickers → Visit Japan Web → Tax-free shopping → register both. (b) Attach both Suica numbers (printed on the back of each card, JE…) to the 22-Dec and 23-Dec train tickets on the JR East site (Eki-net → Your Reservations).' },
     { level: 'info',  text: '📱 From tomorrow, 08:30 daily: Burgundy-512 stock check (Yodobashi app · Bic · Apple).' },
+    { level: 'info',  text: '📲 Tonight on hotel Wi-Fi: GO taxi app verification · USJ app + MyDisney accounts ready (passes get scanned in the night before each park).' },
   ],
   2:  [
     { level: 'info',  text: 'SUMO BOOKED ✓ 10:00 — Japanticket #••3691 · show the QR email at the door.' },
@@ -80,9 +81,12 @@ export const FLAGS = {
     { level: 'info',  text: '📱 Last resorts: Apple pickup order (no refund, −₹13k) → Black/Silver 512.' },
   ],
   4:  [
-    { level: 'alert', text: 'Buy dated DisneySea tickets NOW (Klook) — Christmas week sells out.' },
-    { level: 'info',  text: 'Monday = lightest day; gates move before posted 09:00.' },
-    { level: 'info',  text: 'Premier Access in app ~08:15 (¥1.5–2.5k/ride, budget ~¥15k/2).' },
+    { level: 'alert', text: '🎢 FULL GAME PLAN in the Parks tab. Gate queue by 08:05; at the scan STOP and buy DPA #1 Frozen Journey (¥2,500 pp) in the app before walking anywhere.' },
+    { level: 'info',  text: 'DPA order: Frozen 08:15 → Soaring ~09:20 → Toy Story ~10:20 = ¥14,000/2. Needs 3-D Secure on •4905 → Indian SIM on.' },
+    { level: 'info',  text: 'Rope-drop Journey to the Center of the Earth → Nemo → Tower of Terror. Lunch 11:00 at Casbah (🌱 vegetable curry on the plant-based list).' },
+    { level: 'info',  text: 'Fantasy Springs: no entry pass needed — walk in ~13:30, ride Frozen in the DPA window.' },
+    { level: 'info',  text: '🎲 OPTIONAL: stay for Believe! Sea of Dreams 19:30 (free harbour spot from 18:30) → exit 20:05, hotel ~21:15. Default plan exits 17:30.' },
+    { level: 'info',  text: 'Tonight before bed: MyDisney account made, Klook tickets scanned into the app (camera, not screenshots).' },
   ],
   5:  [
     { level: 'info',  text: 'Best Fuji-visibility season. Lows −5 to −8 °C — thermals + kairo heat packs.' },
@@ -116,9 +120,12 @@ export const FLAGS = {
     { level: 'info',  text: '💳 Refund = card → Visa •4905 (standing rule).' },
   ],
   11: [
-    { level: 'alert', text: 'BUY BY ~3 DEC: Studio Pass + EXPRESS 7 — Express 4 has NO Mario Kart.' },
-    { level: 'info',  text: 'Gates by 07:00 — USJ opens 15–45 min before the posted time.' },
-    { level: 'info',  text: 'Nintendo timed entry 17:40–18:40 is ON the Express ticket — do not miss it.' },
+    { level: 'alert', text: '🎢 FULL GAME PLAN in the Parks tab. Security queue by 07:05, gates ~07:45. At the scan: open the app → try for a FREE Nintendo World midday ticket, then walk to Flying Dinosaur (NOT Nintendo).' },
+    { level: 'alert', text: 'EXIT IS 19:45, NOT 18:15 — Mario Kart 17:40 and Mine Cart 18:10 are inside the 17:40 Nintendo entry. Hotel ~20:30.' },
+    { level: 'info',  text: 'Express covers Mario Kart · Mine Cart · Forbidden Journey · JAWS. Rope-drop order for the rest: Flying Dinosaur → Jurassic Park → Hollywood Dream (single rider).' },
+    { level: 'info',  text: 'Lunch 11:00 Three Broomsticks (🌱 Vegetable Irish Stew ¥2,700, plant-based butterbeer). Early dinner 16:00 — Kinopio\'s Café at 18:30 is a 2-h callback, skip.' },
+    { level: 'info',  text: 'Express vouchers: screenshot FULL-SCREEN (crew read the printed time). Never uninstall the USJ app mid-day.' },
+    { level: 'info',  text: 'Night before: register both Studio Passes in the USJ app. Power-Up Band ¥4,900 only if the midday slot comes through.' },
   ],
   12: [
     { level: 'info',  text: '29 Dec = Kuromon year-end peak — arrive hungry (it shuts 1–2 Jan).' },
@@ -137,22 +144,27 @@ export const FLAGS = {
   14: [
     { level: 'info',  text: 'teamLab BOOKED ✓ — QR appears after 00:00 on 31 Dec; screenshot it on hotel Wi-Fi.' },
     { level: 'info',  text: 'Afternoon deliberately EMPTY — rest before midnight.' },
-    { level: 'info',  text: 'Asakusa line dies ~00:07 — route home: walk to Hamamatsucho → all-night Yamanote → Akihabara.' },
+    { level: 'alert', text: 'NYE trains: Tokyo Metro and Toei run NO all-night service. Only JR runs through (Yamanote, Chuo-Sobu local). Route home = walk Hamamatsucho → Yamanote → Akihabara → Sobu to Bakurocho / taxi via GO app.' },
+    { level: 'info',  text: 'Zojoji bell (Joya no Kane) rings 21:45–23:00 — watch, don\'t queue to ring. Meiji Jingu at midnight = 3-hour queue, skip.' },
     { level: 'info',  text: '🎲 Hinoya denim is inside the Ameyoko arcade (tax-free, free hemming) — only if the mood strikes.' },
   ],
   15: [
-    { level: 'info',  text: 'Meiji Jingu is open all night; mid-afternoon queue ≈ 1.5–2 h through the forest.' },
+    { level: 'alert', text: '1 Jan: Uniqlo GINZA is CLOSED (its one day off). Takashimaya closed too. Bic Camera open 10:00 (🎲 "fukubako" lucky boxes, non-refundable, only if you want one). Konbini, chains, Skytree all open.' },
+    { level: 'info',  text: 'Meiji Jingu today = 3-hour queues till late afternoon. Go 2 or 3 Jan before 09:00 instead, or any small shrine.' },
     { level: 'info',  text: 'Skytree open to 22:00 on 1–2 Jan (¥3,100 advance).' },
     { level: 'info',  text: '🎲 Sumida Aquarium, inside Skytree Town, open 1 Jan, ¥2,500 pp — zero transit, skip freely.' },
   ],
   16: [
     { level: 'info',  text: 'Nijubashi Main Gate ~08:15 · balcony ~10:10/11:00/11:50 (2027 notice lands late Dec — recheck).' },
+    { level: 'info',  text: 'Meiji Jingu hatsumode: before 09:00 or after 16:00 today — otherwise 1–3 h in the forest.' },
+    { level: 'info',  text: 'Dept stores reopen today with lucky bags (Isetan, Mitsukoshi) — crowds from 10:00.' },
     { level: 'info',  text: 'Afternoon deliberately free — you will have stood in crowds ~4 hours.' },
     { level: 'info',  text: '🎲 Pick ONE or none: TNM NY show (Ueno ¥1,000) · Ogawamachi hatsu-uri (ASICS ¥9–11k) · rest.' },
   ],
   17: [
     { level: 'info',  text: 'Day trip: decide Kamakura vs Nikko vs skip by ~20 Dec — 3 Jan is the U-turn rush.' },
-    { level: 'alert', text: 'PACK TONIGHT — flight tomorrow 14:25.' },
+    { level: 'alert', text: 'PACK TONIGHT — flight tomorrow 14:25. Weigh both checked bags: 23 kg each is the hard line (no extra bag can be prepaid on this fare). Valuables + tax-free receipts in cabin.' },
+    { level: 'info',  text: 'Spend down the Welcome Suica at a konbini — the balance is not refundable.' },
     { level: 'info',  text: '🎲 If the trip is skipped: Railway Museum (verify reopen) · Hinoya + ABC-Mart · rest is valid.' },
   ],
   18: [

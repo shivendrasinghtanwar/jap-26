@@ -30,6 +30,7 @@ export default function Home() {
             <a href="#/costs"><i>III.</i><span>Cost Analysis</span><em aria-hidden="true" /><b>the numbers</b></a>
             <a href="#/watches"><i>IV.</i><span>The Pair</span><em aria-hidden="true" /><b>two open hearts</b></a>
             <a href="#/survival"><i>V.</i><span>Survival</span><em aria-hidden="true" /><b>the decoder</b></a>
+            <a href="#/parks"><i>VI.</i><span>Parks</span><em aria-hidden="true" /><b>the first hour</b></a>
           </nav>
         </div>
       </section>
@@ -93,6 +94,11 @@ export default function Home() {
           <h3>Survival</h3>
           <p>Money & tax refund first, then Suica, the app stack, veg phrases, toilet kanji — one fact per card.</p>
           <span className="home-card-go">The decoder →</span>
+        </a>
+        <a className="home-card" href="#/parks">
+          <h3>Parks</h3>
+          <p>DisneySea and USJ as hour-by-hour game plans — the scripted first 60 minutes, pass buy order, her food, his food.</p>
+          <span className="home-card-go">The first hour →</span>
         </a>
       </section>
 

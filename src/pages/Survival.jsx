@@ -7,6 +7,41 @@ import React, { useState } from 'react'
 
 const BANDS = [
   {
+    en: 'BEFORE FLYING', jp: '出発前', wide: true,
+    tiles: [
+      {
+        kind: 'app', main: 'Ubigi eSIM', chips: [{ t: '25 GB · 30 DAYS' }], lab: 'DATA FOR JAPAN', mean: '≈ US$32 · Docomo · best in Fuji & Kanazawa', key: true,
+        back: ['install the QR on home Wi-Fi', 'do NOT switch it on until landing', 'S23: test a free Airalo trial first'],
+      },
+      {
+        kind: 'app', main: 'Dual SIM', chips: [{ t: 'OTP SAFE' }], lab: 'THE SETTING', mean: 'data = eSIM · calls/SMS = Indian SIM', key: true,
+        back: ['Indian SIM: intl roaming ON, data roaming OFF', 'eSIM: data roaming ON', 'bank OTPs arrive as SMS — free on Jio/Airtel'],
+      },
+      {
+        kind: 'fact', main: '2 × 23 kg', lab: 'HARD LINE', mean: 'no extra bag can be prepaid on this fare', danger: true,
+      },
+      {
+        kind: 'app', main: 'Codeine', chips: [{ t: 'LEAVE HOME' }], lab: 'ILLEGAL IN JAPAN', mean: 'Corex · Phensedyl · Ascoril-C', danger: true,
+        back: ['codeine >1% = narcotic at customs', 'Sinarest / D-Cold Total are fine', 'Japan: Tylenol A · Pabron Gold A · Gaster 10'],
+      },
+      {
+        kind: 'app', main: 'USJ + Disney apps', chips: [{ t: 'INDIAN STORE OK' }], lab: 'ACCOUNTS NOW', mean: 'install + register before flying',
+        back: ['MyDisney account on the website', 'scan Klook tickets in the night before each park', 'never uninstall the USJ app mid-day'],
+      },
+      {
+        kind: 'app', main: 'GO taxi', chips: [{ t: 'DAY 1 WI-FI' }], lab: 'VERIFY AT THE HOTEL', mean: 'Indian SMS check may fail → passport + selfie',
+        back: ['works in all 5 cities', 'card in-app, no cash', 'Uber also works (taxi dispatch)'],
+      },
+      {
+        kind: 'fact', main: '¥500', lab: 'KAIRO ×10', mean: 'stick-on heat packs, any konbini — buy before Fuji',
+      },
+      {
+        kind: 'app', main: 'Luggage scale', chips: [{ t: '¥1,500' }], lab: 'DON QUIJOTE', mean: 'weigh the bags the night before flying',
+        back: ['23 kg each checked', '7 kg each cabin — HKG weighs', 'iPhone + watches + receipts stay in cabin'],
+      },
+    ],
+  },
+  {
     en: 'MONEY', jp: '金',
     tiles: [
       {
@@ -55,12 +90,12 @@ const BANDS = [
     en: 'TRANSIT', jp: '駅',
     tiles: [
       {
-        kind: 'app', main: 'Suica · her iPhone', chips: [{ t: 'NARITA T2' }], lab: 'PLASTIC → WALLET', mean: 'buy a regular Suica, transfer it in',
-        back: ['JR East machine: regular Suica ¥500 + ¥1,500', 'Wallet → + → Transit → Suica → Transfer Existing Card', 'top up with CASH at 7-Eleven ATMs'],
+        kind: 'app', main: 'Welcome Suica ×2', chips: [{ t: 'NARITA T2 · B1' }], lab: 'ONE CARD EACH', mean: 'plastic, no deposit, valid 28 days', key: true,
+        back: ['red machine at the station level', 'load ¥3,000 each, cash or card', 'top up at any station machine / konbini', 'no refund — spend it down on day 18'],
       },
       {
-        kind: 'app', main: 'Welcome Suica · him', chips: [{ t: 'NARITA T2' }], lab: 'PHYSICAL CARD', mean: 'his S23 has no FeliCa',
-        back: ['machine at Narita T2 arrivals', 'no deposit', 'valid 28 days'],
+        kind: 'app', main: 'Tap in · tap out', chips: [{ t: 'EVERY GATE' }], lab: 'HOW IT WORKS', mean: 'fare is taken at the exit gate',
+        back: ['works on JR, metro, buses, konbini, lockers', 'the 22/23-Dec e-tickets are attached to the card number', 'balance shows on the gate display'],
       },
       { kind: 'fact', main: '4↓', lab: 'JUST TAP', mean: 'Suica it — works on JR' },
       { kind: 'fact', main: '5↑', lab: 'DAY PASS', mean: '¥1,000/24h · Metro+Toei, NOT JR' },
@@ -76,6 +111,7 @@ const BANDS = [
       { kind: 'glyph', main: '静', lab: 'SILENT TRAINS', mean: 'manner mode, whispers, no calls' },
       { kind: 'glyph', main: '並', lab: 'PAINTED LINES', mean: 'the door stops exactly there' },
       { kind: 'kana', main: '左 / 右', lab: 'ESCALATOR — IT FLIPS', mean: 'stand LEFT Tokyo · RIGHT Osaka', key: true },
+      { kind: 'fact', main: 'same card', lab: 'IN = OUT', mean: 'tap the SAME Suica in and out · gate beeps → staffed window, never a second card', key: true },
     ],
   },
   {

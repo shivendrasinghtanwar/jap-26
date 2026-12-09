@@ -157,14 +157,9 @@ const ITEMS = [
 
   // ——— Money & SIM ———
   { cat: 'Money & SIM', jay: 'no', kind: 'card', d: 18.95, date: '18 Dec', time: 'on landing',
-    place: 'NRT T2 station level (B1)', name: 'Her Suica → Apple Wallet', sub: 'no Apple Pay in India, so transfer a plastic card',
-    detail: 'Buy a REGULAR Suica (¥500 deposit + ¥1,500) at the JR East machine · iPhone Wallet → + → Transit Card → Suica → Transfer Existing Card → hold the plastic to the phone · later top-ups with cash at 7-Eleven ATMs / konbini',
-    platform: 'at the machine', price: '~¥2,000', inr: 1180, by: 'at NRT T2', rank: 0,
-    link: 'https://support.apple.com/en-in/108772' },
-  { cat: 'Money & SIM', jay: 'no', kind: 'card', d: 18.95, date: '18 Dec', time: 'on landing',
-    place: 'NRT T2 arrivals', name: 'Welcome Suica card', sub: 'his S23 (no FeliCa)',
-    detail: 'Machine at arrivals · recharge at any station/konbini',
-    platform: 'at the desk', price: 'load ¥2–5k', inr: 2360, by: 'at NRT T2', rank: 6,
+    place: 'NRT T2 station level (B1)', name: 'Welcome Suica ×2', sub: 'one each · plastic · no deposit',
+    detail: 'Red machine at B1 · load ¥3,000 each · tap the same card in and out everywhere · recharge with cash at any station machine or konbini · balance not refundable — spend it down on the last day',
+    platform: 'at the machine', price: '¥6,000 loaded', inr: 3540, by: 'at NRT T2', rank: 6,
     link: 'https://www.jreast.co.jp/multi/en/welcomesuica/welcomesuica.html' },
   { cat: 'Money & SIM', jay: 'no', kind: 'card', d: 1, date: 'before flying',
     place: 'from India', name: 'Cash plan', sub: 'Niyo DCB (hers) at 7-Eleven ATMs',

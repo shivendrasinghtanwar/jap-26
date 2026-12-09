@@ -94,11 +94,18 @@ const LINE_ITEMS = [
     tag: null,
   },
   {
-    label: 'Christmas-Eve dinner · Okura Tokiwa',
-    basis: 'Teppanyaki 17F, 24 Dec — TableCheck, courses ~¥20–35k pp (Pittoresque Eve sold out)',
-    low: 40000,
-    high: 70000,
+    label: 'Christmas-Eve dinner · Vegan Ramen UZU',
+    basis: 'Evening course ¥8,800 pp, 24 Dec — TableCheck (Tokiwa dropped; Tousuiro backup)',
+    low: 17600,
+    high: 20000,
     tag: 'book',
+  },
+  {
+    label: 'DisneySea Premier Access · 21 Dec',
+    basis: 'Frozen ¥2,500 + Soaring ¥2,500 + Toy Story ¥2,000 pp — bought in the app on the day',
+    low: 14000,
+    high: 16500,
+    tag: 'app',
   },
   {
     label: 'Breakfasts not in hotel rate',
@@ -116,7 +123,7 @@ const LINE_ITEMS = [
   },
   {
     label: 'Doomsday Dolby Cinema · 30 Dec',
-    basis: '2 tickets, Grand Cinema Sunshine Ikebukuro — booking opens 27–28 Dec',
+    basis: '2 tickets, Shinjuku Wald 9 Dolby / TOHO Infinity Vision — sale 27 Dec 20:30 IST',
     low: 6000,
     high: 7000,
     tag: 'book',

@@ -83,8 +83,8 @@
       "lng": 140.3929,
       "type": "airport",
       "costIncluded": null,
-      "notes": "1) IMMIGRATION: show the Visit Japan Web immigration QR. Make sure BOTH passports get the landing-permission sticker — if the e-gate skips it, ask the officer. 2) CUSTOMS: show the Visit Japan Web customs QR, one per person. 3) CASH: Seven Bank ATM in the arrivals hall → Divyani's Niyo DCB card → English → Withdrawal → Savings → ¥30,000. If it offers to convert to INR, say NO (charge in yen). 4) SUICA, down the escalator to the station level (B1): Shivendra → Welcome Suica from the red machine (no deposit, load ¥3,000). Divyani → a REGULAR Suica from the JR East black ticket machine or the JR EAST Travel Service Center (¥500 deposit + ¥1,500 load), then on her iPhone: Wallet → + → Transit Card → Suica → TRANSFER EXISTING CARD → hold the plastic card to the top of the phone. The plastic is now dead, the Wallet card is live; top it up later with cash at any 7-Eleven ATM or konbini till. 5) PHONE: roaming/eSIM on → WhatsApp the Miu Tours operator 'through customs, coming out'. 6) Find the 'Tanwar' name board at the arrivals gate. RUNNING LATE (immigration took over 60 min)? Skip step 4 — buy both Suica at Bakurocho JR station tomorrow morning instead.",
-      "blurb": "Six small jobs between the plane and the car. The 90-minute driver wait starts at landing, so keep it to 20 minutes."
+      "notes": "1) IMMIGRATION: show the Visit Japan Web immigration QR. Make sure BOTH passports get the landing-permission sticker — if the e-gate skips it, ask the officer. 2) CUSTOMS: show the Visit Japan Web customs QR, one per person. 3) CASH: Seven Bank ATM in the arrivals hall → Divyani's Niyo DCB card → English → Withdrawal → Savings → ¥30,000. If it offers to convert to INR, say NO (charge in yen). 4) SUICA: red Welcome Suica machine at the station level (B1, escalator down from arrivals) → TWO cards, no deposit, load ¥3,000 each. That's it — same card for every gate, konbini and locker for 18 days; spend the balance down on the last day. 5) PHONE: roaming/eSIM on → WhatsApp the Miu Tours operator 'through customs, coming out'. 6) Find the 'Tanwar' name board at the arrivals gate. RUNNING LATE (immigration took over 60 min)? Skip step 4 — Welcome Suica is also sold at Tokyo Station tomorrow (JR East Travel Service Center).",
+      "blurb": "Six small jobs between the plane and the car. The 90-minute driver wait starts at landing, so keep it to 15 minutes."
     },
     {
       "day": 1,
@@ -506,13 +506,13 @@
       "day": 4,
       "seq": 4,
       "time": "08:05",
-      "title": "Tokyo DisneySea experience",
+      "title": "Tokyo DisneySea — gates by 08:05, then the scripted first hour",
       "place": "Tokyo DisneySea",
       "lat": 35.6267,
       "lng": 139.8851,
       "type": "attraction",
       "costIncluded": false,
-      "notes": "",
+      "notes": "FULL HOUR-BY-HOUR PLAN → Parks tab. First 60: scan in → STOP → buy DPA #1 Frozen Journey ¥2,500 pp in the app → Journey to the Center of the Earth standby → Nemo → 09:20 DPA #2 Soaring → Tower of Terror. Lunch 11:00 Casbah (🌱 vegetable curry). Fantasy Springs ~13:30 (walk in, no pass). Harbour Christmas show ~15:15. Soaring + Toy Story DPA windows 15:30–16:30. Gondolas at dusk.",
       "blurb": "Tokyo DisneySea is a nautical-themed Disney park found only in Tokyo, widely regarded as one of the most beautifully designed theme parks in the world.",
       "transit": "Disney Resort Line monorail Maihama → Tokyo DisneySea Stn, ~10 min, ¥300 pp — buy the return ticket now to skip the closing queue."
     },
@@ -520,13 +520,13 @@
       "day": 4,
       "seq": 5,
       "time": "17:30",
-      "title": "Tokyo DisneySea Station (monorail)",
+      "title": "Tokyo DisneySea Station (monorail) — default exit",
       "place": "Tokyo DisneySea Station (monorail)",
       "lat": 35.6267,
       "lng": 139.8851,
       "type": "transit",
       "costIncluded": null,
-      "notes": "",
+      "notes": "🎲 OPTIONAL: skip this exit, eat at Zambini Brothers 17:30, claim a free harbour spot 18:30, watch Believe! Sea of Dreams 19:30–20:00, leave 20:05 → hotel ~21:15. Tomorrow's train is 10:30, it fits.",
       "transit": "5-min walk from the park gates up to the monorail station."
     },
     {
@@ -539,7 +539,7 @@
       "lng": 139.7797,
       "type": "transit",
       "costIncluded": null,
-      "notes": "booked base — Higashi-Kanda, JR Bakurocho 350 m",
+      "notes": "booked base — Higashi-Kanda, JR Bakurocho 350 m. (~21:15 if you stayed for Believe!)",
       "transit": "Disney Resort Line monorail → Maihama (¥300, ticket bought in the morning), then JR Keiyo to Tokyo Stn → Sobu Rapid 1 stop to Bakurocho, 4-min walk home."
     },
     {
@@ -591,7 +591,7 @@
       "costIncluded": null,
       "notes": "BOOKED: Fuji Excursion 15, dep 10:30, Car 1 seats 12A+12B (¥3,240/2 ticketless — tap Suica at the gate, base fare from balance). Platform signs: 特急 Fuji Excursion.",
       "blurb": "Arakurayama Sengen Park is a hillside shrine park in Fujiyoshida whose pagoda-and-Mt.-Fuji panorama is one of Japan's most famous postcard views.",
-      "transit": "Chuo-Sobu Local (yellow) direct to Shinjuku, ~25 min, ¥230 pp; inside Shinjuku follow the limited-express signs to the Fuji Excursion platforms, ~8 min."
+      "transit": "Chuo-Sobu Local (yellow) direct to Shinjuku, ~25 min, ¥230 pp. You arrive on platform 16; the Fuji Excursion leaves platform 9 or 10 (check the board). NO exit needed: go up to the concourse, follow the yellow '9·10 Chuo Line Ltd. Express' signs, go back down. ~10 min with bags, elevators at every platform."
     },
     {
       "day": 5,
@@ -724,7 +724,7 @@
       "costIncluded": true,
       "notes": "BOOKED: Kagayaki 531, dep 11:48, Car 3 seats 9D+9E (¥28,400/2 e-ticket — both Suica numbers were attached to this ticket on the JR East site on night 1 — the gate opens on the Suica tap). Ekiben run before boarding. If the bus runs late: Eki-net reserved seats change FREE before departure — rebook the next Kagayaki in the app instead of panicking.",
       "blurb": "Kawaguchiko Station is the gateway terminus of the Fuji Five Lakes region, linked to Tokyo by the direct Fuji Excursion limited express and highway buses.",
-      "transit": "Highway bus 1312 (booked) Kawaguchiko Stn 08:40 → Busta Shinjuku 10:25; escalator down into JR Shinjuku, Chuo Rapid → Tokyo Stn, 14 min, ¥210 (Suica); follow the blue Hokuriku Shinkansen signs ~10 min to the gates."
+      "transit": "Highway bus 1312 (booked) Kawaguchiko Stn 08:40 → Busta Shinjuku 10:25 (3F). Escalator down ONE floor to the JR New South Gate (2 min) → through the gate → stairs down to platforms 7/8 → Chuo Rapid → Tokyo Stn, 14 min, ¥210 (Suica). About 8 min bay-to-platform; you reach Tokyo ~11:00. Then follow the blue Hokuriku Shinkansen signs ~10 min to the gates."
     },
     {
       "day": 6,
@@ -1593,34 +1593,34 @@
       "day": 11,
       "seq": 4,
       "time": "07:00",
-      "title": "Universal Studios Japan full-day experience",
+      "title": "Universal Studios Japan — security by 07:05, gates ~07:45",
       "place": "Universal Studios Japan",
       "lat": 34.6654,
       "lng": 135.4323,
       "type": "attraction",
       "costIncluded": true,
-      "notes": "Express 7 'Mine Cart & Selection' slots run the day; at open ride Hollywood Dream then Flying Dinosaur standby. Studio Pass + Express bought by ~3 Dec.",
+      "notes": "FULL HOUR-BY-HOUR PLAN → Parks tab. Express 4 covers Mario Kart 17:40 · Mine Cart 18:10 · Forbidden Journey · JAWS. First 60: at the scan open the app and try for a FREE Nintendo World midday ticket, then walk to Flying Dinosaur (NOT Nintendo) → Jurassic Park → Hollywood Dream single rider. Wizarding World 10:15, lunch 11:00 Three Broomsticks (🌱 Vegetable Irish Stew), Express rides during the 14:00 parade, early dinner 16:00, warp pipe 17:30.",
       "blurb": "Universal Studios Japan is Osaka's blockbuster theme park, home to Super Nintendo World and the Wizarding World of Harry Potter.",
-      "transit": "5-min walk down Universal CityWalk from the station — be AT the gates by 07:00: USJ opens 15–45 min before the posted time on peak days."
+      "transit": "5-min walk down Universal CityWalk from the station — be in the security queue by 07:05: USJ opens 15–45 min before the posted time on peak days."
     },
     {
       "day": 11,
       "seq": 5,
-      "time": "18:15",
-      "title": "Universal City Station",
+      "time": "19:45",
+      "title": "Universal City Station — after Nintendo World at night",
       "place": "Universal City Station",
       "lat": 34.667,
       "lng": 135.4381,
       "type": "transit",
       "costIncluded": null,
-      "notes": "",
+      "notes": "Nintendo World 17:40 → Mario Kart → Mine Cart 18:10 → lit-up photos → Hogwarts projection on the way out. 🎲 Light Up the Night 19:30 at Gramercy Park → leave ~20:10 instead.",
       "transit": "5-min walk back down Universal CityWalk to the station."
     },
     {
       "day": 11,
       "seq": 6,
-      "time": "18:45",
-      "title": "Back at the hotel (Shin-Umeda)",
+      "time": "20:30",
+      "title": "Back at the hotel (Shin-Umeda) — late, happy",
       "place": "DEL style Osaka Shin-Umeda by Daiwa Roynet",
       "lat": 34.70057,
       "lng": 135.48898,
@@ -1852,7 +1852,7 @@
       "costIncluded": false,
       "notes": "NOT BOOKED — 30 Dec tickets open Mon 28 Dec 00:00 JST = Sun 27 Dec 20:30 IST (in Osaka). TARGET: a 13:30–14:15 字幕 show. Plan A = Wald 9 Dolby Cinema Th.6 (¥2,000 pp Wed; book on KINEZO — register the account on hotel Wi-Fi in Tokyo leg 1, the site is geo-blocked from India). Plan B = TOHO Cinemas Shinjuku screen 9 TCX+Atmos = Infinity Vision (~¥1,600 pp; vit site works from abroad, guest checkout, English toggle; TOHO-ONE members get 27 Dec 21:00 JST). NO IMAX for Doomsday anywhere in Japan — Dune 3 holds every IMAX screen; Ikebukuro plan dropped. 150 min; 3-D Secure OTP needs the Indian SIM reachable. Wald 9 = Shinjuku-sanchome exit C1, 1 min; TOHO = Kabukicho, 7 min north.",
       "blurb": "Doomsday plays Dolby Cinema (HDR + Atmos) or Disney’s Infinity Vision-certified big screens in Japan — the IMAX rooms belong to Dune: Part Three this holiday.",
-      "transit": "Chuo Rapid into JR Shinjuku ~12:55 — south/east exits; Wald 9 is 5 min via Shinjuku-sanchome, TOHO Shinjuku 5 min via the east exit into Kabukicho."
+      "transit": "Chuo Rapid into JR Shinjuku ~12:55 on platform 7/8. Go DOWN to B1 and out the EAST EXIT (not Central East). Wald 9: 5 min along Shinjuku-dori, Shinjuku-sanchome East Bldg 9F, right above metro exits C1/C4. TOHO Shinjuku: 5 min into Kabukicho, Toho Bldg 3F. Rule: pick the compass exit before leaving the platform, follow only the yellow JR signs for it."
     },
     {
       "day": 13,

@@ -7,6 +7,7 @@ import Flights from './pages/Flights.jsx'
 import Hotels from './pages/Hotels.jsx'
 import Bookings from './pages/Bookings.jsx'
 import Survival from './pages/Survival.jsx'
+import Parks from './pages/Parks.jsx'
 
 const TABS = [
   { hash: '#/', label: 'The Trip' },
@@ -14,6 +15,7 @@ const TABS = [
   { hash: '#/flights', label: 'Flights' },
   { hash: '#/hotels', label: 'Hotels' },
   { hash: '#/bookings', label: 'Bookings' },
+  { hash: '#/parks', label: 'Parks' },
   { hash: '#/survival', label: 'Survival' },
   { hash: '#/watches', label: 'The Pair' },
   { hash: '#/costs', label: 'Costs' },
@@ -30,8 +32,8 @@ function useHash() {
 }
 
 // below this width the tab row would wrap — the sun becomes the menu
-// (bumped from 1039px when the 8th tab, Survival, joined the row)
-const MENU_BP = '(max-width: 1149px)'
+// (bumped again when the 9th tab, Parks, joined the row)
+const MENU_BP = '(max-width: 1249px)'
 
 export default function App() {
   const hash = useHash()
@@ -112,6 +114,7 @@ export default function App() {
       {route === '#/hotels' && <Hotels />}
       {route === '#/bookings' && <Bookings />}
       {route === '#/survival' && <Survival />}
+      {route === '#/parks' && <Parks />}
       {route === '#/watches' && <Watches />}
       {route === '#/costs' && <Costs />}
     </div>

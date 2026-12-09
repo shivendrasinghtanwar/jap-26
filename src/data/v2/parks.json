@@ -1,0 +1,127 @@
+{
+  "_comment": "Park game plans — researched 9 Dec 2026 (TDR Explorer, Castel, Disney Tourist Blog, Happyell, USJ/TDR official). Rendered by pages/Parks.jsx and the private PDF. 'opt' rows are 🎲 optional.",
+  "parks": [
+    {
+      "id": "disneysea",
+      "name": "Tokyo DisneySea",
+      "day": 4,
+      "date": "Mon 21 Dec 2026",
+      "ticket": "1-Day Passport ×2 (Klook) · no Fantasy Springs pass needed — walk in",
+      "crowd": "6–7 / 10 · still a school day (break starts ~26 Dec)",
+      "hours": "posted 09:00–21:00 · gates usually open 08:00–08:30",
+      "arrive": "Maihama 07:50 → monorail → gate queue by 08:05",
+      "budget": "Premier Access ¥7,000 pp = ¥14,000 for two",
+      "first60": [
+        { "t": "07:50", "a": "Maihama → Disney Resort Line (¥300, buy the RETURN ticket too) → DisneySea gates, join the queue." },
+        { "t": "08:15", "a": "Scan in. Stop. Open the app → buy DPA #1 Anna & Elsa Frozen Journey, ¥2,500 pp, before you walk anywhere (sells out ~10:15)." },
+        { "t": "08:25", "a": "Walk to Mysterious Island → Journey to the Center of the Earth, standby 15–30 min." },
+        { "t": "08:55", "a": "Next door: Nemo & Friends SeaRider, ~15 min." },
+        { "t": "09:20", "a": "60 min after DPA #1 the app unlocks → buy DPA #2 Soaring, ¥2,500 pp (sells ~11:45). Pick a 15:30–16:30 window." },
+        { "t": "09:25", "a": "Enter the Sparkling Jubilee harbour-show seating lottery in the app (Entry Request). Then Tower of Terror standby." }
+      ],
+      "plan": [
+        { "t": "09:30", "a": "Tower of Terror standby 30–45 min (American Waterfront). Photo at the Jubilee-blue tree by the S.S. Columbia." },
+        { "t": "10:20", "a": "Buy DPA #3 Toy Story Mania ¥2,000 pp (or Journey ¥2,000). Transit Steamer American Waterfront → Lost River Delta." },
+        { "t": "11:00", "a": "EARLY LUNCH, Casbah Food Court (Arabian Coast): 🌱 Vegetable Curry ¥890 is on the official plant-based list; him: beef+shrimp combo ¥1,550. Beats the 11:45 rush." },
+        { "t": "11:45", "a": "Sindbad's Storybook Voyage, near walk-on." },
+        { "t": "12:15", "a": "Lost River Delta: Indiana Jones (reopened 30 Nov, new effects) and Raging Spirits — both SINGLE RIDER: hold up one finger, say 'single rider'." },
+        { "t": "13:30", "a": "Fantasy Springs: ride Frozen in your DPA window; Rapunzel / Peter Pan standby if under 40 min (Peter Pan has single rider); Tinker Bell if short." },
+        { "t": "15:05", "a": "Mediterranean Harbor for the Disney Christmas greeting show (~15:15, Dec times unverified) — arrive 10 min early." },
+        { "t": "15:30", "a": "Soaring + Toy Story Mania in their DPA windows." },
+        { "t": "16:30", "a": "Venetian gondolas at dusk (short queue now) · Fortress Explorations · Cape Cod Duffy tree photos." },
+        { "t": "17:30", "a": "EXIT → monorail (ticket bought in the morning) → Maihama → JR Keiyo to Tokyo → Sobu 1 stop to Bakurocho. Hotel ~18:20." },
+        { "t": "17:30", "a": "🎲 OPTIONAL instead of exiting: dinner Zambini Brothers (🌱 vegetable-sauce spaghetti ¥1,200 / seafood pizza) → 18:30 claim a free harbour spot → BELIEVE! Sea of Dreams 19:30–20:00 (signature night show, last weeks before its January break) → exit 20:05, hotel ~21:15. Tomorrow's train is 10:30, so it fits.", "opt": true }
+      ],
+      "passes": [
+        { "n": "DPA #1 Frozen Journey", "p": "¥2,500 pp", "w": "buy at the gate, 08:15 · sells out ~10:15" },
+        { "n": "DPA #2 Soaring", "p": "¥2,500 pp", "w": "unlocks 60 min later, ~09:20 · sells ~11:45" },
+        { "n": "DPA #3 Toy Story Mania", "p": "¥2,000 pp", "w": "~10:20 · sells ~15:55" },
+        { "n": "Not needed", "p": "—", "w": "Tower/Indy/Raging ¥1,500 and Rapunzel/Peter Pan ¥2,000 last till evening on a weekday" }
+      ],
+      "food": {
+        "her": [
+          "Casbah Food Court: Vegetable Curry ¥890 (official plant-based) + Tandoori Chicken ¥400",
+          "Zambini Brothers: spaghetti vegetable sauce ¥1,200 · seafood pizza (shrimp, salmon trout, egg) ¥1,400",
+          "Yucatan Base Camp: plant-based burger ¥950 · vegetable keema rice ¥1,350 (verify)",
+          "Vulcania: shrimp chili ¥980 · crab-egg soup ¥500 · chicken karaage ¥980",
+          "Snacks: caramel/salt popcorn (plant-based) · shrimp ukiwa-man ¥900 · strawberry Christmas cup at Zambini · hot yuzu matcha",
+          "AVOID: gyoza dog (pork) · Sebastian's Calypso pizza (sausage) · Vulcania mapo / char siu rice (pork)"
+        ],
+        "him": [
+          "Gyoza dog ¥600 at Nautilus Galley — the famous one",
+          "Casbah combo curry beef + shrimp with naan ¥1,550",
+          "Yucatan hashed-beef bowl ¥1,300 · Vulcania set ¥2,380",
+          "Magellan's needs Priority Seating (¥7,500+ course) — skip"
+        ]
+      },
+      "hacks": [
+        "App works from the Indian store, no region change. Make a MyDisney account on the website BEFORE flying; link the Klook tickets with 'Scan Ticket' (camera, not screenshots) the night before.",
+        "DPA needs a 3-D Secure card → •4905 with the Indian SIM on for OTP. If the app refuses the card, in-park DPA sales counters take it.",
+        "Closed/gone this trip: Magic Lamp Theater (8–22 Dec), Mermaid Lagoon Theater, Big Band Beat, Aquatopia. Don't look for them.",
+        "Harbour wind: feels below 0 °C after dark. Gloves, kairo, layers; shows mean standing still.",
+        "Lockers in and out of the entrance, same day only. ChargeSPOT battery stands inside (needs its app)."
+      ],
+      "unverified": "21-Dec hours, the exact Christmas-show times and DPA sell-out clocks were read from late-Nov/early-Dec data — check the app on the morning."
+    },
+    {
+      "id": "usj",
+      "name": "Universal Studios Japan",
+      "day": 11,
+      "date": "Mon 28 Dec 2026",
+      "ticket": "Studio Pass ×2 + Express 4 'Minecart & JAWS' (Klook): Mario Kart 17:40 · Mine Cart 18:10 · Forbidden Journey · JAWS — plus Nintendo World entry 17:40–18:40",
+      "crowd": "Level 5 / 5 · winter break + Kids Free Pass — very crowded",
+      "hours": "posted 08:30–21:30 (recheck in the app a week out) · real opening ~07:45",
+      "arrive": "Universal City 06:55 → 7-min walk → security 07:05, front of any lane",
+      "budget": "nothing to buy — everything is on the Express; Power-Up Band ¥4,900 only if you want it",
+      "first60": [
+        { "t": "06:55", "a": "Station → CityWalk → security queue by 07:05. Studio Pass QRs already in the USJ app; Express vouchers screenshotted FULL-SCREEN (crew read the printed time)." },
+        { "t": "07:45", "a": "Gates open (est.). Scan in → open the app → try for a FREE Nintendo World timed-entry ticket for 12:00–14:00 (Express holders usually still can — unverified). Do NOT walk to Nintendo." },
+        { "t": "07:50", "a": "Walk Hollywood → New York → San Francisco → Jurassic Park: FLYING DINOSAUR standby, 15–40 min at rope drop (single rider if longer)." },
+        { "t": "08:30", "a": "Jurassic Park — The Ride (the one NOT on your Express; JAWS is). Poncho or sit inside." },
+        { "t": "09:15", "a": "Back to Hollywood: Hollywood Dream single rider (2-min ride, fine as a couple) or Backdrop standby." },
+        { "t": "09:50", "a": "Hot butterbeer and a breather before Wizarding World." }
+      ],
+      "plan": [
+        { "t": "10:15", "a": "Wizarding World (no timed entry in 2026): Hogwarts castle walk, Ollivanders show. Hippogriff only if ≤60 min (no single rider)." },
+        { "t": "11:00", "a": "EARLY LUNCH, Three Broomsticks: 🌱 Vegetable Irish Stew ¥2,700 (plant-based) or Fish & Chips ¥2,600 + plant-based Butterbeer ¥900; him: Roast Beef ¥3,500 / Chicken & Ribs ¥3,000." },
+        { "t": "12:00", "a": "IF you got the free Nintendo slot: enter, Yoshi's Adventure standby, Key Challenges, daylight photos. ELSE: Minion Mayhem single rider, Space Fantasy (status unverified), shops." },
+        { "t": "14:00", "a": "Parade (40 min) thins the lines → ride Express Forbidden Journey and JAWS inside their printed windows." },
+        { "t": "15:00", "a": "Minion Mayhem or Hippogriff if short · Jaws churros / Minion popcorn." },
+        { "t": "16:00", "a": "EARLY DINNER (Three Broomsticks again or Discovery Restaurant). Kinopio's Café at 18:30 is unrealistic — 2 h+ callback on this day." },
+        { "t": "17:30", "a": "Be at the Nintendo World warp pipe." },
+        { "t": "17:40", "a": "ENTER NINTENDO WORLD → Mario Kart: Koopa's Challenge on Express (~25 min incl. pre-show)." },
+        { "t": "18:10", "a": "Donkey Kong Mine Cart Madness on Express (~30 min)." },
+        { "t": "18:45", "a": "Yoshi standby 50–60 min (optional) · Yoshi's Snack Island · lit-up area photos (🌱 Fire Flower tomato spaghetti ¥2,500 / Giant Mushroom pizza ¥1,900 at Kinopio's if the queue is short)." },
+        { "t": "19:15", "a": "Exit Nintendo → Hogwarts Magical Nights projection (10 min, runs after dusk)." },
+        { "t": "19:45", "a": "LEAVE → station 19:55 → Nishikujo → Osaka Stn ~20:15 → hotel ~20:30. 🎲 Light Up the Night at Gramercy Park 19:30 on the way out → exit ~20:10 instead.", "opt": false }
+      ],
+      "passes": [
+        { "n": "Express 4 (bought)", "p": "¥0 more", "w": "Mario Kart 17:40 · Mine Cart 18:10 · Forbidden Journey + JAWS in printed windows · Nintendo entry 17:40" },
+        { "n": "Free Nintendo timed ticket", "p": "¥0", "w": "in the app at 07:45 — aim 12:00–14:00; gone within the hour on a level-5 day" },
+        { "n": "Power-Up Band", "p": "¥4,900", "w": "skip unless the midday slot comes through (Universal Studios Store, Hollywood)" }
+      ],
+      "food": {
+        "her": [
+          "Three Broomsticks: Vegetable Irish Stew ¥2,700 (plant-based) · Fish & Chips ¥2,600 · plant-based Butterbeer ¥900",
+          "Kinopio's Café (inside Nintendo): Fire Flower Tomato Spaghetti ¥2,500 · Giant Mushroom Pizza ¥1,900 · Yoshi's Fruit & Veg Salad ¥1,600 · White-fish Meunière ¥2,700 · Luigi green-curry chicken burger ¥2,600 · Mushroom Soup ¥900",
+          "Parkside Grill Mushroom & Veg Pizza ¥2,800 · Saido Tempura Set ¥3,200 · Beverly Hills Boulangerie Veg Sandwich Set ¥1,800 · '9 Vegetables & Fruits' curry ¥2,000",
+          "Plant-based items carry a GREEN ICON on every menu; no-pork / no-alcohol menus on request",
+          "AVOID: pea & ham soup · Mario Burger · Yoshi's Spaghetti · Mushroom Pizza Bowl (all bacon)"
+        ],
+        "him": [
+          "Three Broomsticks Roast Beef ¥3,500 · Chicken & Pork Ribs ¥3,000",
+          "Bowser Hamburger Steak ¥2,700 · Mario Burger ¥2,600",
+          "Jaws churros · Minion popcorn · hot butterbeer (winter version)"
+        ]
+      },
+      "hacks": [
+        "USJ app is in the Indian store (iOS 17+). Install + update before flying; register both Studio Passes the night before. Express passes can't be loaded — keep the Klook screenshots. NEVER uninstall the app mid-day (voids the timed tickets).",
+        "Single rider exists on Flying Dinosaur, Hollywood Dream, Minion Mayhem, Jurassic, JAWS, Forbidden Journey, Mario Kart, Mine Cart. Not on Hippogriff or Yoshi.",
+        "Lockers before security and just inside: S ¥500 / L ¥1,000 / XXL ¥2,000. No re-entry. Free ride-side lockers at Flying Dinosaur.",
+        "Kinopio's Café uses a same-day QR queue scanned within ~80 m of the door — join it the moment you enter at 17:40 if you want it, but don't count on it.",
+        "Waterfront wind, 4–10 °C: gloves for the coasters, kairo in pockets. Carry passports (Express ID checks happen)."
+      ],
+      "unverified": "Official 28-Dec hours, which two 'choice' rides your voucher assigned (should be Forbidden Journey + JAWS — read the Klook voucher) and the Express-plus-free-ticket rule."
+    }
+  ]
+}
