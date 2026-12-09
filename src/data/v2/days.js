@@ -59,7 +59,7 @@ export const FLAGS = {
   1:  [
     { level: 'info',  text: 'TICKETED: CX672 HYD 02:05 → HKG → CX500 lands NRT T2 20:20 (PNR EC••••).' },
     { level: 'info',  text: 'Bags: 1×23 kg checked + 7 kg cabin each (Economy Light).' },
-    { level: 'info',  text: 'Car pickup ~21:15 → hotel ~23:00. Eat light, sleep.' },
+    { level: 'info',  text: '🚕 CAR BOOKED (Klook/Miu Tours, Alphard): name board at the T2 arrivals gate, waits 90 min from landing. WhatsApp the operator via the Klook app once through customs. Hotel ~23:00, eat light, sleep.' },
     { level: 'info',  text: 'Grab a PHYSICAL Welcome Suica for Shivendra at T2 arrivals tonight.' },
     { level: 'alert', text: '🛂 Immigration: make sure BOTH passports get the landing-permission SEAL (ask if e-gate skips it). At the hotel: photo the seals → Visit Japan Web → Tax-free shopping → register both. Stores scan this QR.' },
     { level: 'info',  text: '📱 From tomorrow, 08:30 daily: Burgundy-512 stock check (Yodobashi app · Bic · Apple).' },

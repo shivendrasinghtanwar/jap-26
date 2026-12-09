@@ -28,9 +28,10 @@ const BUDGET = [
   },
   {
     label: 'Airport cars · D1 + D18',
-    basis: 'Narita ⇄ hotel private transfers (~90 min each way)',
-    low: 32000,
-    high: 38000,
+    basis: 'D1 NRT→ERA BOOKED ₹14,744 (Klook · Miu Tours Alphard, meet & greet) · D18 ERA→NRT 09:30 still to book (~₹13k)',
+    low: 27000,
+    high: 30000,
+    paid: 14744,
   },
   {
     label: 'Intercity rail & bus · all 5 legs',
