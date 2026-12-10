@@ -27,7 +27,7 @@ export const DAYS = [
   { day: 14, city: 'tokyo',       date: 'Thu 31 Dec', title: 'teamLab · Ameyoko · Zojoji' },
   { day: 15, city: 'tokyo',       date: 'Fri 1 Jan',  title: 'Hatsumode · Skytree' },
   { day: 16, city: 'tokyo',       date: 'Sat 2 Jan',  title: 'Imperial Greeting · Lights' },
-  { day: 17, city: 'tokyo',       date: 'Sun 3 Jan',  title: 'Day Trip (TBD) · Ginza Sales' },
+  { day: 17, city: 'tokyo',       date: 'Sun 3 Jan',  title: 'Hinoya · Ginza Sales' },
   { day: 18, city: 'tokyo',       date: 'Mon 4 Jan',  title: 'Flight Home', route: 'Tokyo → Narita' },
 ]
 
