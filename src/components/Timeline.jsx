@@ -1,6 +1,7 @@
 import React from 'react'
 import { TypeIcon, AlertIcon, InfoIcon, PinIcon } from './icons.jsx'
 import EATS from '../data/v2/eats.json'
+import LOC from '../data/v2/locations.json'
 
 // Long notes become bullet points. Split order: numbered steps "1) … 2) …",
 // then any sentence that starts with a SHOUTED phrase ("RUNNING LATE", "NOT BOOKED"),
@@ -8,10 +9,15 @@ import EATS from '../data/v2/eats.json'
 const NUM_RE = /(?:^|[.:;!?—]\s+|\s\()([1-9])\)\s+/g
 const SHOUT_RE = /(?<=[.!?)])\s+(?=[A-Z][A-Z'-]+(?:\s[A-Z][A-Z'-]+)+)/
 const SENT_RE = /(?<=[.!?])\s+(?=[A-Z0-9🌱📱🎲'"(])/
-const clean = (x) => x.replace(/^[\s,;:—-]+|[\s,;:—-]+$/g, '')
+const clean = (x) => x.replace(/^[\s,;:·—-]+|[\s,;:·—-]+$/g, '')
+// the goshuin thread (🖌) is always its own bullet, whatever the note length
+const BRUSH_RE = /\s*·?\s*(?=🖌)/
 export function noteItems(text) {
   if (!text) return []
   const t = text.trim()
+  if (t.includes('🖌') && !/^🖌/.test(t)) {
+    return t.split(BRUSH_RE).map(clean).filter(Boolean).flatMap((part) => (part.startsWith('🖌') ? [part] : noteItems(part)))
+  }
   const marks = [...t.matchAll(NUM_RE)]
   if (marks.length >= 2) {
     const out = []
@@ -31,9 +37,68 @@ export function noteItems(text) {
   return items.length > 1 ? items : [t]
 }
 
+
+// ── Goshuin (stamp book) cards ───────────────────────────────────────────
+// A stop's 🖌 sentences are lifted out of its notes and shown as their own
+// stamp card after the stop. Consecutive sentences stay with the stamp while
+// they still talk about it; the rest of the note stays a note.
+const BRUSH_KEEP = /goshuin|stamp|talisman|slip|kakioki|\bbook\b|office|counter|window|\bit\b|quick/i
+export function splitGoshuin(text) {
+  if (!text || !text.includes('🖌')) return { rest: text || '', brush: null }
+  const parts = text.split(BRUSH_RE).map(clean).filter(Boolean)
+  const rest = [], brush = []
+  for (const part of parts) {
+    if (!part.startsWith('🖌')) { rest.push(part); continue }
+    const sents = part.replace(/^🖌\s*/, '').split(SENT_RE)
+    let i = 0
+    brush.push(sents[0])
+    for (i = 1; i < sents.length && BRUSH_KEEP.test(sents[i]); i++) brush.push(sents[i])
+    if (i < sents.length) rest.push(sents.slice(i).join(' '))
+  }
+  return { rest: rest.join(' '), brush: brush.length ? brush.map((x) => x.trim().replace(/\.$/, '')) : null }
+}
+
+// stamp N of TOTAL, in trip order; "no stamp" stops (e.g. Zojoji at night) are not counted
+const GOSHUIN_ORDER = (() => {
+  const map = {}
+  let n = 0
+  const stops = [...LOC.stops].sort((a, b) => a.day - b.day || a.seq - b.seq)
+  for (const st of stops) {
+    const g = splitGoshuin(st.notes)
+    if (!g.brush) continue
+    const none = /^no goshuin/i.test(g.brush[0])
+    if (!none) n += 1
+    map[st.day + '-' + st.seq] = none ? 0 : n
+  }
+  return { map, total: n }
+})()
+
+function GoshuinCard({ stop, lines }) {
+  const n = GOSHUIN_ORDER.map[stop.day + '-' + stop.seq]
+  const none = n === 0
+  return (
+    <li className={'tl-row tl-row-goshuin' + (none ? ' tl-row-goshuin-none' : '')}>
+      <span className="tl-time" aria-hidden="true" />
+      <span className="tl-dot tl-dot-goshuin" aria-hidden="true" />
+      <div className="tl-card tl-card-goshuin">
+        <span className="tl-seal" aria-hidden="true">御朱印</span>
+        <p className="tl-transit-body tl-goshuin-head">
+          <span className="tl-transit-icn" aria-hidden="true">🖌</span>
+          <span><b>Goshuin</b> — {none ? 'no stamp tonight' : `stamp ${n} of ${GOSHUIN_ORDER.total}`}</span>
+        </p>
+        <ul className="tl-transit-steps tl-goshuin-steps">
+          {lines.map((st, i) => <li key={i}>{st}</li>)}
+        </ul>
+      </div>
+    </li>
+  )
+}
+
 function Note({ text }) {
   const items = noteItems(text)
-  if (items.length === 1 && typeof items[0] === 'string') return <p className="tl-note">{items[0]}</p>
+  if (items.length === 1 && typeof items[0] === 'string') {
+    return <p className={'tl-note' + (items[0].startsWith('🖌') ? ' tl-note-brush' : '')}>{items[0]}</p>
+  }
   return (
     <ul className="tl-note tl-note-list">
       {items.map((it, i) =>
@@ -64,28 +129,38 @@ function eatsAfterStop(day, stops) {
   return byIdx
 }
 
+// Eat cards share the transit card's shape: dashed box, icon + bold header,
+// › steps, pill link — in red (meals) or brown (coffee).
+function eatSteps(text) {
+  if (!text || text.length < 90) return null
+  const parts = text.split(SENT_RE).map((x) => x.trim().replace(/\.$/, '')).filter(Boolean)
+  return parts.length > 1 ? parts : null
+}
+
 function EatCard({ e }) {
   const coffee = e.kind === 'coffee'
+  const steps = eatSteps(e.text)
   return (
     <li className={'tl-row tl-row-eat' + (coffee ? ' tl-row-coffee' : '')}>
       <span className="tl-time">{e.time}</span>
       <span className="tl-dot tl-dot-eat" aria-hidden="true" />
       <div className="tl-card tl-card-eat">
-        <div className="tl-card-top">
-          <span className="tl-eat-chip">{coffee ? '☕ ' : '🍽 '}{e.label}</span>
-          <span className="tl-title">{e.title}</span>
-          <a
-            className="tl-pin"
-            href={gmapsUrl(e.place)}
-            target="_blank"
-            rel="noopener"
-            aria-label="Open in Google Maps"
-            onClick={(ev) => ev.stopPropagation()}
-          >
-            <PinIcon />
-          </a>
-        </div>
-        <p className="tl-eat-text">{e.text}</p>
+        <p className="tl-transit-body tl-eat-head">
+          <span className="tl-transit-icn" aria-hidden="true">{coffee ? '☕' : '🍽'}</span>
+          <span><b>{e.label}</b> — {e.title}</span>
+        </p>
+        {steps
+          ? <ul className="tl-transit-steps tl-eat-steps">{steps.map((st, i) => <li key={i}>{st}</li>)}</ul>
+          : <p className="tl-eat-text">{e.text}</p>}
+        <a
+          className="tl-transit-route tl-eat-route"
+          href={gmapsUrl(e.place)}
+          target="_blank"
+          rel="noopener"
+          onClick={(ev) => ev.stopPropagation()}
+        >
+          📍 {e.kind === 'coffee' ? 'Café' : 'Restaurant'} · open in Google Maps ↗
+        </a>
       </div>
     </li>
   )
@@ -205,19 +280,22 @@ export default function Timeline({ meta, stops, flags, color, rating, dayCount, 
       <DayMeters rating={rating} />
 
       {flags.length > 0 && (() => {
-        const nAlert = flags.filter(f => f.level === 'alert').length
+        const nTodo = flags.filter(f => f.todo).length
+        const nAlert = flags.filter(f => f.level === 'alert' && !f.todo).length
+        // red only when something is still to book; amber for must-not-miss lines; green for plain info
+        const tone = nTodo ? ' flagbox-todo' : nAlert ? ' flagbox-alert' : ' flagbox-info'
+        const label = nTodo ? 'TO BOOK' : nAlert ? 'HEADS-UP' : 'GOOD TO KNOW'
+        const counts = [nTodo && `${nTodo} to book`, nAlert && `${nAlert} must-do`, `${flags.length} point${flags.length > 1 ? 's' : ''}`].filter(Boolean).join(' · ')
         return (
-          <details className={'flagbox' + (nAlert ? ' flagbox-alert' : '')}>
+          <details className={'flagbox' + tone}>
             <summary className="flagbox-h">
-              <span className="flag-icn"><AlertIcon /></span>
-              HEADS-UP
-              <span className="flagbox-n">
-                {nAlert ? `${nAlert} alert${nAlert > 1 ? 's' : ''} · ` : ''}{flags.length} point{flags.length > 1 ? 's' : ''} — tap
-              </span>
+              <span className="flag-icn">{nTodo || nAlert ? <AlertIcon /> : <InfoIcon />}</span>
+              {label}
+              <span className="flagbox-n">{counts} — tap</span>
             </summary>
             <ul>
               {flags.map((f, i) => (
-                <li key={i} className={f.level === 'alert' ? 'fb-alert' : undefined}>{f.text}</li>
+                <li key={i} className={f.todo ? 'fb-alert fb-todo' : f.level === 'alert' ? 'fb-alert' : undefined}>{f.todo && <b className="fb-todo-tag">TO BOOK</b>}{f.text}</li>
               ))}
             </ul>
           </details>
@@ -230,6 +308,7 @@ export default function Timeline({ meta, stops, flags, color, rating, dayCount, 
           const mkr = seqToMarker[s.seq]
           const prev = stops[si - 1]
           const leg = s.transit ? legMode(s.transit) : null
+          const gosh = splitGoshuin(s.notes)
           return (
           <React.Fragment key={s.seq}>
           {s.transit && (
@@ -304,9 +383,10 @@ export default function Timeline({ meta, stops, flags, color, rating, dayCount, 
               </div>
               {s.blurb && <p className="tl-blurb">{s.blurb}</p>}
               {s.place && s.place !== s.title && <p className="tl-place">{s.place}</p>}
-              {s.notes && <Note text={s.notes} />}
+              {gosh.rest && <Note text={gosh.rest} />}
             </div>
           </li>
+          {gosh.brush && <GoshuinCard stop={s} lines={gosh.brush} />}
           {(eatsByIdx[si] || []).map((e, i) => <EatCard key={'e-' + si + '-' + i} e={e} />)}
           </React.Fragment>
           )

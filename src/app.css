@@ -221,6 +221,8 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .tl-place { font-size: 0.78rem; color: var(--ink-soft); margin-top: 4px; }
 .tl-note { font-size: 0.76rem; line-height: 1.5; color: var(--ink-soft); margin-top: 5px; }
 p.tl-note { font-style: italic; }
+/* goshuin thread: never italic, always catches the eye */
+p.tl-note-brush { font-style: normal; color: var(--ink); padding: 6px 10px; border-left: 3px solid var(--shu); background: color-mix(in srgb, var(--shu) 6%, transparent); border-radius: 0 6px 6px 0; }
 .tl-note-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 5px; margin-top: 7px; }
 .tl-note-list li { position: relative; padding-left: 1.3em; }
 .tl-note-list li::before { content: '•'; position: absolute; left: 0.35em; color: var(--shu); }
@@ -243,6 +245,7 @@ p.tl-note { font-style: italic; }
 .ov-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .ov-title { font-weight: 600; font-size: 0.92rem; display: flex; align-items: center; gap: 7px; }
 .ov-alert { color: var(--shu); display: inline-flex; }
+.fb-todo-tag { display: inline-block; font: 700 0.6rem/1 var(--sans); letter-spacing: 0.08em; color: #fff; background: var(--shu); border-radius: 4px; padding: 3px 6px; margin-right: 6px; vertical-align: 1px; }
 .ov-meta { font-size: 0.75rem; color: var(--ink-soft); }
 
 /* ——— leaflet custom ——— */
@@ -506,34 +509,58 @@ p.tl-note { font-style: italic; }
 .tl-transit-body b { color: #2d5c48; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; }
 .tl-transit-icn { flex: none; font-size: 0.9rem; line-height: 1.4; }
 
-/* ── red "places to eat" cards ─────────────────────────────── */
+/* ── eat cards: same shape as the transit box, red (meals) / brown (coffee) ── */
 .tl-row-eat { cursor: default; }
-.tl-dot-eat {
-  background: #fdf0ed;
-  box-shadow: 0 0 0 1.5px #b5231f;
-}
+.tl-dot-eat { background: #fdf0ed; box-shadow: 0 0 0 1.5px #b5231f; }
 .tl-card-eat {
-  background: #fdf1ee;
-  border: 1px solid #ecc5b8;
-  border-left: 3px solid #b5231f;
+  --eat: #b5231f; --eat-ink: #6d4a3a; --eat-head: #7c2d1c;
+  --eat-bg: #fdf1ee; --eat-line: #e3b3a4; --eat-pill: #fbe3dc; --eat-pill-line: #ecc5b8;
+  background: var(--eat-bg) !important;
+  border: 1.5px dashed var(--eat-line) !important;
+  box-shadow: none !important;
+  padding: 9px 12px !important;
 }
-.tl-row-eat:hover .tl-card-eat { border-color: #ecc5b8; border-left-color: #b5231f; }
-.tl-eat-chip {
-  font: 700 0.6rem var(--sans);
-  letter-spacing: 0.08em;
-  color: #fff;
-  background: #b5231f;
-  border-radius: 99px;
-  padding: 2.5px 9px;
-  white-space: nowrap;
+.tl-row-coffee .tl-card-eat {
+  --eat: #6f4123; --eat-ink: #5a4232; --eat-head: #4c2d16;
+  --eat-bg: #f7efe7; --eat-line: #cdb196; --eat-pill: #f0e2d3; --eat-pill-line: #d9c2ab;
 }
-.tl-row-coffee .tl-eat-chip { background: #6f4123; }
-.tl-row-coffee .tl-card-eat { border-left-color: #6f4123; }
-.tl-row-coffee .tl-dot-eat { box-shadow: 0 0 0 1.5px #6f4123; }
-.tl-card-eat .tl-title { color: #7c2d1c; }
-.tl-row-coffee .tl-card-eat .tl-title { color: #4c2d16; }
-.tl-eat-text { font-size: 0.76rem; line-height: 1.5; color: #6d4a3a; margin-top: 4px; }
-.tl-card-eat .tl-pin { color: #b5231f; }
+.tl-row-coffee .tl-dot-eat { background: #f7efe7; box-shadow: 0 0 0 1.5px #6f4123; }
+.tl-row-eat:hover .tl-card-eat { border-color: var(--eat-line); }
+.tl-eat-head { color: var(--eat-ink); }
+.tl-eat-head b { color: var(--eat-head); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.tl-eat-steps li { color: var(--eat-ink); }
+.tl-eat-steps li::before { color: var(--eat); }
+.tl-eat-text { font-size: 0.78rem; line-height: 1.55; color: var(--eat-ink); margin: 6px 0 0; }
+.tl-eat-route { color: var(--eat); background: var(--eat-pill); border-color: var(--eat-pill-line); }
+.tl-eat-route:hover { border-color: var(--eat); }
+
+/* ── goshuin stamp cards: orange, washi paper, seal in the corner ── */
+.tl-row-goshuin { cursor: default; }
+.tl-dot-goshuin { background: #fff6ea; box-shadow: 0 0 0 1.5px #d9741c; }
+.tl-card-goshuin {
+  --go: #d9741c; --go-ink: #5a4330;
+  position: relative;
+  background: #fdf3e6 !important;
+  border: 1.5px dashed #e8b47f !important;
+  box-shadow: none !important;
+  padding: 9px 12px !important;
+}
+.tl-seal {
+  position: absolute; right: 10px; top: 8px;
+  width: 34px; height: 34px; display: grid; place-items: center;
+  font: 700 0.56rem/1.05 var(--sans); writing-mode: vertical-rl; letter-spacing: 0.08em;
+  color: var(--go); border: 2px solid var(--go); border-radius: 3px;
+  background: #fff6ea; transform: rotate(-7deg); opacity: 0.85;
+}
+.tl-goshuin-head { color: var(--go-ink); padding-right: 44px; }
+.tl-goshuin-head b { color: var(--go); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.tl-goshuin-steps { padding-right: 36px; }
+.tl-goshuin-steps li { color: var(--go-ink); }
+.tl-goshuin-steps li::before { color: var(--go); }
+.tl-row-goshuin-none .tl-card-goshuin { --go: #9a8f7a; border-color: #d8cfc0 !important; background: #f6f2ea !important; }
+.tl-row-goshuin-none .tl-dot-goshuin { box-shadow: 0 0 0 1.5px #9a8f7a; }
+.tl-row-goshuin-none .tl-seal { opacity: 0.35; background: transparent; }
+p.tl-note-brush { font-style: normal; }
 
 /* ── single heads-up box per day (replaces per-flag paragraphs) ── */
 .flagbox {
@@ -544,7 +571,9 @@ p.tl-note { font-style: italic; }
   border: 1px solid #d2dcc0;
   color: #43522e;
 }
-.flagbox-alert { background: #fbeae4; border-color: #ecc5b8; color: #7c2d1c; }
+.flagbox-info  { background: #edf1e6; border-color: #d2dcc0; color: #43522e; }
+.flagbox-alert { background: #fdf2dc; border-color: #ecd49a; color: #6b4a0f; }   /* amber: must-not-miss, nothing to book */
+.flagbox-todo  { background: #fbeae4; border-color: #ecc5b8; color: #7c2d1c; }   /* red: something still unbooked */
 .flagbox-h {
   display: flex; align-items: center; gap: 6px;
   font: 700 0.62rem var(--sans); letter-spacing: 0.1em;

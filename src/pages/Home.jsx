@@ -38,7 +38,7 @@ export default function Home() {
       <section className="statstrip" aria-label="Trip numbers">
         <div><b>18</b><span>days</span></div>
         <div><b>5</b><span>cities</span></div>
-        <div><b>128</b><span>planned stops</span></div>
+        <div><b>{V2.locations.stops.length}</b><span>planned stops</span></div>
         <div><b>~1,300</b><span>km on rails</span></div>
         <div><b>2</b><span>theme parks</span></div>
         <div><b>12+</b><span>temples &amp; shrines</span></div>
@@ -104,7 +104,7 @@ export default function Home() {
 
       <p className="home-foot">
         Our own plan, self-booked · research verified Nov 2026 · flights ticketed 24 Nov 2026 ·
-        128 stops across 18 days — every one of them ours.
+        {V2.locations.stops.length} stops across 18 days — every one of them ours.
       </p>
     </main>
   )

@@ -249,10 +249,10 @@
       "label": "BREAKFAST",
       "title": "Fast set, big day",
       "place": "Doutor Kyoto Ekimae",
-      "text": "Doutor/Saint Marc morning set near the station — keep it to 30 min, the 09:15 train and a full Osaka day are waiting. Komeda's if you want the free-toast ritual one more time."
+      "text": "Doutor/Saint Marc morning set near the station — keep it to 30 min, the ~09:20 Special Rapid and a full Osaka day are waiting. Komeda's if you want the free-toast ritual one more time."
     },
     {
-      "time": "13:30",
+      "time": "13:45",
       "kind": "meal",
       "label": "LUNCH",
       "title": "Hanadako takoyaki — Umeda's best",
@@ -314,28 +314,28 @@
   ],
   "13": [
     {
-      "time": "08:05",
+      "time": "09:00",
       "kind": "meal",
       "label": "BREAKFAST",
       "title": "Ekiben round 2 — Nozomi edition",
       "place": "Shin-Osaka Station ekiben",
-      "text": "Ekiben + hot tea from the Shin-Osaka concourse for the 09:30 Nozomi. Osaka exclusive: Hanshin-sho beef bento. Mt Fuji shows up ~40 min before Tokyo on the E-seat side — your booked 10D/E IS the Fuji side. Coffee in hand for it."
+      "text": "At Shin-Osaka, 09:00–09:20: ekiben + hot tea from the concourse for the 09:30 Nozomi. Osaka exclusive: Hanshin-sho beef bento. 🌱 her: inari / ume-kombu onigiri (every ekiben shop) — check no bonito in the 'vegetable' bento. Mt Fuji shows ~75 min in on the E-seat side — your 11D/11E ARE the Fuji side."
     },
     {
-      "time": "12:55",
+      "time": "13:00",
       "kind": "meal",
       "label": "LUNCH",
       "title": "Shinjuku grab-and-go before the show",
       "place": "BERG Shinjuku Lumine Est",
-      "text": "25 minutes max: BERG (Lumine Est B1, by the east gates — cult standing café, ¥400–700 plates) or a NEWoMan/Lumine depachika bento eaten in the cinema queue. 🌱 HER: BERG does egg/veg plates; depachika onigiri (ume/kombu) are the safe bet. The movie is the lunch slot."
+      "text": "30 minutes max: BERG (Lumine Est B1, by JR Shinjuku's east gates, 5 min from Wald 9 — cult standing café, ¥400–700 plates) or a bento from the Isetan depachika (2 min from Wald 9) eaten in the cinema queue. 🌱 HER: BERG does egg/veg plates; depachika onigiri (ume/kombu) are the safe bet. The movie is the lunch slot."
     },
     {
       "time": "17:05",
       "kind": "coffee",
       "label": "COFFEE",
-      "title": "Koffee Mameya ☕ — the bean omakase (go FIRST, closes 18:00)",
+      "title": "Koffee Mameya ☕ — the bean omakase (closes 18:00, optional)",
       "place": "Koffee Mameya Omotesando",
-      "text": "6 min off Cat Street: a bar of white coats and 20+ beans from the world’s top roasters, brewed omakase-style to your taste. No seats, no food, just the best cup-to-cup conversation in Tokyo. Straight here from the station — last orders ~17:45."
+      "text": "6 min off Cat Street: a bar of white coats and 20+ beans from the world’s top roasters, brewed omakase-style to your taste. No seats, no food. Only if the White atelier order is in by 17:30 — last orders ~17:45; the Converse stores win if it's one or the other."
     },
     {
       "time": "19:30",
@@ -366,33 +366,41 @@
   ],
   "15": [
     {
-      "time": "10:00",
+      "time": "09:00",
       "kind": "meal",
       "label": "BRUNCH",
       "title": "1 Jan reality: chains are the heroes",
       "place": "Komeda's Coffee Akihabara",
-      "text": "Indie cafés sleep off NYE today — Komeda's morning service (coffee buys free toast + egg till 11:00) is the move, Doutor and konbini as backup. At Meiji Jingu this afternoon the food stalls ARE lunch: amazake, yakisoba, taiyaki in the cold. 🌱 1-Jan veg insurance: CoCo Ichibanya vegetarian curry — vegan-spec roux, many branches open even New Year's Day. The one chain that never leaves her hungry."
+      "text": "1 Jan reality: chains are the heroes. Komeda's is closed on 1 Jan at most branches (store-by-store) — Doutor and konbini are the safe breakfast. 🌱 1-Jan veg insurance: CoCo Ichibanya vegetarian curry — vegan-spec roux, many branches open even New Year's Day."
     },
     {
-      "time": "20:30",
+      "time": "14:25",
+      "kind": "meal",
+      "label": "Lunch",
+      "title": "Solamachi — lunch before the 15:30 Skytree slot",
+      "place": "Tokyo Solamachi 6F/7F",
+      "text": "Rokurinsha (the famous tsukemen, branch of the Tokyo Station legend — thick dip, short line up here) for him. 🌱 HER: labeled-veg items on 6F/7F; safest is the 7F food floor's labeled dishes, or carry a CoCo Ichibanya vegetarian curry from Oshiage if the floor guide has nothing — check it at the escalator. 60 min, then up the tower."
+    },
+    {
+      "time": "18:30",
       "kind": "meal",
       "label": "DINNER",
       "title": "Solamachi floors — open on New Year's Day",
       "place": "Tokyo Solamachi restaurants",
-      "text": "Skytree's Solamachi 6F/7F runs on 1 Jan: Rokurinsha (the famous tsukemen, branch of the Tokyo Station legend — thick dip, no queue hell up here) or Kirby Café if whimsy wins (needs advance booking). Zero transit: it's the building you're standing in. 🌱 HER at Solamachi: pick labeled-veg items on 6F/7F; stronger option: Gonpachi Asakusa Azumabashi (riverside izakaya with a DEDICATED vegan menu + vegan tempura, Skytree view, 12 min away — big chain so likely open 1 Jan, confirm) — he eats sushi/yakitori, she orders vegan. "
+      "text": "Early dinner in the same mall — 1 Jan, everything else sleeps. Something different from lunch: Kirby Café if whimsy wins (needs advance booking) or the 7F floor's donburi/udon. 🌱 HER stronger option: Gonpachi Asakusa Azumabashi (riverside izakaya with a DEDICATED vegan menu + vegan tempura, Skytree view, 12 min walk over the bridge) — big chain so likely open 1 Jan, confirm by phone — he eats sushi/yakitori, she orders vegan."
     }
   ],
   "16": [
     {
-      "time": "07:15",
+      "time": "08:30",
       "kind": "meal",
       "label": "BREAKFAST",
       "title": "Fast fuel before the Palace",
       "place": "Doutor Bakurocho",
-      "text": "Doutor morning set at Bakurocho or konbini — you want to be at Nijubashi by 08:15. Proper coffee reward comes after the balcony."
+      "text": "Konbini or Doutor at Bakurocho (Doutor may be shut 2 Jan) — you want to be in the Nijubashi line by 10:15. Proper coffee reward comes after the balcony."
     },
     {
-      "time": "12:35",
+      "time": "12:50",
       "kind": "meal",
       "label": "LUNCH",
       "title": "Tokyo Ramen Street — below Tokyo Station",
@@ -403,9 +411,9 @@
       "time": "13:45",
       "kind": "coffee",
       "label": "COFFEE",
-      "title": "Glitch Coffee ☕ — if it's awake",
-      "place": "Glitch Coffee and Roasters Jinbocho",
-      "text": "Jinbocho, 10 min cab toward Akihabara: one of the world's most awarded roasters — single-origin geisha pour-overs that taste like tea and apricots. CAVEAT: small shops often rest until ~4–5 Jan; check Instagram that morning. If shut, it's 15 min from ERA any other day."
+      "title": "Café de l’Ambre ☕ — 1948, aged beans",
+      "place": "Cafe de l'Ambre Ginza",
+      "text": "Ginza 8-chome, 10 min from Tokyo Station on the way to the sales: Japan’s oldest specialty coffee bar (1948), beans aged for years, brewed one flannel-drip cup at a time. 12:00–22:00 normally — a 2-Jan opening is UNVERIFIED; if shut, Tricolore Honten (D3 lunch spot) is 3 min away."
     },
     {
       "time": "18:30",
@@ -423,15 +431,23 @@
       "label": "SLOW COFFEE",
       "title": "Berth Coffee ☕ — the neighborhood secret",
       "place": "Berth Coffee Citan Nihonbashi",
-      "text": "Ground floor of CITAN hostel, 6 min walk from ERA: serious specialty roaster hiding in your own backstreet — flat whites + pastry, calm room, no itinerary pressure. The right way to start the no-alarm day. (If day-tripping, grab it on return instead.)"
+      "text": "Ground floor of CITAN hostel, 6 min walk from ERA: serious specialty roaster hiding in your own backstreet — flat whites + pastry, calm room. The right way to start the no-alarm day; Hinoya opens 10:30 so there is no rush."
+    },
+    {
+      "time": "12:30",
+      "kind": "meal",
+      "label": "LUNCH",
+      "title": "Ueno lunch — Ameyoko bites or Ecute Ueno",
+      "place": "Ecute Ueno",
+      "text": "Two speeds. Fast: standing bites in the arcade — Minatoya maguro don (¥500), grilled crab legs, kebab. Sit-down: Ecute Ueno inside the JR station (3F) — soba, tonkatsu, onigiri counters, all under one roof. 🌱 HER: Ecute onigiri (ume / kombu) or the soba counter with cold zaru soba; T’s Tantan (vegan ramen) is 1 stop away in Tokyo Station if the craving is real."
     },
     {
       "time": "19:00",
       "kind": "meal",
       "label": "DINNER",
-      "title": "Last-night dinner — Ginza finale",
+      "title": "Last-night dinner — Ginza Lion finale",
       "place": "Ginza Lion Beer Hall",
-      "text": "If Ginza Lion didn't happen yesterday, it's the perfect last night (you're already on the Ginza stroll). Otherwise: Nemuro Hanamaru (KITTE 5F, Tokyo Stn) — Hokkaido conveyor sushi locals actually queue for, as the closing meal. Pack tonight, so keep it to one sitting. 🌱 HER: KOMEDA is… (plant-based, Higashi-Ginza) or a last Vege Herb Saga Indian dinner near home. If Ain Soph Ginza reopened post-NY, the vegan pancakes are the dessert finale."
+      "text": "Ginza Lion (1934), the oldest beer hall in Japan — draught Sapporo, sausages, mosaic walls, no reservation for two. If it already happened on 2 Jan: Nemuro Hanamaru (KITTE 5F, Tokyo Stn) — Hokkaido conveyor sushi locals queue for. Pack tonight, so keep it to one sitting. 🌱 HER: KOMEDA is… (plant-based, Higashi-Ginza) or a last Vege Herb Saga near home; Ain Soph Ginza vegan pancakes if reopened post-NY."
     }
   ],
   "18": [

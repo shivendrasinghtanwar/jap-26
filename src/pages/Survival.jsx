@@ -10,12 +10,12 @@ const BANDS = [
     en: 'BEFORE FLYING', jp: '出発前', wide: true,
     tiles: [
       {
-        kind: 'app', main: 'Ubigi eSIM', chips: [{ t: '25 GB · 30 DAYS' }], lab: 'DATA FOR JAPAN', mean: '≈ US$32 · Docomo · best in Fuji & Kanazawa', key: true,
-        back: ['install the QR on home Wi-Fi', 'do NOT switch it on until landing', 'S23: test a free Airalo trial first'],
+        kind: 'app', main: 'eSIM ×2', chips: [{ t: 'KLOOK · UBIGI' }], lab: 'DATA FOR JAPAN', mean: 'her: Klook 30 GB / 20 days ₹3,200 · him: Ubigi Unlimited 30 days on the new iPhone', key: true,
+        back: ['Klook: install on home Wi-Fi, keep the line OFF until landing', 'Ubigi: buy after the iPhone purchase — activates on first Japan connection', 'eSIM line: data roaming ON · Airtel line: OFF'],
       },
       {
         kind: 'app', main: 'Dual SIM', chips: [{ t: 'OTP SAFE' }], lab: 'THE SETTING', mean: 'data = eSIM · calls/SMS = Indian SIM', key: true,
-        back: ['Indian SIM: intl roaming ON, data roaming OFF', 'eSIM: data roaming ON', 'bank OTPs arrive as SMS — free on Jio/Airtel'],
+        back: ['Airtel ₹128 intl-roaming pack on BOTH phones · data roaming OFF', 'OTPs: •4905 → his Airtel · Niyo → her Airtel', 'eSIM = data only'],
       },
       {
         kind: 'fact', main: '2 × 23 kg', lab: 'HARD LINE', mean: 'no extra bag can be prepaid on this fare', danger: true,
@@ -199,8 +199,8 @@ const BANDS = [
     en: 'KIT', jp: '荷', wide: true,
     tiles: [
       {
-        kind: 'app', main: 'eSIM', chips: [{ t: 'PRE-FLIGHT' }], lab: 'DATA', mean: 'buy before flying',
-        back: ['Ubigi or Airalo', '₹800–1,200 for 10 GB', 'install before the flight'],
+        kind: 'app', main: 'eSIM', chips: [{ t: 'PRE-FLIGHT' }], lab: 'DATA', mean: 'Klook (her) · Ubigi (him)',
+        back: ['Klook 30 GB / 20 days ₹3,200', 'Ubigi Unlimited 30 days ≈ US$65', 'Airtel ₹128 roaming on both'],
       },
       {
         kind: 'app', main: 'Takkyubin', lab: 'BAG FORWARDING', mean: 'hotel ships your suitcase ahead',
@@ -223,6 +223,10 @@ const BANDS = [
       { kind: 'fact', main: '0', lab: 'TRASH BINS', mean: 'carry a konbini bag' },
       { kind: 'kana', main: '食べ歩き', lab: 'NO EAT-AND-WALK', mean: 'stand aside, finish, then move' },
       { kind: 'glyph', main: '旅券', lab: 'PASSPORT ON YOU', mean: 'the law — and the discount' },
+      {
+        kind: 'kana', main: '御朱印', lab: 'GOSHUIN BOOK', mean: 'buy at Senso-ji D2 · 10 stops mapped · ¥300–500 cash each', key: true,
+        back: ['hand the book OPEN at the next blank page, say “goshuin onegaishimasu”', 'pay when handed back — coins ready, no change fuss', 'offices keep daytime hours (~09:00–16:30) — none at night', 'New Year = paper slips (kakioki), paste in later', 'one book for both of you is fine; a second costs ~¥1,500'],
+      },
       { kind: 'kana', main: 'コンビニ', lab: '24/7 LIFELINE', mean: 'breakfast · ATM · toilet · coffee' },
     ],
   },
