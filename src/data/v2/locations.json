@@ -919,26 +919,13 @@
       "lng": 135.7608,
       "type": "transit",
       "costIncluded": null,
-      "notes": "Arrival 11:39 (Thunderbird 16), platform 7. Wind warning: in strong wind JR West reroutes the Thunderbird via Maibara (+30–60 min) — if that happens, go straight to the kimono shop from the station and skip lunch; call Okamoto to say you'll be late.",
+      "notes": "Arrival 11:39 (Thunderbird 16), platform 7. LUNCH IS ON THE TRAIN: buy ekiben/onigiri at Kanazawa before 09:46 (🌱 her: onigiri, inari, fruit). Wind warning: in strong wind JR West reroutes the Thunderbird via Maibara (+30–60 min) — if that happens, taxi straight to the kimono shop and call Okamoto to say you'll be late.",
       "transit": "Kagayaki 503 Kanazawa 09:46 → Tsuruga 10:26 (Shinkansen platform 3F). TRANSFER: down two levels through the 乗換改札 transfer gate to the Thunderbird platform 33 on 1F — signed, 8 min needed, you have 18. Thunderbird 16 dep 10:44 → Kyoto 11:39. Miss it because 503 was late? Same ticket is honoured on the next Thunderbird — show both tickets at the transfer gate. Off the train in Kyoto: 10F Ramen Koji is up the escalators on the Karasuma (north) side."
     },
     {
       "day": 7,
       "seq": 5,
-      "time": "11:50",
-      "title": "Quick lunch at the station — UNO RAMEN, 10F",
-      "place": "Kyoto Station, 10F Ramen Street",
-      "lat": 34.9843,
-      "lng": 135.7608,
-      "type": "food",
-      "costIncluded": null,
-      "notes": "25 minutes. 🌱 UNO RAMEN (vegan, inside Ramen Koji) for her, any stall for him — or ekiben/onigiri from the concourse if the train was late. Last proper food before 18:00.",
-      "transit": "Escalators up from the central concourse to 10F Ramen Koji (Karasuma side)."
-    },
-    {
-      "day": 7,
-      "seq": 6,
-      "time": "12:25",
+      "time": "11:55",
       "title": "Taxi to Gojozaka — bags come with you",
       "place": "Kyoto Station Hachijo taxi rank",
       "lat": 34.9857,
@@ -950,21 +937,21 @@
     },
     {
       "day": 7,
-      "seq": 7,
-      "time": "13:00",
-      "title": "Kimono fitting — Okamoto Main Shop",
+      "seq": 6,
+      "time": "12:20",
+      "title": "Kimono — arrive early, fitting at 13:00",
       "place": "Rental Kimono Okamoto Main Shop, Gojozaka",
       "lat": 34.9945,
       "lng": 135.7788,
       "type": "experience",
       "costIncluded": true,
-      "notes": "BOOKED: 13:00, Customer Code DPZ••••, Couples Plan + her hair styling, ¥9,856 PAY AT SHOP. Dressing ~45 min; clothes and bags stay in their lockers. COLD KIT: wear a U-neck Heattech + Heattech leggings under the kimono, ask for the haori jacket + shawl at fitting, kairo tucked in the obi — 24 Dec 2025 had 13 mm of rain and 7 °C.",
+      "notes": "BOOKED: 13:00 (you arrive ~12:20 — the 40 minutes are the day's only buffer; sit, toilet, water), Customer Code DPZ••••, Couples Plan + her hair styling, ¥9,856 PAY AT SHOP. Dressing ~45 min; clothes and bags stay in their lockers. COLD KIT: wear a U-neck Heattech + Heattech leggings under the kimono, ask for the haori jacket + shawl at fitting, kairo tucked in the obi — 24 Dec 2025 had 13 mm of rain and 7 °C.",
       "blurb": "Dressing in a rental kimono for an afternoon in the old lanes is one of Kyoto’s signature experiences.",
       "transit": "Taxi drops you at the Gojozaka slope — the shop is a 2-min walk up. (City Bus 206 → Gojozaka, ¥230, is the no-taxi alternative; Christmas-Eve queues at D2 are real.)"
     },
     {
       "day": 7,
-      "seq": 8,
+      "seq": 7,
       "time": "14:05",
       "title": "Kiyomizu-dera + Sanneizaka — in kimono, in daylight",
       "place": "Kiyomizu-dera",
@@ -978,7 +965,7 @@
     },
     {
       "day": 7,
-      "seq": 9,
+      "seq": 8,
       "time": "15:25",
       "title": "Tea ceremony — Gion, in kimono (doors 15:25, session 15:30)",
       "place": "Tea Ceremony Kyoto Gion by Japan Wonder Travel, Yamatocho 1 (5F)",
@@ -992,7 +979,7 @@
     },
     {
       "day": 7,
-      "seq": 10,
+      "seq": 9,
       "time": "16:35",
       "title": "% Arabica Higashiyama — the kimono latte, on the walk back",
       "place": "% Arabica Kyoto Higashiyama",
@@ -1005,21 +992,21 @@
     },
     {
       "day": 7,
-      "seq": 11,
-      "time": "16:55",
+      "seq": 10,
+      "time": "17:05",
       "title": "Return kimono — back in dinner clothes, collect the bags",
       "place": "Rental Kimono Okamoto Main Shop, Gojozaka",
       "lat": 34.9945,
       "lng": 135.7788,
       "type": "experience",
       "costIncluded": null,
-      "notes": "Undressing takes 15–20 min; you leave dressed for dinner with the trolley + backpack. Done by 17:20.",
+      "notes": "Undressing takes 15–20 min; you leave dressed for dinner with the trolley + backpack. Done by 17:30. No rush — nothing is booked after this.",
       "transit": "Walk back up Yamato-oji → Gojozaka, ~18 min; return the kimono, change into dinner clothes."
     },
     {
       "day": 7,
-      "seq": 12,
-      "time": "17:25",
+      "seq": 11,
+      "time": "17:35",
       "title": "Taxi to Kiyamachi — stroll the lantern lane before dinner",
       "place": "Kiyamachi-Nijo",
       "lat": 35.0115,
@@ -1031,21 +1018,21 @@
     },
     {
       "day": 7,
-      "seq": 13,
+      "seq": 12,
       "time": "18:00",
-      "title": "Christmas-Eve dinner — Vegan Ramen UZU, 18:00 seating",
+      "title": "Christmas-Eve dinner — TO PLAN (UZU 18:00 is the default)",
       "place": "Vegan Ramen UZU Kyoto, Kiyamachi-Nijo",
       "lat": 35.0147,
       "lng": 135.7698,
       "type": "food",
       "costIncluded": false,
-      "notes": "BOOK NOW on TableCheck: evening course ¥8,800 pp prepaid, 18:00 seating (75 min), 48-h free cancel, more than 15 min late = cancelled. Candle-lit counter, both eat the identical vegan course. Backup if it ever falls through: Tousuiro Kiyamachi (veg tofu course, 075-251-1600 via the hotel). After: Pontocho lanterns + the Kamogawa bank to the cathedral.",
+      "notes": "NOT BOOKED yet. Default: Vegan Ramen UZU evening course ¥8,800 pp (TableCheck, 18:00 seating, 48-h free cancel) — or something else we pick this week. Backup: Tousuiro Kiyamachi (075-251-1600 via the hotel). After: Pontocho lanterns + the Kamogawa bank to the cathedral.",
       "blurb": "Japan’s Christmas Eve ritual at its best: a French course dinner above the lights of Kyoto.",
       "transit": "2-min walk from the Kiyamachi lantern lane."
     },
     {
       "day": 7,
-      "seq": 14,
+      "seq": 13,
       "time": "21:00",
       "title": "Midnight Mass — Kawaramachi Cathedral",
       "place": "St. Francis Xavier Cathedral, Kawaramachi",
@@ -1059,7 +1046,7 @@
     },
     {
       "day": 7,
-      "seq": 15,
+      "seq": 14,
       "time": "22:15",
       "title": "Back at the hotel",
       "place": "Comfort Hotel ERA Kyoto Toji",
@@ -1151,14 +1138,14 @@
     {
       "day": 8,
       "seq": 7,
-      "time": "12:30",
+      "time": "11:30",
       "title": "Sanjusangendo — 1,001 Kannon",
       "place": "Sanjusangendo",
       "lat": 34.9878,
       "lng": 135.7716,
       "type": "attraction",
       "costIncluded": null,
-      "notes": "🖌 Goshuin inside the hall. 45 minutes is plenty. (Kennin-ji is NOT here — it's in Gion, next on the list after lunch.)"
+      "notes": "🖌 Goshuin inside the hall. 45 minutes, then lunch at Shama (8-min walk, on the way to Keihan Shichijo). (Kennin-ji is NOT here — it's in Gion, after lunch.)"
     },
     {
       "day": 8,
@@ -1314,14 +1301,14 @@
       "lng": 135.7292,
       "type": "attraction",
       "costIncluded": true,
-      "notes": "🖌 Kinkaku-ji's entry ticket IS a calligraphy talisman — keep it flat. The separate goshuin window is on the exit path past the pavilion.",
+      "notes": "🖌 Kinkaku-ji's entry ticket IS a calligraphy talisman — keep it flat. The separate goshuin window is on the exit path past the pavilion. 60 minutes here, out by 10:40.",
       "blurb": "Kinkaku-ji, the Golden Pavilion, is a Zen temple whose top two floors are entirely covered in gold leaf, shimmering above its mirror pond since 1397.",
       "transit": "Taxi from the hotel, ~20 min, ~¥2,600 total — on a Saturday morning it beats the packed 205 bus by half an hour of standing. GO app or the rank outside Kyoto Stn."
     },
     {
       "day": 9,
       "seq": 3,
-      "time": "11:05",
+      "time": "10:50",
       "title": "Ryoan-ji Zen rock garden visit",
       "place": "Ryoan-ji",
       "lat": 35.0345,
@@ -1335,7 +1322,7 @@
     {
       "day": 9,
       "seq": 4,
-      "time": "12:15",
+      "time": "11:45",
       "title": "Randen Ryoanji Station",
       "place": "Randen Ryoanji Station",
       "lat": 35.0266,
@@ -1348,7 +1335,7 @@
     {
       "day": 9,
       "seq": 5,
-      "time": "12:35",
+      "time": "12:25",
       "title": "Randen-Arashiyama terminus",
       "place": "Randen Arashiyama Station",
       "lat": 35.0158,
@@ -1356,7 +1343,7 @@
       "type": "transit",
       "costIncluded": null,
       "notes": "the rattling little tram ride is part of the day",
-      "transit": "Randen tram: Kitano Line to Katabiranotsuji, cross-platform to the Arashiyama Line → the terminus. ~30 min, ¥250 pp flat — the rattling little tram is part of the day."
+      "transit": "Randen tram: Kitano Line to Katabiranotsuji, cross-platform to the Arashiyama Line → the terminus. ~30 min, ¥250 pp flat — the rattling little tram is part of the day. Leave Ryoanji station by 11:55."
     },
     {
       "day": 9,

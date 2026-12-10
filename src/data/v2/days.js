@@ -106,8 +106,8 @@ export const FLAGS = {
     { level: 'info',  text: '🌱 Her dinner: Aashirwad (076-262-2170). Oden pots are bonito dashi — his only. Ippudo has no plant-based here.' },
   ],
   7:  [
-    { level: 'alert', text: 'BOOK UZU 18:00 NOW (TableCheck, ¥8,800 pp prepaid, 48-h free cancel, 15 min late = cancelled). Backup Tousuiro Kiyamachi 075-251-1600 via the hotel.' },
-    { level: 'alert', text: 'Arrival is 11:39 (Thunderbird 16). Strong wind reroutes it via Maibara (+30–60 min): then skip lunch, taxi straight to Okamoto, call them. No hotel drop today — bags go with you to the kimono shop (lockers) or Hachijo coin lockers.' },
+    { level: 'alert', text: 'DINNER NOT BOOKED — decide this week: UZU 18:00 (TableCheck ¥8,800 pp) is the default; backup Tousuiro Kiyamachi 075-251-1600 via the hotel.' },
+    { level: 'alert', text: 'Arrival is 11:39 (Thunderbird 16). Lunch is on the train (buy at Kanazawa). Strong wind reroutes it via Maibara (+30–60 min): taxi straight to Okamoto, call them. No hotel drop today — bags go with you to the kimono shop (lockers) or Hachijo coin lockers.' },
     { level: 'info',  text: 'Tsuruga: down two levels through the transfer gate (8 min, you have 18). Missed it? Same ticket, next Thunderbird.' },
     { level: 'info',  text: 'Leave Kiyomizu by 14:40 — tea DOORS 15:25 SHARP, latecomers forfeit. Arabica is AFTER the tea now.' },
     { level: 'info',  text: 'Heattech under the kimono + ask for haori + shawl: 24 Dec 2025 was 7 °C and 13 mm of rain. Wear the dinner outfit to the shop.' },

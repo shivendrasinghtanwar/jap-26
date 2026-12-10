@@ -37,6 +37,19 @@ export default function MapView({ day, stops, vias = [], cities, color, days, ci
   const tilesRef = useRef(null)
   const markersRef = useRef([])
   const viaMarkersRef = useRef([])
+  const pendingFitRef = useRef(null)
+
+  // Leaflet cannot fit/fly on a 0×0 container (mobile "Hide map" → display:none):
+  // it throws "Invalid LatLng (NaN, NaN)" and takes the whole app down. Run fits
+  // only while the map has a size; otherwise park the latest one until it does.
+  const fit = (run) => {
+    const el = elRef.current
+    if (el && el.clientWidth > 0 && el.clientHeight > 0) {
+      try { run() } catch (err) { console.warn('map fit skipped', err) }
+    } else {
+      pendingFitRef.current = run
+    }
+  }
 
   useEffect(() => {
     const map = L.map(elRef.current, { zoomControl: true, scrollWheelZoom: true })
@@ -44,7 +57,16 @@ export default function MapView({ day, stops, vias = [], cities, color, days, ci
     map.setView([36.2, 137.5], 6)
     mapRef.current = map
     layerRef.current = L.layerGroup().addTo(map)
-    return () => map.remove()
+    const ro = new ResizeObserver(() => {
+      const el = elRef.current
+      if (!el || !el.clientWidth || !el.clientHeight) return
+      map.invalidateSize()
+      const run = pendingFitRef.current
+      pendingFitRef.current = null
+      if (run) { try { run() } catch (err) { console.warn('map fit skipped', err) } }
+    })
+    ro.observe(elRef.current)
+    return () => { ro.disconnect(); map.remove() }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
@@ -85,9 +107,7 @@ export default function MapView({ day, stops, vias = [], cities, color, days, ci
       }
       // phones: fit the whole route with side padding so the easternmost
       // (Tokyo) city label isn't clipped by the map edge
-      if (elRef.current && elRef.current.clientWidth < 520) {
-        map.fitBounds(L.latLngBounds(pts), { padding: [36, 48] })
-      }
+      const phone = elRef.current && elRef.current.clientWidth < 520
       // light dots for every attraction
       for (const s of stops) {
         if (s.type === 'attraction' || s.type === 'experience') {
@@ -96,7 +116,10 @@ export default function MapView({ day, stops, vias = [], cities, color, days, ci
             .addTo(layer)
         }
       }
-      map.flyToBounds(L.latLngBounds(pts).pad(0.22), { duration: 0.6 })
+      fit(() => {
+        if (phone) map.fitBounds(L.latLngBounds(pts), { padding: [36, 48] })
+        map.flyToBounds(L.latLngBounds(pts).pad(0.22), { duration: 0.6 })
+      })
       return
     }
 
@@ -153,8 +176,10 @@ export default function MapView({ day, stops, vias = [], cities, color, days, ci
     })
 
     const allPts = [...pts, ...vias.map(v => [v.lat, v.lng])]
-    if (allPts.length === 1) map.flyTo(allPts[0], 14, { duration: 0.6 })
-    else map.flyToBounds(L.latLngBounds(allPts).pad(0.18), { duration: 0.6, maxZoom: 15 })
+    fit(() => {
+      if (allPts.length === 1) map.flyTo(allPts[0], 14, { duration: 0.6 })
+      else map.flyToBounds(L.latLngBounds(allPts).pad(0.18), { duration: 0.6, maxZoom: 15 })
+    })
   }, [day, stops, vias, cities, color, days, cityColors])
 
   // Focus a marker when a timeline row is clicked: fly in, pop it open, pulse it
@@ -163,7 +188,7 @@ export default function MapView({ day, stops, vias = [], cities, color, days, ci
     const map = mapRef.current
     const m = focus.kind === 'via' ? viaMarkersRef.current[focus.idx] : markersRef.current[focus.idx]
     if (!map || !m) return
-    map.flyTo(m.getLatLng(), Math.max(map.getZoom(), 16), { duration: 0.5 })
+    fit(() => map.flyTo(m.getLatLng(), Math.max(map.getZoom(), 16), { duration: 0.5 }))
     m.openPopup()
     const el = m.getElement()
     if (el) {

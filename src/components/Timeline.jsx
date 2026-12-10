@@ -2,6 +2,49 @@ import React from 'react'
 import { TypeIcon, AlertIcon, InfoIcon, PinIcon } from './icons.jsx'
 import EATS from '../data/v2/eats.json'
 
+// Long notes become bullet points. Split order: numbered steps "1) … 2) …",
+// then any sentence that starts with a SHOUTED phrase ("RUNNING LATE", "NOT BOOKED"),
+// then plain sentences when the note is still long. Short notes stay one line.
+const NUM_RE = /(?:^|[.:;!?—]\s+|\s\()([1-9])\)\s+/g
+const SHOUT_RE = /(?<=[.!?)])\s+(?=[A-Z][A-Z'-]+(?:\s[A-Z][A-Z'-]+)+)/
+const SENT_RE = /(?<=[.!?])\s+(?=[A-Z0-9🌱📱🎲'"(])/
+const clean = (x) => x.replace(/^[\s,;:—-]+|[\s,;:—-]+$/g, '')
+export function noteItems(text) {
+  if (!text) return []
+  const t = text.trim()
+  const marks = [...t.matchAll(NUM_RE)]
+  if (marks.length >= 2) {
+    const out = []
+    const lead = clean(t.slice(0, marks[0].index))
+    if (lead) out.push(lead)
+    marks.forEach((m, i) => {
+      const start = m.index + m[0].length
+      const end = i + 1 < marks.length ? marks[i + 1].index : t.length
+      const parts = t.slice(start, end).split(SHOUT_RE).map(clean).filter(Boolean)
+      out.push({ n: m[1], text: parts[0] || '' })
+      parts.slice(1).forEach((x) => out.push(x))
+    })
+    return out
+  }
+  if (t.length < 220) return [t]
+  const items = t.split(SHOUT_RE).flatMap((p) => (p.length > 220 ? p.split(SENT_RE) : [p])).map(clean).filter(Boolean)
+  return items.length > 1 ? items : [t]
+}
+
+function Note({ text }) {
+  const items = noteItems(text)
+  if (items.length === 1 && typeof items[0] === 'string') return <p className="tl-note">{items[0]}</p>
+  return (
+    <ul className="tl-note tl-note-list">
+      {items.map((it, i) =>
+        typeof it === 'string'
+          ? <li key={i}>{it}</li>
+          : <li key={i} className="tl-note-step"><b>{it.n}</b>{it.text}</li>
+      )}
+    </ul>
+  )
+}
+
 // "HH:MM" → sortable minutes; hours < 4 are past-midnight (D14 NYE) → +24 h
 function tmin(t) {
   const [h, m] = (t || '0:0').split(':').map(Number)
@@ -261,7 +304,7 @@ export default function Timeline({ meta, stops, flags, color, rating, dayCount, 
               </div>
               {s.blurb && <p className="tl-blurb">{s.blurb}</p>}
               {s.place && s.place !== s.title && <p className="tl-place">{s.place}</p>}
-              {s.notes && <p className="tl-note">{s.notes}</p>}
+              {s.notes && <Note text={s.notes} />}
             </div>
           </li>
           {(eatsByIdx[si] || []).map((e, i) => <EatCard key={'e-' + si + '-' + i} e={e} />)}
