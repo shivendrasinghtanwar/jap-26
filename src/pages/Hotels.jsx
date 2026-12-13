@@ -73,13 +73,13 @@ const LEGS = [
         name: 'Comfort Hotel ERA Tokyo Higashi Kanda',
         area: 'Higashi-Kanda — JR Bakurocho 4 min, Bakuroyokoyama 5 min, Higashi-Nihombashi (Asakusa line) ~8 min',
         score: '8.9', reviews: 'Booking 4,099+ · Google 4.3/1,210',
-        price: '₹53,101 · Queen', total: 'BOOKED 28 Nov · 4n room-only · free-canc',
+        price: '₹56,562 · Superior Queen 18 m²', total: 'BOOKED 28 Nov · upgraded 13 Dec · 4n room-only · free-canc',
         chips: [
-          ['yes', '✅ BOOKED — Booking.com · ₹53,101 · confirmed'],
+          ['yes', '✅ BOOKED — Booking.com · ₹56,562 (₹53,722 after Genius) · Superior Queen 18 m² (upgraded 13 Dec, +₹4,344)'],
           ['stn', '🚉 JR Bakurocho — 4-min walk · Asakusa line 8 min'],
           ['bf', '🍳 Breakfast NOT included — pay ¥1,800/person · buffet 06:30–09:30'],
-          ['warn', '⚠ Email hotel: confirm Queen bed width (160 vs 140 cm)'],
-          ['yes', '✓ Free cancellation to 16 Dec · pay 14 Dec'],
+          ['yes', '✓ 18 m² Superior Queen, 164 cm Serta bed, no sofa — floor for both open cases'],
+          ['yes', '✓ Free cancellation to 15 Dec · ¥89,168 charged to •4905 on 13 Dec · desk: city tax only · arrival 23–24 approved'],
           ['yes', '✓ Refreshed Feb 2025 — new Serta mattresses'],
           ['', '10:00 checkout — earlier than most'],
         ],
@@ -94,7 +94,7 @@ const LEGS = [
         near: ['Konbini ×3 in 2 min', 'Kanda coffee kissaten', 'Akihabara food streets 8 min', 'Indian: GANGA/Bole Baba at Asakusabashi ~10 min', 'Pure-veg: Vege Herb Saga, 5-min JR hop', 'Chain gyudon/soba 24h'],
         watch: [
           'One email before booking final: confirm the Queen bed is 160 cm and that they accept a pre-arrival takkyubin parcel — if the bed is 140 cm, book their TWIN (20–28 m², 2×120 cm) instead.',
-          'BOOKED at ₹53,101/4n (Queen, room-only, free-canc to 16 Dec). Add breakfast à la carte (¥1,800) only on days you want it. Still to do: email the hotel — bed width + takkyubin sending on 22 Dec.',
+          'BOOKED at ₹56,562/4n (Superior Queen 18 m², room-only, free-canc to 15 Dec) — upgraded 13 Dec from the 15 m² Queen for the luggage: one 74 cm, one 60 cm and one cabin case. Add breakfast à la carte (¥1,800) only on days you want it. Still to do: takkyubin email for the 22 Dec sending.',
           'Rebranded ERA in Feb 2025 with a real refresh (Serta 7-zone mattresses, nano-bubble showers) — pre-2025 reviews describe the old hotel.',
         ],
         links: [

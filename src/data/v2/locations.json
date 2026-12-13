@@ -114,14 +114,14 @@
     {
       "day": 2,
       "seq": 2,
-      "time": "09:35",
+      "time": "09:20",
       "title": "JR Asakusabashi Station",
       "place": "JR Asakusabashi Station",
       "lat": 35.69858,
       "lng": 139.78568,
       "type": "transit",
       "costIncluded": null,
-      "notes": "",
+      "notes": "🚉 Station stamp #1 — JR Asakusabashi: ticket office by the east gate, ask \"eki stanpu\", 2 minutes — you are early on purpose, the sumo doors are 09:45 one stop away. First page of the A6 notebook.",
       "transit": "Walk 10 min from the hotel, up the Kiyosubashi-dori side streets, to JR Asakusabashi."
     },
     {
@@ -148,7 +148,7 @@
       "lng": 139.7929,
       "type": "transit",
       "costIncluded": null,
-      "notes": "",
+      "notes": "🚉 Station stamp — JR Ryogoku (the SUMO stamp): JR ticket office at the east exit, 2 min from the show venue. Get it after the show on the way to Asakusa.",
       "transit": "4-min walk from SUMOLAND (Eiko Bldg): back past the JR station along Keiyo-doro to the big Kiyosumi-dori crossing — Toei Oedo Ryogoku station (E-12) entrance A4 is at the corner. The Oedo platforms are DEEP: allow 3 extra min of escalators."
     },
     {
@@ -449,7 +449,7 @@
       "lng": 139.7006,
       "type": "attraction",
       "costIncluded": null,
-      "notes": "Do the Scramble FIRST — 35 min before the Sky slot: Hachiko statue, cross with the crowd, overhead shot from Mag’s Park (Magnet by Shibuya109 rooftop, ¥600) or Starbucks Tsutaya 2F.",
+      "notes": "Do the Scramble FIRST — 35 min before the Sky slot: Hachiko statue, cross with the crowd, overhead shot from Mag’s Park (Magnet by Shibuya109 rooftop, ¥600) or Starbucks Tsutaya 2F. 🚉 Station stamp — JR Shibuya: ticket office at the Hachiko gate. Only if you are at Hachiko by 16:00; otherwise get it after Sky (~18:00) on the way to dinner — the 16:40 slot comes first.",
       "blurb": "The Hachiko statue honours the Akita dog who waited at Shibuya Station daily for nine years after his owner's death, beside the famous scramble crossing.",
       "transit": "Tokyo Metro Ginza Line (toward Shibuya) — ride to the TERMINUS, 16 min, ¥210 pp, tap Suica. At Shibuya the platform is on the 3rd floor of Scramble Square — escalators down to ground, Hachiko exit, 3 min, follow the crowd."
     },
@@ -490,7 +490,6 @@
       "lng": 139.7025,
       "type": "transit",
       "costIncluded": null,
-      "notes": "",
       "transit": "Back into Shibuya Scramble Square, 3rd floor — the Ginza Line starts here."
     },
     {
@@ -585,6 +584,20 @@
       "transit": "Disney Resort Line monorail → Maihama (¥300, ticket bought in the morning), then JR Keiyo to Tokyo Stn → Sobu Rapid 1 stop to Bakurocho, 4-min walk home."
     },
     {
+      "day": 4,
+      "time": "18:40",
+      "title": "🧺 Laundry #1 — ERA 2F coin machines",
+      "place": "Comfort Hotel ERA Tokyo Higashi Kanda",
+      "lat": 35.6945,
+      "lng": 139.7797,
+      "type": "hotel",
+      "costIncluded": null,
+      "notes": "Wash + dry ≈ 80–90 min, ¥700–900 a load, ¥100 coins (break a note at the desk), detergent auto-dosed. Few washers and busy later — start by 18:45. Days 1–4 go clean into the big bags for tomorrow's takkyubin. (If you stayed for Believe!, wash at 21:30 and dry while packing.)",
+      "transit": "Lift to 2F, mesh bag + coins; back in the room while it runs — pack the Kyoto bags in the meantime.",
+      "blurb": "",
+      "seq": 7
+    },
+    {
       "day": 5,
       "seq": 1,
       "time": "07:00",
@@ -631,7 +644,7 @@
       "lng": 139.7006,
       "type": "transit",
       "costIncluded": null,
-      "notes": "BOOKED: Fuji Excursion 15, dep 10:30, Car 1 seats 12A+12B (¥3,240/2 ticketless = express fee only — tap Suica at the gate; the base fare ~¥2,500 pp is taken off the card at Shimoyoshida, which is why the cards were loaded ¥6,000 on Day 1). Platform signs: 特急 Fuji Excursion.",
+      "notes": "BOOKED: Fuji Excursion 15, dep 10:30, Car 1 seats 12A+12B (¥3,240/2 ticketless = express fee only — tap Suica at the gate; the base fare ~¥2,500 pp is taken off the card at Shimoyoshida, which is why the cards were loaded ¥6,000 on Day 1). Platform signs: 特急 Fuji Excursion. 🚉 Station stamp — JR Shinjuku: the south-gate ticket office is OUTSIDE the gates, so it costs a Suica exit + re-entry. Only if you are at Shinjuku by 10:00 with 10:05 as the hard cut-off; otherwise skip — D13 has a 16:30 Shinjuku window for it.",
       "blurb": "Arakurayama Sengen Park is a hillside shrine park in Fujiyoshida whose pagoda-and-Mt.-Fuji panorama is one of Japan's most famous postcard views.",
       "transit": "Chuo-Sobu Local (yellow) direct to Shinjuku, ~25 min, ¥230 pp. You arrive on platform 16; the Fuji Excursion leaves platform 9 or 10 (check the board). NO exit needed: go up to the concourse, follow the yellow '9·10 Chuo Line Ltd. Express' signs, go back down. ~10 min with bags, elevators at every platform."
     },
@@ -645,7 +658,7 @@
       "lng": 138.8005,
       "type": "attraction",
       "costIncluded": null,
-      "notes": "approximate — pagoda sits ~400 steps uphill within Arakurayama Sengen Park · 🖌 Goshuin — Arakura Fuji Sengen Shrine office at the BASE of the 398 steps. Get it before climbing to the pagoda, not after.",
+      "notes": "approximate — pagoda sits ~400 steps uphill within Arakurayama Sengen Park · 🖌 Goshuin — Arakura Fuji Sengen Shrine office at the BASE of the 398 steps. Get it on the way DOWN (office is at the base either way): the 13:18 express has no slack for a stamp first; if you miss it, the 13:52 local still makes the lakeside loop.",
       "blurb": "The Chureito Pagoda is a five-storey vermilion pagoda whose terrace frames Mt. Fuji in Japan's classic postcard composition, reached by a climb of about 400 steps.",
       "transit": "Fuji Excursion 15 (booked, Car 1 seats 12A/12B) Shinjuku 10:30 → Shimoyoshida 12:11; one small exit, follow the Chureito Pagoda signs: 15-min gentle uphill through town, then the 398 steps to the pagoda."
     },
@@ -672,7 +685,7 @@
       "lng": 138.7648,
       "type": "transit",
       "costIncluded": null,
-      "notes": "",
+      "notes": "🚉 Station stamp — Fujikyu Kawaguchiko: ask at the ticket window; Fujikyu's Mt Fuji stamp.",
       "transit": "Fujikyu line → Kawaguchiko, 13–15 min, ~¥310 pp off the Suica (express: + fee)."
     },
     {
@@ -763,7 +776,7 @@
       "lng": 139.7671,
       "type": "transit",
       "costIncluded": null,
-      "notes": "TWO jobs, 45 min: (1) JR EAST ticket machine / counter: COLLECT the 24-Dec Kagayaki 503 + Thunderbird 16 paper tickets (e5489 pickup works at Hokuriku Shinkansen stations incl. Tokyo) — needs the PHYSICAL Visa •4905 used for the booking, the 5-digit reservation number (starts with 4) and the last 4 digits of the phone number; no PIN. Kanazawa this evening has no station stop, so do it HERE. (2) BOOKED: Kagayaki 531, dep 11:48, Car 3 seats 9D+9E (¥28,400/2 e-ticket — both Suica numbers were attached to this ticket on the JR East site on night 1; the gate opens on the Suica tap). Ekiben on the way. Bus late? Eki-net reserved seats change FREE before departure — rebook the next Kagayaki in the app.",
+      "notes": "TWO jobs, 45 min: (1) JR EAST ticket machine / counter: COLLECT the 24-Dec Kagayaki 503 + Thunderbird 16 paper tickets (e5489 pickup works at Hokuriku Shinkansen stations incl. Tokyo) — needs the PHYSICAL Visa •4905 used for the booking, the 5-digit reservation number (starts with 4) and the last 4 digits of the phone number; no PIN. Kanazawa this evening has no station stop, so do it HERE. (2) BOOKED: Kagayaki 531, dep 11:48, Car 3 seats 9D+9E (¥28,400/2 e-ticket — both Suica numbers were attached to this ticket on the JR East site on night 1; the gate opens on the Suica tap). Ekiben on the way. Bus late? Eki-net reserved seats change FREE before departure — rebook the next Kagayaki in the app. 🚉 Station stamp — JR Tokyo: same Marunouchi ticket office as the paper tickets; ask while you are at the counter, ONLY if there is no queue — the 11:48 Kagayaki wins. Fallback: D13 at 11:57 (23 min before the bag drop).",
       "transit": "Highway bus 1312 (booked) Kawaguchiko Stn 08:40 → Busta Shinjuku 10:25 (3F). Escalator down ONE floor to the JR New South Gate (2 min) → through the gate → follow the yellow signs 'Chuo Line Rapid · for Tokyo' (ignore platform numbers, they differ by source) → Tokyo Stn 14 min, ¥210 (Suica). About 8 min bay-to-platform; you reach Tokyo ~11:00. Then the JR EAST ticket machines by the Marunouchi side, then the blue Hokuriku Shinkansen signs ~10 min to the gates."
     },
     {
@@ -790,25 +803,38 @@
       "type": "hotel",
       "costIncluded": null,
       "notes": "Comfort Double booked. Drop the bags at the desk, keep the taxi — check-in formalities tonight. (Forza is 10 min on foot from the station; today the taxi earns its ¥1,200.)",
-      "transit": "Taxi from the east-exit rank, ~5 min, ~¥1,000 — ask the driver to wait (待ってください) and continue to Kenrokuen."
+      "transit": "Taxi from the east-exit rank, ~5 min, ~¥1,000 — ask the driver to wait (待ってください) and continue to Oyama Shrine."
     },
     {
       "day": 6,
       "seq": 8,
-      "time": "14:50",
+      "time": "14:40",
+      "title": "🖌 Oyama Shrine — the stained-glass gate",
+      "place": "Oyama Jinja Shrine, 11-1 Oyamamachi",
+      "lat": 36.5656,
+      "lng": 136.6558,
+      "type": "sight",
+      "costIncluded": null,
+      "notes": "Kanazawa's shrine of the Maeda lords, with the Dutch stained-glass gate. 🖌 Goshuin at the office right of the hall, ¥500 (office until 16:30 — which is why the shrine comes BEFORE Kenrokuen). 15–20 minutes, then the 8-min walk through the castle park to the garden.",
+      "transit": "Same taxi Forza → Oyama Jinja, ~5 min, ~¥800 (gate on the Oyama-machi side)."
+    },
+    {
+      "day": 6,
+      "seq": 9,
+      "time": "15:05",
       "title": "Kenrokuen — yukitsuri ropes in daylight",
       "place": "Kenrokuen",
       "lat": 36.5618,
       "lng": 136.6625,
       "type": "attraction",
       "costIncluded": null,
-      "notes": "¥320 pp. Last entry 16:30, closes 17:00, sunset 16:42 — you have about 90 minutes of light, which is exactly enough. The yukitsuri rope cones went up in November and stay all winter (the rigging work itself finished mid-Dec). There is NO December light-up — that is a February event. Kotoji lantern + Kasumi pond first, Kanazawa Castle park only if time.",
-      "transit": "Same taxi Forza → Kenrokuen-shita, ~7 min, ~¥900 (the Loop Bus is fine too: Right Loop from Musashigatsuji·Omicho to Kenrokuen-shita, ¥210 coins — Suica on Hokutetsu buses is unconfirmed)."
+      "notes": "¥320 pp. Last entry 16:30, closes 17:00, sunset 16:42 — about 60 minutes of light, enough for Kotoji lantern + Kasumi pond + the yukitsuri cones (up since November, no December light-up — that is February). Out by 16:05 for the bus.",
+      "transit": "From Oyama Shrine, 8-min walk through Kanazawa Castle Park (Nezumitamon bridge → Ishikawa-mon) to Kenrokuen's Katsurazaka gate."
     },
     {
       "day": 6,
-      "seq": 9,
-      "time": "16:10",
+      "seq": 10,
+      "time": "16:15",
       "title": "Higashi Chaya district — before the shops close",
       "place": "Higashi Chaya District",
       "lat": 36.5726,
@@ -816,11 +842,11 @@
       "type": "attraction",
       "costIncluded": null,
       "notes": "Teahouse street: gold-leaf soft-serve at Hakuichi, Kaikaro teahouse facade, the lantern-lit lane at dusk. Shops and teahouses close 17:00–18:00, so this is a 60-minute stop, not an evening.",
-      "transit": "15-min downhill walk via Hashiba-cho (or LEFT Loop bus 2 stops Kenrokuen-shita → Hashiba-cho, then 3 min on foot)."
+      "transit": "LEFT Loop bus 2 stops Kenrokuen-shita → Hashiba-cho (¥210 coins), then 3 min on foot — or a 15-min downhill walk."
     },
     {
       "day": 6,
-      "seq": 10,
+      "seq": 11,
       "time": "17:20",
       "title": "Hashiba-cho bus stop",
       "place": "Hashiba-cho bus stop",
@@ -833,7 +859,7 @@
     },
     {
       "day": 6,
-      "seq": 11,
+      "seq": 12,
       "time": "17:40",
       "title": "Dinner + Christmas illuminations, Katamachi",
       "place": "Katamachi",
@@ -846,7 +872,7 @@
     },
     {
       "day": 6,
-      "seq": 12,
+      "seq": 13,
       "time": "20:30",
       "title": "Katamachi bus stop",
       "place": "Katamachi bus stop",
@@ -859,7 +885,7 @@
     },
     {
       "day": 6,
-      "seq": 13,
+      "seq": 14,
       "time": "20:50",
       "title": "Back at Forza — check in properly, night in",
       "place": "Hotel Forza Kanazawa",
@@ -899,14 +925,14 @@
     {
       "day": 7,
       "seq": 3,
-      "time": "09:25",
+      "time": "09:10",
       "title": "Kanazawa Station — Kagayaki 503 at 09:46",
       "place": "Kanazawa Station",
       "lat": 36.578,
       "lng": 136.64773,
       "type": "transit",
       "costIncluded": null,
-      "notes": "BOOKED: Kagayaki 503, dep 09:46, Car 9 seats 10D+10E (PAPER tickets collected at Tokyo on 23 Dec — keep them in the passport pouch). Then Thunderbird 16 Tsuruga 10:44 → Kyoto 11:39, Car 6 seats 8A+8B. One through ticket.",
+      "notes": "BOOKED: Kagayaki 503, dep 09:46, Car 9 seats 10D+10E (PAPER tickets collected at Tokyo on 23 Dec — keep them in the passport pouch). Then Thunderbird 16 Tsuruga 10:44 → Kyoto 11:39, Car 6 seats 8A+8B. One through ticket. 🚉 Station stamp — JR Kanazawa: ticket office under the Tsuzumi gate, 5 minutes — that is why you leave Omicho at 08:58 and not 09:13. Ekiben, then platform by 09:35.",
       "transit": "12-min walk from Omicho down Hyakumangoku-odori to Kanazawa Stn."
     },
     {
@@ -1000,39 +1026,91 @@
       "lng": 135.7788,
       "type": "experience",
       "costIncluded": null,
-      "notes": "Undressing takes 15–20 min; you leave dressed for dinner with the trolley + backpack. Done by 17:30. No rush — nothing is booked after this.",
+      "notes": "Undressing takes 15–20 min; you leave dressed for the evening with the trolley + backpack. Done by 17:30. Nothing is booked after this — the evening is lights, cake and a walk-in dinner.",
       "transit": "Walk back up Yamato-oji → Gojozaka, ~18 min; return the kimono, change into dinner clothes."
     },
     {
       "day": 7,
       "seq": 11,
-      "time": "17:35",
-      "title": "Taxi to Kiyamachi — stroll the lantern lane before dinner",
-      "place": "Kiyamachi-Nijo",
-      "lat": 35.0115,
-      "lng": 135.7692,
+      "time": "17:40",
+      "title": "Taxi to ROHM Illumination — Kyoto's biggest lights",
+      "place": "Nishikyogoku (ROHM HQ, Saiin Mizosaki-cho)",
+      "lat": 34.9966,
+      "lng": 135.7119,
       "type": "transit",
       "costIncluded": null,
-      "notes": "Drop into UZU's street 20 minutes early: Kiyamachi's canal lanterns and the Pontocho mouth are a 10-minute loop. Bags: UZU is a counter — ask to park the trolley by the door, or the taxi can swing past ERA Toji first (+20 min, only if the day ran early).",
-      "transit": "GO app / Uber taxi from Gojozaka, ~12 min, ~¥1,200 to Kiyamachi-Nijo."
+      "notes": "Go west first while the crowd is still thin — the lights peak 19:00–21:00 and you will be ahead of it. Bags: the trolley rides along; the illumination is flat pavement.",
+      "transit": "GO app / Uber taxi from Gojozaka to the ROHM Illumination (Nishikyogoku), ~20 min, ~¥2,200. No-taxi route: bus 207 to Shijo-Kawaramachi, Hankyu local to Nishikyogoku (10 min, ¥240), 5-min walk."
     },
     {
       "day": 7,
       "seq": 12,
       "time": "18:00",
-      "title": "Christmas-Eve dinner — TO PLAN (UZU 18:00 is the default)",
-      "place": "Vegan Ramen UZU Kyoto, Kiyamachi-Nijo",
-      "lat": 35.0147,
-      "lng": 135.7698,
-      "type": "food",
-      "costIncluded": false,
-      "notes": "NOT BOOKED yet. Default: Vegan Ramen UZU evening course ¥8,800 pp (TableCheck, 18:00 seating, 48-h free cancel) — or something else we pick this week. Backup: Tousuiro Kiyamachi (075-251-1600 via the hotel). After: Pontocho lanterns + the Kamogawa bank to the cathedral.",
-      "blurb": "Japan’s Christmas Eve ritual at its best: a French course dinner above the lights of Kyoto.",
-      "transit": "2-min walk from the Kiyamachi lantern lane."
+      "title": "ROHM Illumination — 860,000 lights, free",
+      "place": "ROHM Illumination, Nishikyogoku",
+      "lat": 34.9966,
+      "lng": 135.7119,
+      "type": "attraction",
+      "costIncluded": null,
+      "notes": "Kyoto's largest illumination: the metasequoia avenue, the Nagoshi-gawa canal and the yama-zakura tree in lights, 16:45–22:00, free, through 25 Dec in every past year — 2026 dates UNVERIFIED, re-check on 20 Dec (fallback: Kyoto Station tree + staircase show, 10 min from the hotel). 45 minutes, then Hankyu back east.",
+      "blurb": "A Japanese Christmas Eve is a couples' date night under lights — this is where Kyoto goes."
     },
     {
       "day": 7,
       "seq": 13,
+      "time": "18:50",
+      "title": "Hankyu Nishikyogoku → Kyoto-Kawaramachi",
+      "place": "Nishikyogoku Station (Hankyu)",
+      "lat": 34.996,
+      "lng": 135.7148,
+      "type": "transit",
+      "costIncluded": null,
+      "notes": null,
+      "transit": "5-min walk to Nishikyogoku, Hankyu Kyoto line local toward Kyoto-Kawaramachi, 10 min, ¥240, tap Suica. Exit 3/5 for Takashimaya."
+    },
+    {
+      "day": 7,
+      "seq": 14,
+      "time": "19:05",
+      "title": "Christmas cake from the depachika — Takashimaya B1",
+      "place": "Takashimaya Kyoto, Shijo-Kawaramachi",
+      "lat": 35.0037,
+      "lng": 135.7686,
+      "type": "shop",
+      "costIncluded": null,
+      "notes": "The national Christmas Eve ritual: a strawberry shortcake from the basement food hall, ¥2,500–4,000 (small whole cake) or ¥700 slices. Depachika closes 20:00 — this is why cake comes before dinner. Keep it upright in the trolley.",
+      "transit": "Hankyu exit straight into Takashimaya B1."
+    },
+    {
+      "day": 7,
+      "seq": 15,
+      "time": "19:25",
+      "title": "Walk-in Christmas-Eve dinner — Teramachi arcade",
+      "place": "Teramachi / Shinkyogoku arcades, Shijo-agaru",
+      "lat": 35.0049,
+      "lng": 135.7676,
+      "type": "food",
+      "costIncluded": false,
+      "notes": "NO BOOKING. Teramachi and Shinkyogoku are covered arcades full of counters that take walk-ins on the 24th: 🌱 her first pick AIN SOPH. Journey Kyoto (fully plant-based, Teramachi Shijo-agaru, Christmas menu, expect a 10–20 min wait); otherwise Gyoza Chao Chao Sanjo-Kiyamachi, a ramen counter, or an izakaya with a menu you like the look of. ¥2,500–4,000 pp. Done by ~20:30.",
+      "blurb": "Christmas Eve in Japan is lights and a slow walk, not a reservation — eat where the street takes you.",
+      "transit": "2-min walk north up Teramachi from Takashimaya."
+    },
+    {
+      "day": 7,
+      "seq": 16,
+      "time": "20:35",
+      "title": "Pontocho + Kiyamachi lanterns — the Christmas stroll",
+      "place": "Pontocho Alley",
+      "lat": 35.0075,
+      "lng": 135.7708,
+      "type": "attraction",
+      "costIncluded": null,
+      "notes": "Pontocho's lantern alley from Shijo to Sanjo (8 min), then the Kiyamachi canal lanterns north toward Oike. Cake stays in the trolley; coffee from a Kiyamachi kissaten if the cathedral is skipped.",
+      "transit": "From Teramachi, 5-min walk east to the Pontocho south entrance at Shijo."
+    },
+    {
+      "day": 7,
+      "seq": 17,
       "time": "21:00",
       "title": "Midnight Mass — Kawaramachi Cathedral",
       "place": "St. Francis Xavier Cathedral, Kawaramachi",
@@ -1040,13 +1118,13 @@
       "lng": 135.767,
       "type": "experience",
       "costIncluded": null,
-      "notes": "Japan's 'midnight' mass runs ~21:00–22:15 — arrive ~20:40 for seats; carols usually precede the service, so you miss nothing by skipping the earlier gathering. Non-Christians welcome; confirm +81 75-231-4785. (Station lights tonight impossible — they're slotted tomorrow 17:15.)",
+      "notes": "OPTIONAL. Japan's 'midnight' mass runs ~21:00–22:15 — arrive ~20:45 for seats; carols precede the service. Non-Christians welcome; confirm +81 75-231-4785. Skip it if dinner is running long — nothing depends on it.",
       "blurb": "Kyoto’s main Catholic cathedral, whose candlelit Christmas Eve services draw a full house each 24 December.",
-      "transit": "8-min walk from UZU: up Kiyamachi to Oike, left to Kawaramachi — the cathedral is on the Kawaramachi block. After it ends ~22:15, taxi home ~¥1,300."
+      "transit": "6-min walk from Pontocho: north to Oike, left to Kawaramachi — the cathedral is on the Kawaramachi block. After it ends ~22:15, taxi home ~¥1,300."
     },
     {
       "day": 7,
-      "seq": 14,
+      "seq": 18,
       "time": "22:15",
       "title": "Back at the hotel",
       "place": "Comfort Hotel ERA Kyoto Toji",
@@ -1189,7 +1267,20 @@
     {
       "day": 8,
       "seq": 11,
-      "time": "15:00",
+      "time": "14:55",
+      "title": "🖌 Yasaka Shrine — Gion's own shrine",
+      "place": "Yasaka Shrine, 625 Gionmachi Kitagawa",
+      "lat": 35.0037,
+      "lng": 135.7786,
+      "type": "sight",
+      "costIncluded": null,
+      "notes": "5 min from Kennin-ji, open grounds 24 h. 🖌 Goshuin office left of the main hall, ¥500, until ~17:00. 20 minutes, then back down Hanamikoji.",
+      "transit": "Walk 5 min north from Kennin-ji's north gate to the west gate on Shijo."
+    },
+    {
+      "day": 8,
+      "seq": 12,
+      "time": "15:20",
       "title": "Gion Hanamikoji Street & Shirakawa Canal stroll",
       "place": "Gion Hanamikoji Street",
       "lat": 35.0023,
@@ -1202,7 +1293,7 @@
     },
     {
       "day": 8,
-      "seq": 12,
+      "seq": 13,
       "time": "16:45",
       "title": "Gion bus stop (Higashioji-dori)",
       "place": "Gion bus stop (Higashioji-dori)",
@@ -1215,7 +1306,7 @@
     },
     {
       "day": 8,
-      "seq": 13,
+      "seq": 14,
       "time": "17:10",
       "title": "Kyoto Station — evening lights",
       "place": "Kyoto Station",
@@ -1223,12 +1314,12 @@
       "lng": 135.7585,
       "type": "transit",
       "costIncluded": true,
-      "notes": "",
+      "notes": "🚉 Station stamp — JR Kyoto: central ticket office (Midori-no-madoguchi, 2F central gate), 5 minutes before the staircase show.",
       "transit": "City Bus 206 → Kyoto Stn, ~20 min, ¥230 pp — Christmas-night buses pack out; a ~¥1,500 taxi is the sane upgrade."
     },
     {
       "day": 8,
-      "seq": 14,
+      "seq": 15,
       "time": "17:15",
       "title": "Kyoto Station lights — staircase show + tree",
       "place": "Kyoto Station grand staircase",
@@ -1242,7 +1333,7 @@
     },
     {
       "day": 8,
-      "seq": 15,
+      "seq": 16,
       "time": "17:35",
       "title": "🎲 OPTIONAL — Yodobashi Kyoto: iPhone + Uniqlo, only if still unbought",
       "place": "Yodobashi Camera Multimedia Kyoto",
@@ -1255,7 +1346,7 @@
     },
     {
       "day": 8,
-      "seq": 16,
+      "seq": 17,
       "time": "18:30",
       "title": "Dinner — Kyoto Ramen Koji (Station 10F)",
       "place": "Kyoto Station, 10F Ramen Street",
@@ -1268,7 +1359,7 @@
     },
     {
       "day": 8,
-      "seq": 17,
+      "seq": 18,
       "time": "20:00",
       "title": "Hotel",
       "place": "Comfort Hotel ERA Kyoto Toji",
@@ -1424,6 +1515,20 @@
       "transit": "Out the Hachijo (south) exit, west along Hachijo-dori — 13-min walk home; feet up, tomorrow is a city switch."
     },
     {
+      "day": 9,
+      "time": "17:00",
+      "title": "🧺 Laundry #2 — ERA Kyoto 1F (Suica works)",
+      "place": "Comfort Hotel ERA Kyoto Toji",
+      "lat": 34.9791,
+      "lng": 135.7529,
+      "type": "hotel",
+      "costIncluded": null,
+      "notes": "3 washers + 3 dryers, coins or Suica. Queue forms after 20:00 — go at 17:00 while the free afternoon is still yours. Washes days 5–9; Osaka is 3 nights, then only cabin bags for 2 nights, so this load has to last to 1 Jan.",
+      "transit": "Ground floor, next to the lobby. Dinner at 19:00 once the dryer is in.",
+      "blurb": "",
+      "seq": 12
+    },
+    {
       "day": 10,
       "seq": 1,
       "time": "08:00",
@@ -1458,7 +1563,7 @@
       "type": "transit",
       "costIncluded": null,
       "notes": "Special Rapid toward Himeji runs every ~15 min — nothing today is timed, take the next one (09:15–09:25 departure).",
-      "transit": "13-min walk back to Kyoto Stn with all the bags (or Kintetsu Toji → Kyoto, 1 stop)."
+      "transit": "OPTIONAL, EASIER WITH FOUR CASES: Kintetsu Toji station is 1 min from the ERA door — 1 stop to Kyoto (3 min, ¥160, Suica), then follow the JR signs to platforms 4/5; elevators at both ends. Otherwise the 13-min flat walk back to Kyoto Stn with all the bags."
     },
     {
       "day": 10,
@@ -1472,7 +1577,7 @@
       "costIncluded": true,
       "notes": "head for the north-west side — the hotel is a 7-min walk",
       "blurb": "The JR Special Rapid Service is the fast conventional train of the Kyoto-Osaka corridor, covering the distance in about 29 minutes with no reservation needed.",
-      "transit": "JR Kyoto Line Special Rapid from platforms 4/5 (toward Himeji) → Osaka Stn, 29 min, ¥580 pp — unreserved, tap Suica, window right side for the Yodo river."
+      "transit": "JR Kyoto Line Special Rapid from platforms 4/5 (toward Himeji) → Osaka Stn, 29 min, ¥580 pp — unreserved, tap Suica, window right side for the Yodo river. Big cases stand in the door vestibule, cabin bags on the rack; Sunday 09:15 is not rush hour. At Osaka use the elevators to the north-west exit."
     },
     {
       "day": 10,
@@ -1523,7 +1628,7 @@
       "lng": 135.5262,
       "type": "attraction",
       "costIncluded": true,
-      "notes": "",
+      "notes": "🏯 Castle stamp (御城印, gojoin) ¥300 at the keep's 1F shop — a paper slip, NOT for the goshuin book; keep it flat.",
       "blurb": "Osaka Castle was built by unifier Toyotomi Hideyoshi in the 1580s as Japan's mightiest fortress; its rebuilt keep now houses a museum of the samurai era.",
       "transit": "10-min walk from Osakajokoen Stn through the park to the keep — last open day before the NY closure. 2 h 20 min here is plenty (keep museum 8 floors + the view)."
     },
@@ -1550,7 +1655,7 @@
       "lng": 135.4946,
       "type": "attraction",
       "costIncluded": null,
-      "notes": "",
+      "notes": "🚉 Station stamp — JR Osaka: ticket office at the central gate.",
       "blurb": "Grand Front Osaka is the flagship shopping and dining complex of the redeveloped Umeda district, packed with showrooms, boutiques and restaurants beside Osaka Station.",
       "transit": "Loop Line back to Osaka Stn, ~10 min, ¥170 — Grand Front is across the north plaza."
     },
@@ -1832,6 +1937,20 @@
       "transit": "JR Fukushima → 7-min walk home. (The Yotsubashi-line route via Nishi-Umeda is 12–15 min of walking at the end — skip it.)"
     },
     {
+      "day": 12,
+      "time": "19:00",
+      "title": "🧺 Laundry #3 — DEL style 4F / 9F (small load)",
+      "place": "DEL style Osaka Shin-Umeda by Daiwa Roynet",
+      "lat": 34.70057,
+      "lng": 135.48898,
+      "type": "hotel",
+      "costIncluded": null,
+      "notes": "Cabin-bag clothes only — the big bags left for Tokyo this morning. Machines on 4F and 9F, Suica accepted, plenty of them. ~70 min. Covers the 30 Dec + NYE cabin-only nights.",
+      "transit": "Whichever floor has a free machine; eat the konbini dinner upstairs while it spins.",
+      "blurb": "",
+      "seq": 12
+    },
+    {
       "day": 13,
       "seq": 1,
       "time": "08:00",
@@ -1866,7 +1985,7 @@
       "lng": 135.5002,
       "type": "transit",
       "costIncluded": null,
-      "notes": "Be here by 09:00 for the 09:30 Nozomi: 20 min for the Shinkansen gate + the ekiben run on the concourse.",
+      "notes": "Be here by 09:00 for the 09:30 Nozomi: 20 min for the Shinkansen gate + the ekiben run on the concourse. 🚉 Station stamp — JR Shin-Osaka: exit the local line through the ordinary gates to the 3F concourse (NOT the Shinkansen transfer gate, it bypasses the office), ticket office by the Shinkansen central gate, then in. 30-minute buffer today.",
       "transit": "JR Kyoto Line local, 1 stop, 4 min, ¥170."
     },
     {
@@ -1962,7 +2081,7 @@
       "lng": 139.7045,
       "type": "attraction",
       "costIncluded": false,
-      "notes": "Takeshita-exit side (NOT Cat Street — 12–15 min walk north). 11:00–20:00. The ready-made option: Made-in-Japan line + store-only CONVERSE ADDICT drops (ADDICT stock is luck). Tax-free: card refund → •4905. Both Converse stores are TONIGHT — nothing Converse on 3 Jan.",
+      "notes": "Takeshita-exit side (NOT Cat Street — 12–15 min walk north). 11:00–20:00. The ready-made option: Made-in-Japan line + store-only CONVERSE ADDICT drops (ADDICT stock is luck). Tax-free: card refund → •4905. Both Converse stores are TONIGHT — nothing Converse on 3 Jan. 🚉 Station stamp — JR Harajuku: 3 min from the store, ticket office at the east gate, until ~20:00.",
       "blurb": "Converse Japan is a separate licensee from Nike’s Converse — the Made-in-Japan and ADDICT lines exist only here.",
       "transit": "12–15 min walk north up Meiji-dori from Cat Street, past Laforet; the store is 2 min from JR Harajuku’s Takeshita exit."
     },
@@ -2300,6 +2419,20 @@
       "transit": "Toei Asakusa Line direct from Oshiage to Higashi-Nihombashi (~12 min, ¥280 pp), then an 8-min walk home — one line, no transfers."
     },
     {
+      "day": 15,
+      "time": "20:30",
+      "title": "🧺 Laundry #4 — ERA 2F, last wash of the trip",
+      "place": "Comfort Hotel ERA Tokyo Higashi Kanda",
+      "lat": 35.6945,
+      "lng": 139.7797,
+      "type": "hotel",
+      "costIncluded": null,
+      "notes": "Early night anyway. Washes days 10–15; 2 and 3 Jan wear the clean set, and you fly home with one dirty day instead of a week. ¥100 coins — keep ten aside from today.",
+      "transit": "2F machines; set a phone timer, lights out by 22:30.",
+      "blurb": "",
+      "seq": 11
+    },
+    {
       "day": 16,
       "seq": 1,
       "time": "08:30",
@@ -2421,20 +2554,34 @@
     {
       "day": 17,
       "seq": 1,
-      "time": "09:00",
-      "title": "Slow breakfast — no alarm",
+      "time": "08:30",
+      "title": "Breakfast — out by 09:15",
       "place": "Comfort Hotel ERA Tokyo Higashi Kanda",
       "lat": 35.6945,
       "lng": 139.7797,
       "type": "meal",
       "costIncluded": null,
-      "notes": "booked base — ERA Higashi Kanda round 2",
+      "notes": "booked base — ERA Higashi Kanda round 2 · breakfast 06:30–09:30 (¥1,800 at the desk) — out by 09:15 for the walk to Kanda Myojin",
       "blurb": "The one unhurried morning of the trip — the 10:10 flight moved to tomorrow and bought this whole day back. No day trip: Hinoya → Ginza → last dinner.",
       "transit": ""
     },
     {
       "day": 17,
       "seq": 2,
+      "time": "09:35",
+      "title": "🖌 Kanda Myojin — the shrine 10 min from the hotel",
+      "place": "Kanda Myojin (Kanda Shrine), 2-16-2 Sotokanda",
+      "lat": 35.7019,
+      "lng": 139.7678,
+      "type": "sight",
+      "costIncluded": null,
+      "notes": "Tokyo's 1,300-year-old business + tech shrine (Akihabara's guardian). 🖌 Goshuin at the office right of the main hall, ¥500, 09:00–16:00 — a famous one, often a queue on 3 Jan (hatsumode week), budget 20–30 min. Optional: skip if the queue is past the gate.",
+      "blurb": "Anime-era ema boards next to Edo-period gates; IT companies bring new servers here to be blessed.",
+      "transit": "Walk 18 min from the ERA door (north on Kanda-Hanazono street, over the Kanda river) — or 8 min to Akihabara + 7 min on. Then 7 min downhill to Akihabara Station."
+    },
+    {
+      "day": 17,
+      "seq": 3,
       "time": "10:15",
       "title": "Akihabara Station (JR Yamanote)",
       "place": "Akihabara Station",
@@ -2442,13 +2589,13 @@
       "lng": 139.7731,
       "type": "transit",
       "costIncluded": null,
-      "notes": "",
+      "notes": "🚉 Station stamp — JR Akihabara: ticket office at the Electric Town gate.",
       "blurb": "",
-      "transit": "10-min walk from ERA (or Sobu local Bakurocho → Akihabara, 1 stop). Yamanote / Keihin-Tohoku 1 stop north to Okachimachi, 2 min, ¥150 pp — Ameyoko starts at the exit."
+      "transit": "7-min downhill walk from Kanda Myojin to the Electric Town gate. Yamanote / Keihin-Tohoku 1 stop north to Okachimachi, 2 min, ¥150 pp — Ameyoko starts at the exit."
     },
     {
       "day": 17,
-      "seq": 3,
+      "seq": 4,
       "time": "10:35",
       "title": "HINOYA — Japanese denim, Ameyoko",
       "place": "HINOYA Ameyoko, 6-10-14 Ueno",
@@ -2462,7 +2609,7 @@
     },
     {
       "day": 17,
-      "seq": 4,
+      "seq": 5,
       "time": "12:30",
       "title": "Lunch — Ameyoko bites / Ecute Ueno",
       "place": "Ecute Ueno (inside JR Ueno Station)",
@@ -2470,13 +2617,13 @@
       "lng": 139.7772,
       "type": "meal",
       "costIncluded": false,
-      "notes": "",
+      "notes": "🚉 Station stamp — JR Ueno: the ticket office is at the central gate OUTSIDE the paid area, so get it before you go in for lunch (Ecute is inside the gates — a ¥150 入場券 gets you in without a ticket).",
       "blurb": "",
       "transit": "Walk north through the arcade to JR Ueno, 8 min."
     },
     {
       "day": 17,
-      "seq": 5,
+      "seq": 6,
       "time": "13:30",
       "title": "Ueno Station (Ginza line)",
       "place": "Ueno Station",
@@ -2490,7 +2637,7 @@
     },
     {
       "day": 17,
-      "seq": 6,
+      "seq": 7,
       "time": "14:00",
       "title": "Ginza hatsu-uri sales",
       "place": "Ginza 4-chome crossing",
@@ -2504,7 +2651,7 @@
     },
     {
       "day": 17,
-      "seq": 7,
+      "seq": 8,
       "time": "19:00",
       "title": "Last-night dinner — Ginza Lion",
       "place": "Ginza Lion Beer Hall",
@@ -2518,7 +2665,7 @@
     },
     {
       "day": 17,
-      "seq": 8,
+      "seq": 9,
       "time": "20:45",
       "title": "Higashi-Ginza Station (Asakusa line)",
       "place": "Higashi-Ginza Station",
@@ -2532,7 +2679,7 @@
     },
     {
       "day": 17,
-      "seq": 9,
+      "seq": 10,
       "time": "21:10",
       "title": "Back at the hotel — pack tonight",
       "place": "Comfort Hotel ERA Tokyo Higashi Kanda",
@@ -2547,39 +2694,39 @@
     {
       "day": 18,
       "seq": 1,
-      "time": "09:45",
+      "time": "08:00",
       "title": "Breakfast, check-out & luggage",
       "place": "Comfort Hotel ERA Tokyo Higashi Kanda",
       "lat": 35.6945,
       "lng": 139.7797,
       "type": "hotel",
       "costIncluded": null,
-      "notes": "checkout by 10:00 — car at 10:15; iPhone, watches + all tax-free receipts into HAND luggage"
+      "notes": "breakfast 06:30 (¥1,800 at the desk) → check out by 08:45 — car at 09:00; iPhone, watches + all tax-free receipts into HAND luggage; spend down both Suicas at the konbini"
     },
     {
       "day": 18,
       "seq": 2,
-      "time": "10:15",
+      "time": "09:00",
       "title": "Private transfer to Narita",
       "place": "Narita Airport Terminal 2",
       "lat": 35.7719,
       "lng": 140.3929,
       "type": "transit",
       "costIncluded": true,
-      "notes": "Tax-free customs confirmation BEFORE security: iPhone + receipts in hand luggage, refund (~¥23,200) releases after the check — budget 20–30 min. Also the watches' tax refunds.",
-      "transit": "Pre-booked private car, 10:15 pickup at the hotel entrance — ~75 min to Narita T2 departures. Fallback: JR 1 stop to Tokyo Stn + Narita Express (~55 min), clumsier with all the bags."
+      "notes": "BOOKED ✓ 13 Dec — Booking.com Taxis #••7507 · Get-e · People carrier (5 seats, 5 × 24-inch) · £81.13 on •4905 · 4 wheeled cases = 5 units, inside the limit · driver details + contact link arrive the day before · free cancel to 3 Jan 09:00. Tax-free customs confirmation BEFORE bag drop: iPhone + watches + receipts in hand luggage — budget 20–30 min.",
+      "transit": "Pre-booked people carrier, 09:00 pickup at the hotel entrance — ~75 min to Narita T2 departures (~10:15). No car by 09:20? Call Booking.com Taxis via the confirmation email, then fallback: Airport Limousine Bus from T-CAT (Hakozaki, 1 km / 5-min taxi; 2 bags each; ~¥3,100 pp; 75–90 min), leave T-CAT by 10:45. Not the Narita Express with four bags."
     },
     {
       "day": 18,
       "seq": 3,
-      "time": "12:00",
-      "title": "Narita T2 — check-in + tax-free customs",
+      "time": "10:15",
+      "title": "Narita T2 — tax-free customs, then check-in",
       "place": "Narita Airport Terminal 2",
       "lat": 35.7719,
       "lng": 140.3929,
       "type": "airport",
       "costIncluded": null,
-      "notes": "check-in closes ~13:25; watches, boxes and receipts in hand at customs before bag drop",
+      "notes": "arrive ~10:15 · customs kiosk (3F) first, with every tax-free item physically on you · Cathay counter opens 11:40, closes 13:25 · both checked bags ≤23 kg 🚉 Station stamp #14 — Narita Airport Terminal 2: JR East ticket office on B1 (Keisei window next to it has its own). Last page of the notebook, only after customs and before 11:40.",
       "blurb": "Japan's tax-free refund is validated at customs with the goods physically present — the watch boxes ride in the cabin bag."
     },
     {

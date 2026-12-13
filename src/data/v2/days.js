@@ -39,7 +39,7 @@ export const RATINGS = {
   4:  { score: 8, word: 'Park on a school day', note: 'Monday inside the Christmas event — busy, but nothing like the weekend. Rope-drop at 07:50 (posted open 09:00 but gates move early); Premier Access now ¥2–2.5k/ride — budget ~¥15k for Soaring + Anna&Elsa + Believe! seats.', cost: [31000, 41000], costNote: 'tickets ¥24,800 + transfer + park food' },
   5:  { score: 9, word: 'Postcard day',    note: 'Late-December Fuji visibility is the best of the year; 398 steps to Chureito — dress for −5 °C.', cost: [5000, 11000],  costNote: 'meals' },
   6:  { score: 8, word: 'Sunrise to snow garden', note: 'Oishi Park at first light for Fuji, then the ride to Kanazawa — Kenrokuen’s yukitsuri at golden hour, Higashi Chaya after dark.', cost: [6000, 13000],  costNote: 'meals + Kenrokuen ¥640' },
-  7:  { score: 9, word: 'Christmas Eve, done right', note: 'Crab breakfast at Omicho, Kiyomizu in kimono before the 16:50 sunset, tea at dusk, a candle-lit vegan course on Kiyamachi, midnight mass. Zero slack, all of it earned.', cost: [46000, 75000], costNote: 'crab for two (¥5–12k) + UZU course ¥8,800 pp' },
+  7:  { score: 9, word: 'Christmas Eve, done right', note: 'Crab breakfast at Omicho, Kiyomizu in kimono before the 16:50 sunset, tea at dusk, then Kyoto’s biggest lights, a depachika Christmas cake and a walk-in dinner on Teramachi — the Japanese Christmas Eve, no reservation. Zero slack till 17:30, then none needed.', cost: [36000, 55000], costNote: 'crab for two (¥5–12k) + cake ¥3k + dinner ¥6–8k' },
   8:  { score: 8, word: 'Christmas in Kyoto', note: 'Temples by day; Kyoto Station’s staircase light show + ramen floor to finish. Home by 20:00 — tomorrow starts at 07:30.', cost: [6000, 12000],  costNote: 'meals' },
   9:  { score: 7, word: 'Go early',        note: 'Saturday Arashiyama — the 14:30 bamboo-grove slot will be thick; flipping morning/afternoon would be calmer.', cost: [6000, 13000],  costNote: 'meals + Ryoan-ji + Sagano line' },
   10: { score: 8, word: 'Just in time',    note: 'The castle keep’s last open day before the 28 Dec–1 Jan closure — and Yodobashi Umeda’s watch floor is 5 minutes from the hotel.', cost: [6000, 13000],  costNote: 'meals; watch budget separate' },
@@ -86,6 +86,7 @@ export const FLAGS = {
     { level: 'info',  text: '📱 Last resorts: Apple pickup order (no refund, −₹13k) → Black/Silver 512.' },
   ],
   4:  [
+    { level: 'info',  text: '🧺 Laundry #1 tonight (ERA 2F, ¥100 coins, ~90 min) — days 1–4 go clean into the Kyoto bags.' },
     { level: 'alert', text: '🎢 FULL GAME PLAN in the Parks tab. Gate queue by 08:05; at the scan STOP and buy DPA #1 Frozen Journey (¥2,500 pp) in the app before walking anywhere.' },
     { level: 'info',  text: 'DPA order: Frozen 08:15 → Soaring ~09:20 → Toy Story ~10:20 = ¥14,000/2. Needs 3-D Secure on •4905 → Indian SIM on.' },
     { level: 'info',  text: 'Rope-drop Journey to the Center of the Earth → Nemo → Tower of Terror. Lunch 11:00 at Casbah (🌱 vegetable curry on the plant-based list).' },
@@ -102,18 +103,18 @@ export const FLAGS = {
   ],
   6:  [
     { level: 'alert', text: 'TOKYO STATION 11:00: collect the 24-Dec PAPER tickets at the JR EAST machine/counter (physical •4905 + 5-digit reservation no. + last 4 phone digits, no PIN). Kanazawa has no station stop tonight.' },
-    { level: 'alert', text: 'DAYLIGHT: sunset 16:42, Kenrokuen last entry 16:30. Taxi from the station → 5-min bag drop at Forza → Kenrokuen by 14:50. No December light-up exists.' },
+    { level: 'alert', text: 'DAYLIGHT: sunset 16:42. Taxi from the station → 5-min bag drop at Forza → Oyama Shrine 14:40 (stamp office shuts 16:30, so it goes first) → castle-park walk → Kenrokuen 15:05–16:05 → Higashi Chaya 16:15. No December light-up exists.' },
     { level: 'info',  text: 'Sunrise 06:51 (not 07:45). Mizno shuttle only confirmed for afternoons — taxi to the 08:40 bus. Bus cancelled? Fujikyu local → Otsuki → JR express; change the Kagayaki seat free in Eki-net.' },
     { level: 'info',  text: 'Loop bus: Right Loop = Station → Hashiba → Kenrokuen → Korinbo → Katamachi. It stops ~18:00. ¥210 coins (Suica on Hokutetsu unconfirmed).' },
     { level: 'info',  text: '🌱 Her dinner: Aashirwad (076-262-2170). Oden pots are bonito dashi — his only. Ippudo has no plant-based here.' },
   ],
   7:  [
-    { level: 'alert', todo: true, text: 'DINNER NOT BOOKED — decide this week: UZU 18:00 (TableCheck ¥8,800 pp) is the default; backup Tousuiro Kiyamachi 075-251-1600 via the hotel.' },
+    { level: 'info',  text: '🎄 EVENING = NO BOOKINGS: ROHM Illumination 18:00 (free, 2026 dates re-check 20 Dec) → Hankyu back → Christmas cake at Takashimaya B1 before 20:00 → walk-in dinner on Teramachi (🌱 AIN SOPH. Journey) → Pontocho lanterns → mass only if you feel like it.' },
     { level: 'alert', text: 'Arrival is 11:39 (Thunderbird 16). Lunch is on the train (buy at Kanazawa). Strong wind reroutes it via Maibara (+30–60 min): taxi straight to Okamoto, call them. No hotel drop today — bags go with you to the kimono shop (lockers) or Hachijo coin lockers.' },
     { level: 'info',  text: 'Tsuruga: down two levels through the transfer gate (8 min, you have 18). Missed it? Same ticket, next Thunderbird.' },
     { level: 'info',  text: 'Leave Kiyomizu by 14:40 — tea DOORS 15:25 SHARP, latecomers forfeit. Arabica is AFTER the tea now.' },
     { level: 'info',  text: 'Heattech under the kimono + ask for haori + shawl: 24 Dec 2025 was 7 °C and 13 mm of rain. Wear the dinner outfit to the shop.' },
-    { level: 'info',  text: 'Midnight mass 21:00, Kawaramachi Cathedral (8 min from UZU) — confirm +81 75-231-4785. Check in at ERA Toji after.' },
+    { level: 'info',  text: 'Midnight mass 21:00, Kawaramachi Cathedral (6 min from Pontocho) — optional, confirm +81 75-231-4785. Check in at ERA Toji after.' },
   ],
   8:  [
     { level: 'info',  text: '📱 iPhone unbought? 🎲 Yodobashi Kyoto 17:35 (5 min north of the station; Bic Kyoto CLOSED 2023). Buy only if sticker − 10% beats Apple ¥254,800.' },
@@ -122,11 +123,13 @@ export const FLAGS = {
     { level: 'info',  text: 'Optional: Kyoto Symphony Beethoven 9th, 19:00 Concert Hall, ¥3.5–6k (the 26th is sold out).' },
   ],
   9:  [
+    { level: 'info',  text: '🧺 Laundry #2 at 17:00 (ERA Kyoto 1F, Suica ok) — before the evening queue; this load must last to 1 Jan.' },
     { level: 'alert', todo: true, text: 'BOOK BY 23 DEC: Shigetsu shojin lunch 12:45 inside Tenryu-ji — tenryuji.com / +81 75-882-9725 (09–17 JST, 3 days ahead for two).' },
     { level: 'info',  text: 'Order: Shigetsu 12:45 → bridge + Arabica 14:15 → bamboo grove 15:15 (crowds thin after 15:00). Monkey park dropped (closes 16:00).' },
   ],
   10: [
     { level: 'alert', text: 'Castle keep: TODAY is the last open day before the 28 Dec–1 Jan closure.' },
+    { level: 'info',  text: '🧳 OPTIONAL with four cases: Kintetsu Toji is 1 min from the ERA door — 1 stop to Kyoto, ¥160, skips the 13-min walk.' },
     { level: 'info',  text: 'Bags to DEL style first (7-min walk from Osaka Stn, 10 min at the desk) → Loop line 10:25 → keep by 10:55. Nothing this morning is timed; the Special Rapid runs every 15 min.' },
     { level: 'info',  text: 'Yodobashi Umeda (09:30–22:00): Seiko/Orient Star 10–25% off + points + tax refund.' },
     { level: 'info',  text: '💳 Refund = card → Visa •4905 (standing rule).' },
@@ -140,6 +143,7 @@ export const FLAGS = {
     { level: 'info',  text: 'Night before: register both Studio Passes in the USJ app. Power-Up Band ¥4,900 only if the midday slot comes through.' },
   ],
   12: [
+    { level: 'info',  text: '🧺 Laundry #3 after dinner (DEL style 4F/9F, Suica ok) — cabin-bag clothes only, the big bags are already in transit.' },
     { level: 'alert', text: 'FRONT DESK 09:15: Yamato the big bags → ERA Tokyo Higashi Kanda, delivery date 30 Dec, 14–16:00 (year-end needs the dated sticker). Keep 2 nights + NYE/teamLab outfits in the cabin bags.' },
     { level: 'info',  text: 'Hotel is in Fukushima-ku: Hanshin Fukushima → Osaka-Namba direct (6 min). Home via JR Shin-Imamiya → Loop line → Fukushima.' },
     { level: 'info',  text: '29 Dec = Kuromon osechi crush + tourist prices — two bites, lunch on Dotonbori (🌱 Pivot Base). Tsutenkaku needs a pre-booked timed slot (16:00).' },
@@ -163,6 +167,7 @@ export const FLAGS = {
     { level: 'info',  text: '👖 Hinoya denim is in this arcade — it’s planned for 3 Jan (D17); today just locate it.' },
   ],
   15: [
+    { level: 'info',  text: '🧺 Laundry #4 at 20:30 (ERA 2F) — last wash; fly home with one dirty day, not a week.' },
     { level: 'alert', text: '1 Jan: Uniqlo GINZA is CLOSED (its one day off). Takashimaya closed too. Bic Camera open 10:00 (🎲 "fukubako" lucky boxes, non-refundable, only if you want one). Konbini, chains, Skytree all open.' },
     { level: 'info',  text: 'Meiji Jingu at 11:00 = 1.5–2 h in the forest queue, done ~13:30 in daylight. Then lunch under Skytree and a 15:30 slot so you are on the deck for sunset 16:38. Early night.' },
     { level: 'alert', todo: true, text: 'BOOK Skytree 15:30 timed slot (~28 Dec, ¥3,100 pp advance) — sunset is 16:38, that slot gives day, blue hour and night lights on one ticket.' },
@@ -186,6 +191,6 @@ export const FLAGS = {
     { level: 'alert', text: 'T2 3F customs kiosk BEFORE bag drop — ALL tax-free goods + receipts physically on you.' },
     { level: 'info',  text: 'GREEN = done in seconds · RED = show the goods · only then check the bags.' },
     { level: 'info',  text: '💳 All refunds → •4905, so NO cash-machine stops — the kiosk scan is the only step.' },
-    { level: 'alert', todo: true, text: 'BOOK the departure car (Klook, Miu Tours again): hotel pickup 09:30 → Narita T2 by ~11:00. Check-in closes 13:25. Not booked yet.' },
+    { level: 'info',  text: '🚕 CAR BOOKED (Booking.com Taxis #••7507, Get-e people carrier, 5 bags): pickup 09:00 at the hotel door → Narita T2 ~10:15. Counter opens 11:40, closes 13:25. Driver details arrive 3 Jan.' },
   ],
 }

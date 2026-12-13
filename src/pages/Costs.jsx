@@ -20,18 +20,19 @@ const BUDGET = [
   },
   {
     label: 'Hotels · 17 nights · 6 legs',
-    basis: 'ERA Tokyo · Mizno Kawaguchiko · Forza Kanazawa · ERA Kyoto · DEL style Osaka · ERA Tokyo NY — all free-canc pay-later, ₹0 charged yet · city taxes at desks',
+    basis: 'ERA Tokyo · Mizno Kawaguchiko · Forza Kanazawa · ERA Kyoto · DEL style Osaka · ERA Tokyo NY — all free-canc · ERA Tokyo leg 1 charged ¥89,168 (≈₹51,100) to •4905 on 13 Dec, rest pay-later · city taxes at desks',
     low: 150000,
     high: 185000,
-    actual: 204202,
+    actual: 207663,
     done: true,
   },
   {
     label: 'Airport cars · D1 + D18',
-    basis: 'D1 NRT→ERA BOOKED ₹14,744 (Klook · Miu Tours Alphard, meet & greet) · D18 ERA→NRT 09:30 still to book (~₹13k)',
+    basis: 'D1 NRT→ERA BOOKED ₹14,744 (Klook · Miu Tours Alphard, meet & greet) · D18 ERA→NRT BOOKED £81 ≈ ₹10,000 (Booking.com Taxis · Get-e people carrier, 5 bags, 09:00)',
     low: 27000,
     high: 30000,
-    paid: 14744,
+    actual: 24744,
+    done: true,
   },
   {
     label: 'Intercity rail & bus · all 5 legs',
@@ -94,11 +95,11 @@ const LINE_ITEMS = [
     tag: null,
   },
   {
-    label: 'Christmas-Eve dinner · Vegan Ramen UZU',
-    basis: 'Evening course ¥8,800 pp, 24 Dec — TableCheck (Tokiwa dropped; Tousuiro backup)',
-    low: 17600,
-    high: 20000,
-    tag: 'book',
+    label: 'Christmas Eve · lights, cake, walk-in dinner',
+    basis: 'ROHM Illumination free · Takashimaya cake ~¥3,000 · Teramachi walk-in dinner ¥5–8k for two (UZU course dropped 13 Dec — nothing to book)',
+    low: 8000,
+    high: 11000,
+    tag: null,
   },
   {
     label: 'DisneySea Premier Access · 21 Dec',
@@ -140,7 +141,7 @@ const LINE_ITEMS = [
 const WATCH_OUTS = [
   {
     title: 'Book-now queue',
-    body: 'Christmas-Eve dinner (UZU vegan ramen course, TableCheck): NOW. Shigetsu temple lunch: by ~12 Dec. Doomsday Shinjuku Dolby/IV (30 Dec show): sale 27 Dec 20:30 IST. Skytree 1 Jan: ~28 Dec on weather. Hotels, all 5 trains, parks, teamLab, kimono, tea, sumo, Shibuya Sky: DONE.',
+    body: 'Christmas Eve: nothing to book (ROHM lights + walk-in dinner). Shigetsu temple lunch: by ~12 Dec. Doomsday Shinjuku Dolby/IV (30 Dec show): sale 27 Dec 20:30 IST. Skytree 1 Jan: ~28 Dec on weather. Hotels, all 5 trains, parks, teamLab, kimono, tea, sumo, Shibuya Sky: DONE.',
   },
   {
     title: 'Dynamic park pricing',

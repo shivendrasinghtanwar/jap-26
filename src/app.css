@@ -560,6 +560,10 @@ p.tl-note-brush { font-style: normal; color: var(--ink); padding: 6px 10px; bord
 .tl-row-goshuin-none .tl-card-goshuin { --go: #9a8f7a; border-color: #d8cfc0 !important; background: #f6f2ea !important; }
 .tl-row-goshuin-none .tl-dot-goshuin { box-shadow: 0 0 0 1.5px #9a8f7a; }
 .tl-row-goshuin-none .tl-seal { opacity: 0.35; background: transparent; }
+/* station-stamp cards: same washi card, indigo ink */
+.tl-dot-station { background: #eef3fb; box-shadow: 0 0 0 1.5px #2f5aa8; }
+.tl-card-station { --go: #2f5aa8; --go-ink: #2b3a55; background: #eef3fb !important; border-color: #a9bde3 !important; }
+.tl-card-station .tl-seal { background: #f6f9ff; }
 p.tl-note-brush { font-style: normal; }
 
 /* ── single heads-up box per day (replaces per-flag paragraphs) ── */

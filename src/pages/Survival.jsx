@@ -206,6 +206,10 @@ const BANDS = [
         kind: 'app', main: 'Takkyubin', lab: 'BAG FORWARDING', mean: 'hotel ships your suitcase ahead',
         back: ['hotel desk → next hotel, overnight', '~¥2,500 per bag', 'ours: Tokyo → Kyoto, Day 5'],
       },
+      {
+        kind: 'kana', main: '洗濯', lab: 'LAUNDRY ×4', mean: 'hotel coin machines · D4 · D9 · D12 · D15', key: true,
+        back: ['ERA Tokyo 2F (¥100 coins, few washers — go early) · ERA Kyoto 1F (Suica ok, 3+3, queue after 20:00) · DEL style 4F/9F (Suica ok)', 'wash + dry ≈ 80–90 min · ¥700–900 a load · detergent auto-dosed', 'pack for a 5–6 day cycle, not 18 · mesh bag + ten ¥100 coins in the kit'],
+      },
       { kind: 'fact', main: '¥400–700', lab: 'COIN LOCKERS', mean: 'at every station' },
       {
         kind: 'app', main: 'ecbo cloak', lab: 'LUGGAGE STORAGE', mean: 'book a café’s back room',
@@ -224,8 +228,8 @@ const BANDS = [
       { kind: 'kana', main: '食べ歩き', lab: 'NO EAT-AND-WALK', mean: 'stand aside, finish, then move' },
       { kind: 'glyph', main: '旅券', lab: 'PASSPORT ON YOU', mean: 'the law — and the discount' },
       {
-        kind: 'kana', main: '御朱印', lab: 'GOSHUIN BOOK', mean: 'buy at Senso-ji D2 · 10 stops mapped · ¥300–500 cash each', key: true,
-        back: ['hand the book OPEN at the next blank page, say “goshuin onegaishimasu”', 'pay when handed back — coins ready, no change fuss', 'offices keep daytime hours (~09:00–16:30) — none at night', 'New Year = paper slips (kakioki), paste in later', 'one book for both of you is fine; a second costs ~¥1,500'],
+        kind: 'kana', main: '御朱印', lab: 'GOSHUIN BOOK', mean: 'BK1 goshuincho 13 stamps · BK2 notebook 14 stations · codes on every Map card', key: true,
+        back: ['hand the book OPEN at the next blank page, say “goshuin onegaishimasu”', 'pay when handed back — coins ready, no change fuss', 'offices keep daytime hours (~09:00–16:30) — none at night', 'New Year = paper slips (kakioki), paste in later', 'one book for both of you is fine; a second costs ~¥1,500', 'BK1 = GOSHUINCHO (temples + shrines, 13 stamps, ¥300–500 each): buy at Senso-ji D2, ¥1,500–2,500, 46 faces — one is enough for both; a second only if she wants her own', 'BK2 = A6 NOTEBOOK (station stamps, 14, free): any konbini ~¥200 on D1/D2 — JR ticket office, ask “eki stanpu” — Asakusabashi, Ryogoku (sumo), Shibuya, Shinjuku, Kawaguchiko, Tokyo, Kanazawa, Kyoto, Osaka, Shin-Osaka, Harajuku, Akihabara, Ueno, Narita T2 + Osaka Castle 御城印 slip', 'the Map tab labels every card BK1 · GOSHUIN or BK2 · STATION with its number — never mix the two books'],
       },
       { kind: 'kana', main: 'コンビニ', lab: '24/7 LIFELINE', mean: 'breakfast · ATM · toilet · coffee' },
     ],

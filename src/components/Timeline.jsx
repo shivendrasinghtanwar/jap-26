@@ -10,13 +10,14 @@ const NUM_RE = /(?:^|[.:;!?—]\s+|\s\()([1-9])\)\s+/g
 const SHOUT_RE = /(?<=[.!?)])\s+(?=[A-Z][A-Z'-]+(?:\s[A-Z][A-Z'-]+)+)/
 const SENT_RE = /(?<=[.!?])\s+(?=[A-Z0-9🌱📱🎲'"(])/
 const clean = (x) => x.replace(/^[\s,;:·—-]+|[\s,;:·—-]+$/g, '')
-// the goshuin thread (🖌) is always its own bullet, whatever the note length
+// the goshuin (🖌) and station-stamp (🚉) threads are always their own bullet, whatever the note length
 const BRUSH_RE = /\s*·?\s*(?=🖌)/
+const MARK_RE = /\s*·?\s*(?=🖌|🚉)/
 export function noteItems(text) {
   if (!text) return []
   const t = text.trim()
-  if (t.includes('🖌') && !/^🖌/.test(t)) {
-    return t.split(BRUSH_RE).map(clean).filter(Boolean).flatMap((part) => (part.startsWith('🖌') ? [part] : noteItems(part)))
+  if (/🖌|🚉/.test(t) && !/^(?:🖌|🚉)/.test(t)) {
+    return t.split(MARK_RE).map(clean).filter(Boolean).flatMap((part) => (/^(?:🖌|🚉)/.test(part) ? [part] : noteItems(part)))
   }
   const marks = [...t.matchAll(NUM_RE)]
   if (marks.length >= 2) {
@@ -43,13 +44,13 @@ export function noteItems(text) {
 // stamp card after the stop. Consecutive sentences stay with the stamp while
 // they still talk about it; the rest of the note stays a note.
 const BRUSH_KEEP = /goshuin|stamp|talisman|slip|kakioki|\bbook\b|office|counter|window|\bit\b|quick/i
-export function splitGoshuin(text) {
-  if (!text || !text.includes('🖌')) return { rest: text || '', brush: null }
-  const parts = text.split(BRUSH_RE).map(clean).filter(Boolean)
+function splitMark(text, mark) {
+  if (!text || !text.includes(mark)) return { rest: text || '', brush: null }
+  const parts = text.split(MARK_RE).map(clean).filter(Boolean)
   const rest = [], brush = []
   for (const part of parts) {
-    if (!part.startsWith('🖌')) { rest.push(part); continue }
-    const sents = part.replace(/^🖌\s*/, '').split(SENT_RE)
+    if (!part.startsWith(mark)) { rest.push(part); continue }
+    const sents = part.replace(/^(?:🖌|🚉)\s*/, '').split(SENT_RE)
     let i = 0
     brush.push(sents[0])
     for (i = 1; i < sents.length && BRUSH_KEEP.test(sents[i]); i++) brush.push(sents[i])
@@ -57,6 +58,9 @@ export function splitGoshuin(text) {
   }
   return { rest: rest.join(' '), brush: brush.length ? brush.map((x) => x.trim().replace(/\.$/, '')) : null }
 }
+export function splitGoshuin(text) { return splitMark(text, '🖌') }
+// station stamps (駅スタンプ, free ink at JR ticket offices) — a separate notebook, numbered the same way
+export function splitStation(text) { return splitMark(text, '🚉') }
 
 // stamp N of TOTAL, in trip order; "no stamp" stops (e.g. Zojoji at night) are not counted
 const GOSHUIN_ORDER = (() => {
@@ -73,6 +77,39 @@ const GOSHUIN_ORDER = (() => {
   return { map, total: n }
 })()
 
+const STATION_ORDER = (() => {
+  const map = {}
+  let n = 0
+  const stops = [...LOC.stops].sort((a, b) => a.day - b.day || a.seq - b.seq)
+  for (const st of stops) {
+    const g = splitStation(st.notes)
+    if (!g.brush) continue
+    n += 1
+    map[st.day + '-' + st.seq] = n
+  }
+  return { map, total: n }
+})()
+
+function StationCard({ stop, lines }) {
+  const n = STATION_ORDER.map[stop.day + '-' + stop.seq]
+  return (
+    <li className="tl-row tl-row-goshuin tl-row-station">
+      <span className="tl-time" aria-hidden="true" />
+      <span className="tl-dot tl-dot-goshuin tl-dot-station" aria-hidden="true" />
+      <div className="tl-card tl-card-goshuin tl-card-station">
+        <span className="tl-seal" aria-hidden="true">駅印</span>
+        <p className="tl-transit-body tl-goshuin-head">
+          <span className="tl-transit-icn" aria-hidden="true">🚉</span>
+          <span><b>BK2 · STATION</b> — stamp {n} of {STATION_ORDER.total} · book 2, the A6 notebook</span>
+        </p>
+        <ul className="tl-transit-steps tl-goshuin-steps">
+          {lines.map((st, i) => <li key={i}>{st.replace(/^Station stamp(?: #\d+)? — /, '')}</li>)}
+        </ul>
+      </div>
+    </li>
+  )
+}
+
 function GoshuinCard({ stop, lines }) {
   const n = GOSHUIN_ORDER.map[stop.day + '-' + stop.seq]
   const none = n === 0
@@ -84,7 +121,7 @@ function GoshuinCard({ stop, lines }) {
         <span className="tl-seal" aria-hidden="true">御朱印</span>
         <p className="tl-transit-body tl-goshuin-head">
           <span className="tl-transit-icn" aria-hidden="true">🖌</span>
-          <span><b>Goshuin</b> — {none ? 'no stamp tonight' : `stamp ${n} of ${GOSHUIN_ORDER.total}`}</span>
+          <span><b>BK1 · GOSHUIN</b> — {none ? 'no stamp tonight, leave book 1 at the hotel' : `stamp ${n} of ${GOSHUIN_ORDER.total} · book 1, the goshuincho`}</span>
         </p>
         <ul className="tl-transit-steps tl-goshuin-steps">
           {lines.map((st, i) => <li key={i}>{st}</li>)}
@@ -308,7 +345,9 @@ export default function Timeline({ meta, stops, flags, color, rating, dayCount, 
           const mkr = seqToMarker[s.seq]
           const prev = stops[si - 1]
           const leg = s.transit ? legMode(s.transit) : null
-          const gosh = splitGoshuin(s.notes)
+          const gosh0 = splitGoshuin(s.notes)
+          const stn = splitStation(gosh0.rest)
+          const gosh = { brush: gosh0.brush, rest: stn.rest }
           return (
           <React.Fragment key={s.seq}>
           {s.transit && (
@@ -387,6 +426,7 @@ export default function Timeline({ meta, stops, flags, color, rating, dayCount, 
             </div>
           </li>
           {gosh.brush && <GoshuinCard stop={s} lines={gosh.brush} />}
+          {stn.brush && <StationCard stop={s} lines={stn.brush} />}
           {(eatsByIdx[si] || []).map((e, i) => <EatCard key={'e-' + si + '-' + i} e={e} />)}
           </React.Fragment>
           )
