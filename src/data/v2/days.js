@@ -50,7 +50,7 @@ export const RATINGS = {
   15: { score: 8, word: 'First day of 2027', note: 'Hatsumode at Meiji Jingu at 11:00 through the forest approach, then lunch under Skytree and the deck at sunset (15:30 slot).', cost: [11000, 18000], costNote: 'meals + Skytree ¥6,200' },
   16: { score: 8, word: 'Once-a-year doors', note: 'The palace’s inner grounds open and the Imperial family appears on the balcony; then Ginza’s lucky-bag afternoon, the Marunouchi lights at dusk and the farewell dinner — all on foot.', cost: [5000, 11000],  costNote: 'meals' },
   17: { score: 8, word: 'Bought back',      note: 'The bonus day the 4-Jan flight bought — Hinoya denim in the Ameyoko arcade, Ueno lunch, then the Ginza line straight to five hours of hatsu-uri sales and Ginza Lion. No day trip, nothing to haul — you fly tomorrow at 14:25.', cost: [10000, 40000], costNote: 'meals + jeans (¥20–35k a pair); fukubukuro separate' },
-  18: { score: 7, word: 'Fly home',        note: 'Relaxed exit: breakfast, 10:00 checkout, car at 10:15, Narita T2 by noon — customs tax refund with the watches in hand before the 14:25 CX departure; Hyderabad 00:50.', cost: [2000, 4000],   costNote: 'breakfast + airport lunch' },
+  18: { score: 7, word: 'Fly home',        note: 'Early exit: breakfast 08:00, car at 09:00, Narita T2 ~10:15 — customs tax refund with the watches in hand before the 14:25 CX departure; Hyderabad 00:50.', cost: [2000, 4000],   costNote: 'breakfast + airport lunch' },
 }
 
 // level: 'alert' = act-by-date / can break the day · 'info' = good to know
