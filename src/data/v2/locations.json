@@ -477,12 +477,26 @@
       "lng": 139.7005,
       "type": "food",
       "costIncluded": false,
-      "notes": "",
+      "notes": "Easy pick: Shibuya Yokocho — 19 regional-food stalls on the ground floor of Miyashita Park, open late, walk-in, 4 min from Hachiko.",
       "transit": "Walk — everything from izakaya to Ichiran is within 5 min of the crossing."
     },
     {
       "day": 3,
       "seq": 17,
+      "time": "19:50",
+      "title": "🎲 OPTIONAL — Miyashita Park rooftop (after dinner)",
+      "place": "MIYASHITA PARK, 6-20-10 Jingumae, Shibuya",
+      "lat": 35.6623,
+      "lng": 139.702,
+      "type": "sight",
+      "costIncluded": null,
+      "notes": "Free rooftop park on top of the RAYARD mall (rooftop open to ~23:00). 20–30 min walk-through above the tracks, city lights; Shibuya Yokocho food alley is right below. Skip → straight to Shibuya Station.",
+      "blurb": "Shibuya's old street park rebuilt in 2020 as a 330 m-long rooftop over a mall and a food alley.",
+      "transit": "4 min north of Hachiko along the Yamanote tracks; up the escalators to the 4F rooftop. Back to Shibuya Station Ginza line 6 min."
+    },
+    {
+      "day": 3,
+      "seq": 18,
       "time": "20:30",
       "title": "Shibuya Station (Ginza line)",
       "place": "Shibuya Station (Ginza line)",
@@ -494,7 +508,7 @@
     },
     {
       "day": 3,
-      "seq": 18,
+      "seq": 19,
       "time": "21:05",
       "title": "Back at the hotel — night in",
       "place": "Comfort Hotel ERA Tokyo Higashi Kanda",
@@ -1294,6 +1308,20 @@
     {
       "day": 8,
       "seq": 13,
+      "time": "15:50",
+      "title": "🎲 OPTIONAL — Momotaro Jeans Kyoto (Shinmonzen-dori)",
+      "place": "MOMOTARO JEANS KYOTO, 256-2 Umemotocho, Shinmonzen-dori, Higashiyama",
+      "lat": 35.0063,
+      "lng": 135.7762,
+      "type": "shop",
+      "costIncluded": false,
+      "notes": "👖 Kojima-made selvedge in a renovated machiya. 11:00–19:00 (2024 listing — re-check 20 Dec). Ask for 14.7 oz, one-wash (OW): try Tight Tapered (closest to Levi's 511) vs their wide/relaxed straight. Stripe 出陣 'Going To Battle' pairs ~¥29,700; plain pockets a bit less. Tax-free (passport), •4905. Ask 裾上げ (hemming) — chain-stitch, often same visit. Staff line: リーバイス511みたいなスリムテーパードと、ワイドストレートを試着したいです。14.7オンス、ワンウォッシュで。 Skip → just finish the Shirakawa stroll.",
+      "blurb": "Momotaro is the Kojima (Okayama) label famous for slubby, high-contrast denim and the two painted 'Going To Battle' stripes on the back pockets.",
+      "transit": "From the Shirakawa canal bridge (Tatsumi-bashi), 3 min north-east to Shinmonzen-dori. Leave by 16:35 — 4 min to the Gion bus stop."
+    },
+    {
+      "day": 8,
+      "seq": 14,
       "time": "16:45",
       "title": "Gion bus stop (Higashioji-dori)",
       "place": "Gion bus stop (Higashioji-dori)",
@@ -1306,7 +1334,7 @@
     },
     {
       "day": 8,
-      "seq": 14,
+      "seq": 15,
       "time": "17:10",
       "title": "Kyoto Station — evening lights",
       "place": "Kyoto Station",
@@ -1319,7 +1347,7 @@
     },
     {
       "day": 8,
-      "seq": 15,
+      "seq": 16,
       "time": "17:15",
       "title": "Kyoto Station lights — staircase show + tree",
       "place": "Kyoto Station grand staircase",
@@ -1333,7 +1361,7 @@
     },
     {
       "day": 8,
-      "seq": 16,
+      "seq": 17,
       "time": "17:35",
       "title": "🎲 OPTIONAL — Yodobashi Kyoto: iPhone + Uniqlo, only if still unbought",
       "place": "Yodobashi Camera Multimedia Kyoto",
@@ -1346,7 +1374,7 @@
     },
     {
       "day": 8,
-      "seq": 17,
+      "seq": 18,
       "time": "18:30",
       "title": "Dinner — Kyoto Ramen Koji (Station 10F)",
       "place": "Kyoto Station, 10F Ramen Street",
@@ -1359,7 +1387,7 @@
     },
     {
       "day": 8,
-      "seq": 18,
+      "seq": 19,
       "time": "20:00",
       "title": "Hotel",
       "place": "Comfort Hotel ERA Kyoto Toji",
@@ -2591,25 +2619,39 @@
       "costIncluded": null,
       "notes": "🚉 Station stamp — JR Akihabara: ticket office at the Electric Town gate.",
       "blurb": "",
-      "transit": "7-min downhill walk from Kanda Myojin to the Electric Town gate. Yamanote / Keihin-Tohoku 1 stop north to Okachimachi, 2 min, ¥150 pp — Ameyoko starts at the exit."
+      "transit": "7-min downhill walk from Kanda Myojin to the Electric Town gate. With Yanaka: Yamanote / Keihin-Tohoku north to NIPPORI, 4 stops, ~8 min, ¥170 pp, west exit. Skipping Yanaka: 1 stop to Okachimachi, 2 min — Ameyoko starts at the exit."
     },
     {
       "day": 17,
       "seq": 4,
-      "time": "10:35",
+      "time": "10:30",
+      "title": "🎲 OPTIONAL — Yanaka: old-Tokyo lanes",
+      "place": "Yanaka Ginza (Yuyake Dandan steps), Yanaka 3-chome, Taito",
+      "lat": 35.7276,
+      "lng": 139.766,
+      "type": "sight",
+      "costIncluded": null,
+      "notes": "Pre-war Tokyo that survived the bombs: Yuyake Dandan steps → Yanaka Ginza shopping street → temple lanes → Yanaka Cemetery cherry avenue. Many small shops still CLOSED for New Year on 3 Jan — the lanes, temples and cats are the point. ~60 min. Skip → Hinoya at 10:35 as before.",
+      "blurb": "Yanaka is the shitamachi (old downtown) quarter of wooden houses, 70-odd temples and street cats that escaped both the 1923 quake fires and WWII bombing.",
+      "transit": "Nippori west exit → 3-min walk to the Yuyake Dandan steps, down into Yanaka Ginza."
+    },
+    {
+      "day": 17,
+      "seq": 5,
+      "time": "11:40",
       "title": "HINOYA — Japanese denim, Ameyoko",
       "place": "HINOYA Ameyoko, 6-10-14 Ueno",
       "lat": 35.7093,
       "lng": 139.7745,
       "type": "attraction",
       "costIncluded": false,
-      "notes": "Japanese-denim specialist inside the Ameyoko arcade: Samurai, Momotaro, Studio D’Artisan, Iron Heart, Pure Blue Japan + HINOYA’s own line. Hours 10:30–20:10 normally — 3 Jan hatsu-uri hours UNVERIFIED (re-check 20 Dec). Tax-free, free hemming while you wait (~20 min), card OK. Sizes run slim: try on; raw denim is bought snug. Hatsu-uri crowds — this is why it's first.",
+      "notes": "Japanese-denim specialist inside the Ameyoko arcade: Samurai, Momotaro, Studio D’Artisan, Iron Heart, Pure Blue Japan + HINOYA’s own line. Hours 10:30–20:10 normally — 3 Jan hatsu-uri hours UNVERIFIED (re-check 20 Dec). Tax-free, free hemming while you wait (~20 min), card OK. Sizes run slim: try on; raw denim is bought snug. Hatsu-uri crowds — this is why it's first. ⏰ 10:35 if Yanaka skipped; ~11:40 after Yanaka (shorter browse, lunch slides to ~12:40). NOTE: Momotaro appears dropped here from 30 Nov 2026 — buy Momotaro in Kyoto (D8).",
       "blurb": "Ameyoko is the market street under the Yamanote tracks; Hinoya is its 70-year-old denim shop and one of Tokyo’s deepest racks of Japanese selvedge.",
-      "transit": "Okachimachi north exit → under the tracks into the arcade, 3 min."
+      "transit": "From Yanaka: walk south through Yanaka Cemetery → Ueno Park → Ameyoko, ~25 min (or Nippori → Okachimachi, 3 stops). Without Yanaka: Okachimachi north exit → under the tracks, 3 min."
     },
     {
       "day": 17,
-      "seq": 5,
+      "seq": 6,
       "time": "12:30",
       "title": "Lunch — Ameyoko bites / Ecute Ueno",
       "place": "Ecute Ueno (inside JR Ueno Station)",
@@ -2623,7 +2665,7 @@
     },
     {
       "day": 17,
-      "seq": 6,
+      "seq": 7,
       "time": "13:30",
       "title": "Ueno Station (Ginza line)",
       "place": "Ueno Station",
@@ -2637,7 +2679,7 @@
     },
     {
       "day": 17,
-      "seq": 7,
+      "seq": 8,
       "time": "14:00",
       "title": "Ginza hatsu-uri sales",
       "place": "Ginza 4-chome crossing",
@@ -2651,7 +2693,7 @@
     },
     {
       "day": 17,
-      "seq": 8,
+      "seq": 9,
       "time": "19:00",
       "title": "Last-night dinner — Ginza Lion",
       "place": "Ginza Lion Beer Hall",
@@ -2665,7 +2707,7 @@
     },
     {
       "day": 17,
-      "seq": 9,
+      "seq": 10,
       "time": "20:45",
       "title": "Higashi-Ginza Station (Asakusa line)",
       "place": "Higashi-Ginza Station",
@@ -2679,7 +2721,7 @@
     },
     {
       "day": 17,
-      "seq": 10,
+      "seq": 11,
       "time": "21:10",
       "title": "Back at the hotel — pack tonight",
       "place": "Comfort Hotel ERA Tokyo Higashi Kanda",
