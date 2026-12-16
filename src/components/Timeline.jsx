@@ -312,6 +312,9 @@ export default function Timeline({ meta, stops, flags, color, rating, dayCount, 
           </span>
         </div>
         <h2>{meta.title}</h2>
+        {meta.wake && (
+          <p className="tl-wake">⏰ <b>{meta.wake === '—' ? 'No alarm' : `Wake ${meta.wake}`}</b>{meta.wakeNote ? ` · ${meta.wakeNote}` : ''}</p>
+        )}
       </div>
 
       <DayMeters rating={rating} />

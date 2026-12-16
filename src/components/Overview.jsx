@@ -45,6 +45,7 @@ export default function Overview({ days, stopsByDay, flags, cities, ratings, cit
                   <span className="ov-meta">
                     {d.date ? d.date + ' · ' : ''}
                     {d.route ? d.route + ' · ' : ''}
+                    {d.wake && d.wake !== '—' ? '⏰ ' + d.wake + ' · ' : ''}
                     {first}–{last} · {stops.length} stops
                   </span>
                 </span>
