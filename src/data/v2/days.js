@@ -58,7 +58,7 @@ export const RATINGS = {
 export const FLAGS = {
   1:  [
     { level: 'info',  text: 'TICKETED: CX672 HYD 02:05 → HKG → CX500 lands NRT T2 20:20 (PNR EC••••). Bags: 1×23 kg + 7 kg cabin each.' },
-    { level: 'alert', text: '🛬 ARRIVALS CHECKLIST (15 min, in order): immigration QR + landing STICKER in both passports → customs QR → phone on, WhatsApp the car operator "10 min" → down to B1: ¥30,000 from the Seven Bank ATM with Divyani\'s Niyo card + two Welcome Suicas from the red machine (¥6,000 each — covers the Fuji fare) → back up to the 1F arrivals gate, find the Tanwar name board.' },
+    { level: 'alert', text: '🛬 ARRIVALS CHECKLIST (15 min, in order): immigration QR + landing STICKER in both passports → customs QR → phone on, WhatsApp the car operator "10 min" → down to B1: ¥50,000 (one withdrawal) from the Seven Bank ATM with Divyani\'s Niyo card + two Welcome Suicas from the red machine (¥6,000 each — covers the Fuji fare) → back up to the 1F arrivals gate, find the Tanwar name board.' },
     { level: 'info',  text: '🚕 CAR BOOKED (Klook / Miu Tours, Alphard): driver at the T2 arrivals gate with a name board, waits 90 min from landing. Hotel ~23:00.' },
     { level: 'alert', text: '🏨 AT THE HOTEL, 10 min before sleep: (a) photo the landing stickers → Visit Japan Web → Tax-free shopping → register both. (b) Attach both Suica numbers (printed on the back of each card, JE…) to the 22-Dec and 23-Dec train tickets on the JR East site (Eki-net → Your Reservations).' },
     { level: 'info',  text: '📱 Tomorrow 16:20 = iPhone attempt #1 at Bic Camera AKIBA, 15 min from here. Daily 08:30 stock check on biccamera.com from then on.' },
