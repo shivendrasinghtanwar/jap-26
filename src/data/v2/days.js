@@ -64,10 +64,11 @@ export const FLAGS = {
     { level: 'info',  text: '🍙 DINNER = the hot meal on CX500 (~16:30 HK time) — eat all of it. Late snack: konbini by the hotel (🌱 her: ume/kombu onigiri, plain rice, fruit, chips — skip cup noodles & most sandwiches).' },
     { level: 'alert', text: '😴 LIGHTS OUT 23:45 · alarm 07:00. Too tired? Do the Suica-number linking on Day 2 evening — still 3 days of buffer.' },
     { level: 'alert', text: '🏨 AT THE HOTEL, 10 min before sleep: (a) photo the landing stickers → Visit Japan Web → Tax-free shopping → register both. (b) Attach both Suica numbers (printed on the back of each card, JE…) to the 22-Dec and 23-Dec train tickets on the JR East site (Eki-net → Your Reservations).' },
-    { level: 'info',  text: '📱 Tomorrow 16:20 = iPhone attempt #1 at Bic Camera AKIBA, 15 min from here. Daily 08:30 stock check on biccamera.com from then on.' },
+    { level: 'info',  text: '📱 Tomorrow 16:20 (🎲 optional) = iPhone attempt #1 at Bic Camera AKIBA, 15 min from here. Daily 08:30 stock check on biccamera.com from then on.' },
     { level: 'info',  text: '📲 Tonight on hotel Wi-Fi: GO taxi app verification · USJ app + MyDisney accounts ready (passes get scanned in the night before each park).' },
   ],
   2:  [
+    { level: 'alert', text: '🧘 EASY DAY: only SUMO is fixed. Senso-ji + Nakamise at a slow pace (rest at the hotel first if tired). Everything after that — Skytree base, Bic AKIBA iPhone try, Yodobashi, soba dinner — is 🎲 optional: do what you feel like.' },
     { level: 'alert', text: '🎫 NO SUICA FROM NARITA? Leave 08:50: 7-Eleven ATM ¥50,000 first → JR Asakusabashi machine → English → regular Suica ×2 (~¥2,000 cash each incl. ¥500 deposit). Queue/slow? Buy 2 paper tickets to Ryogoku (~¥150) and get the Suicas at Ryogoku after the show. Link both numbers tonight.' },
     { level: 'info',  text: 'SUMO BOOKED ✓ 10:00 — Japanticket #••3691 · show the QR email at the door.' },
     { level: 'info',  text: '🖌 BUY THE GOSHUINCHO at Senso-ji today (stamp office left of the main hall, ~¥2,000 cash incl. the first stamp). 10 stamp stops are mapped over the trip (11 stamps with the Okusha extra), ¥300–500 each, cash — the 🖌 line on each temple stop says where the office is.' },
