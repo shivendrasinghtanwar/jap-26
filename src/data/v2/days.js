@@ -36,7 +36,7 @@ export const RATINGS = {
   1:  { score: 8, word: 'Smooth landing',  note: 'CX500 lands Narita T2 at 20:20 (ticketed); private car ~90 min to the hotel. Grab Welcome Suica at T2 arrivals; an early night beats jet lag.', cost: [6000, 12000],  costNote: 'dinner + Suica load' },
   2:  { score: 8, word: 'Strong day',      note: 'Saturday — sumo show BOOKED (10:00 Ryogoku, SUMOLAND Express). The staged show over a silent stable visit was the right call: English intro, real ex-pros, photos with the wrestlers.', cost: [5000, 18000],  costNote: 'meals + optional Skytree decks; sumo ¥18,000 prepaid' },
   3:  { score: 9, word: 'Watches & blue hour', note: 'Both anniversary watches bought on a normal retail day — Seiko Museum, Dream Square, then Bic for hers — then the Scramble at street level and Shibuya Sky (BOOKED 16:40) as the city lights come on.', cost: [11000, 20000], costNote: 'meals; Shibuya Sky ¥6,800 prepaid; watch budget separate' },
-  4:  { score: 8, word: 'Park on a school day', note: 'Monday inside the Christmas event — busy, but nothing like the weekend. Rope-drop at 07:50 (posted open 09:00 but gates move early); Premier Access now ¥2–2.5k/ride — budget ~¥15k for Soaring + Anna&Elsa + Believe! seats.', cost: [31000, 41000], costNote: 'tickets ¥24,800 + transfer + park food' },
+  4:  { score: 8, word: 'Park on a school day', note: 'Monday inside the Christmas event — busy, but nothing like the weekend. Gate queue by 08:05 (posted open 09:00 but gates move early); Premier Access Frozen Journey → Soaring → Toy Story ≈ ¥14k for two — full plan in the Parks tab.', cost: [31000, 41000], costNote: 'tickets ¥24,800 + transfer + park food' },
   5:  { score: 9, word: 'Postcard day',    note: 'Late-December Fuji visibility is the best of the year; 398 steps to Chureito — dress for −5 °C.', cost: [5000, 11000],  costNote: 'meals' },
   6:  { score: 8, word: 'Sunrise to snow garden', note: 'Oishi Park at first light for Fuji, then the ride to Kanazawa — Kenrokuen’s yukitsuri at golden hour, Higashi Chaya after dark.', cost: [6000, 13000],  costNote: 'meals + Kenrokuen ¥640' },
   7:  { score: 9, word: 'Christmas Eve, done right', note: 'Crab breakfast at Omicho, Kiyomizu in kimono before the 16:50 sunset, tea at dusk, then Kyoto’s biggest lights, a depachika Christmas cake and a walk-in dinner on Teramachi — the Japanese Christmas Eve, no reservation. Zero slack till 17:30, then none needed.', cost: [36000, 55000], costNote: 'crab for two (¥5–12k) + cake ¥3k + dinner ¥6–8k' },
@@ -92,7 +92,7 @@ export const FLAGS = {
     { level: 'info',  text: 'Rope-drop Journey to the Center of the Earth → Nemo → Tower of Terror. Lunch 11:00 at Casbah (🌱 vegetable curry on the plant-based list).' },
     { level: 'info',  text: 'Fantasy Springs: no entry pass needed — walk in ~13:30, ride Frozen in the DPA window.' },
     { level: 'info',  text: '🎲 OPTIONAL: stay for Believe! Sea of Dreams 19:30 (free harbour spot from 18:30) → exit 20:05, hotel ~21:15. Default plan exits 17:30.' },
-    { level: 'info',  text: 'Tonight before bed: MyDisney account made, Klook tickets scanned into the app (camera, not screenshots).' },
+    { level: 'info',  text: 'Already done before flying: MyDisney account made, Klook tickets scanned into the app (camera, not screenshots).' },
   ],
   5:  [
     { level: 'info',  text: 'Best Fuji-visibility season. Lows −5 to −8 °C — thermals + kairo heat packs.' },
@@ -102,7 +102,7 @@ export const FLAGS = {
     { level: 'info',  text: '🌱 Her lunch: Plant Nation (11–20, fully plant-based). Hoto Fudou broth is meat — his only. SEIKOUKI dinner is NOT booked: reserve at check-in.' },
   ],
   6:  [
-    { level: 'alert', text: 'TOKYO STATION 11:00: collect the 24-Dec PAPER tickets at the JR EAST machine/counter (physical •4905 + 5-digit reservation no. + last 4 phone digits, no PIN). Kanazawa has no station stop tonight.' },
+    { level: 'alert', text: 'TOKYO STATION 11:00: collect the 24-Dec PAPER tickets at the JR EAST machine/counter (physical •4905 + reservation no. + PIN/phone digits — codes in the private PDF). If it fails or the bus is late, skip it → Kanazawa Stn machine on arrival 14:22, before the taxi.' },
     { level: 'alert', text: 'DAYLIGHT: sunset 16:42. Taxi from the station → 5-min bag drop at Forza → Oyama Shrine 14:40 (stamp office shuts 16:30, so it goes first) → castle-park walk → Kenrokuen 15:05–16:05 → Higashi Chaya 16:15. No December light-up exists.' },
     { level: 'info',  text: 'Sunrise 06:51 (not 07:45). Mizno shuttle only confirmed for afternoons — taxi to the 08:40 bus. Bus cancelled? Fujikyu local → Otsuki → JR express; change the Kagayaki seat free in Eki-net.' },
     { level: 'info',  text: 'Loop bus: Right Loop = Station → Hashiba → Kenrokuen → Korinbo → Katamachi. It stops ~18:00. ¥210 coins (Suica on Hokutetsu unconfirmed).' },

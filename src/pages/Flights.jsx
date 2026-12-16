@@ -123,7 +123,7 @@ export default function Flights() {
           <div className="fl2-todo-grid">
             <p className="fl2-todo"><i /> <span><b>Confirm e-tickets issued</b> — Goibibo said “to be issued”; check the ticket numbers landed.</span></p>
             <p className="fl2-todo"><i /> <span><b>Pick seats</b> on Cathay Manage Booking — left side out of HKG→NRT for the Fuji side.</span></p>
-            <p className="fl2-todo"><i /> <span><b>Extra 23 kg only if needed</b> — weigh bags on 2 Jan; pre-buying online ≈ ₹8–12k, airport ≈ double.</span></p>
+            <p className="fl2-todo"><i /> <span><b>No extra bag can be prepaid on this fare</b> — 23 kg each is the hard line; weigh both bags on 3 Jan.</span></p>
             <p className="fl2-todo"><i /> <span><b>DigiYatra</b> for the 02:05 HYD departure — add the boarding pass the night before.</span></p>
             <p className="fl2-todo"><i /> <span><b>Tax-free goods in cabin/hand</b> on 4 Jan — customs check at NRT T2 before bag drop; check-in closes 13:25.</span></p>
           </div>

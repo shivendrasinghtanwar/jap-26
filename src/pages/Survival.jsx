@@ -10,8 +10,8 @@ const BANDS = [
     en: 'BEFORE FLYING', jp: '出発前', wide: true,
     tiles: [
       {
-        kind: 'app', main: 'eSIM ×2', chips: [{ t: 'KLOOK · UBIGI' }], lab: 'DATA FOR JAPAN', mean: 'her: Klook 30 GB / 20 days ₹3,200 · him: Ubigi Unlimited 30 days on the new iPhone', key: true,
-        back: ['Klook: install on home Wi-Fi, keep the line OFF until landing', 'Ubigi: buy after the iPhone purchase — activates on first Japan connection', 'eSIM line: data roaming ON · Airtel line: OFF'],
+        kind: 'app', main: 'eSIM ×2', chips: [{ t: 'KLOOK · UBIGI' }], lab: 'DATA FOR JAPAN', mean: 'her: Klook (Docomo) 30 GB / 20 days · him: Ubigi 25 GB / 30 days on the S23, moves to the new iPhone', key: true,
+        back: ['Klook: open the QR link at HKG Wi-Fi on 18 Dec · never delete it', 'Ubigi: move to iPhone = delete on S23 (Wi-Fi) → app → Re-install my Ubigi eSIM', 'eSIM line: data roaming ON · Airtel line: OFF'],
       },
       {
         kind: 'app', main: 'Dual SIM', chips: [{ t: 'OTP SAFE' }], lab: 'THE SETTING', mean: 'data = eSIM · calls/SMS = Indian SIM', key: true,
@@ -200,7 +200,7 @@ const BANDS = [
     tiles: [
       {
         kind: 'app', main: 'eSIM', chips: [{ t: 'PRE-FLIGHT' }], lab: 'DATA', mean: 'Klook (her) · Ubigi (him)',
-        back: ['Klook 30 GB / 20 days ₹3,200', 'Ubigi Unlimited 30 days ≈ US$65', 'Airtel ₹128 roaming on both'],
+        back: ['Klook 30 GB / 20 days ₹3,269 (bought)', 'Ubigi 25 GB / 30 days US$32 (bought)', 'Airtel ₹128 roaming on both'],
       },
       {
         kind: 'app', main: 'Takkyubin', lab: 'BAG FORWARDING', mean: 'hotel ships your suitcase ahead',

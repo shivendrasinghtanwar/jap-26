@@ -62,7 +62,7 @@ const ITEMS = [
     link: 'https://www.eki-net.com/en/jreast-train-reservation/Top/Index' },
   { cat: 'Rail & transfers', jay: 'yes', kind: 'car', d: 23.4, date: '23 Dec', time: '08:40',
     from: 'Kawaguchiko Stn', to: 'Busta Shinjuku', name: 'Highway bus 1312 (Fujikyu)',
-    detail: 'BOOKED 30 Nov · Klook #••6839 · arr 10:25 · QR in Klook app · NO morning Fuji Excursion exists from Kawaguchiko (first is 14:08) — bus is the only direct option · Mizno shuttle 08:00 → station',
+    detail: 'BOOKED 30 Nov · Klook #••6839 · arr 10:25 · QR in Klook app · NO morning Fuji Excursion exists from Kawaguchiko (first is 14:08) — bus is the only direct option · Mizno morning shuttle UNCONFIRMED → book a taxi at the desk for ~08:15 unless Mizno confirms',
     platform: 'Klook', price: '₹2,442', inr: 2442, by: 'BOOKED ✓', rank: 0, done: true,
     link: 'https://www.klook.com' },
   { cat: 'Rail & transfers', jay: 'yes', kind: 'train', d: 23.5, date: '23 Dec', time: '11:48',
@@ -72,7 +72,7 @@ const ITEMS = [
     link: 'https://www.eki-net.com/en/jreast-train-reservation/Top/Index' },
   { cat: 'Rail & transfers', jay: 'yes', kind: 'train', d: 24.4, date: '24 Dec', time: '~09:50',
     from: 'Kanazawa', to: 'Kyoto', name: 'Tsurugi + Thunderbird',
-    detail: 'BOOKED 30 Nov · e5489 Res #••428 · Kagayaki 503 09:46 Car 9 10D+10E → Tsuruga (18-min transfer) → Thunderbird 16 Car 6 8A+8B (A = Lake Biwa window) → Kyoto 11:39 · ⚠ PAPER: collect at Kanazawa machine 23 Dec eve — needs physical Visa + 4-digit PIN',
+    detail: 'BOOKED 30 Nov · e5489 Res #••428 · Kagayaki 503 09:46 Car 9 10D+10E → Tsuruga (18-min transfer) → Thunderbird 16 Car 6 8A+8B (A = Lake Biwa window) → Kyoto 11:39 · ⚠ PAPER: try the Tokyo Station JR machine 23 Dec ~11:00 → if it fails, Kanazawa Stn machine on arrival 14:22 (before the taxi) · needs physical Visa •4905 + reservation no. + PIN (in the private PDF)',
     platform: 'e5489', price: '¥15,040 · ₹8,870', inr: 8870, by: 'BOOKED ✓', rank: 0, done: true,
     link: 'https://e5489.jr-odekake.net/e5489/cspc/CBTopMenuE' },
   { cat: 'Rail & transfers', jay: 'yes', kind: 'car', d: 18.9, date: '18 Dec', time: '21:15',
@@ -94,7 +94,7 @@ const ITEMS = [
   // ——— Parks & attractions ———
   { cat: 'Parks & attractions', jay: 'yes', kind: 'ticket', d: 21, date: '21 Dec', time: 'all day',
     place: 'Maihama, Tokyo', name: 'Tokyo DisneySea', sub: '1-Day Passport ×2',
-    detail: 'BOOKED 28 Nov · Klook #MJN•••• · link QRs into TDR app · ON THE DAY ~08:15 in app: DPA Soaring + Journey (+ Fantasy Springs standby pass) — sells out by ~09:30',
+    detail: 'BOOKED 28 Nov · Klook #MJN•••• · link QRs into TDR app BEFORE FLYING · gate queue by 08:05 · follow the Parks tab: DPA Frozen Journey → Soaring → Toy Story · Fantasy Springs walk-in',
     platform: 'Klook', price: '₹13,886', inr: 13886, by: 'BOOKED ✓', rank: 0, done: true,
     link: 'https://www.klook.com/en-IN/bookings' },
   { cat: 'Parks & attractions', jay: 'yes', kind: 'ticket', d: 28, date: '28 Dec', time: 'all day',
@@ -167,10 +167,10 @@ const ITEMS = [
     platform: 'official site', price: '~¥50,000 cash', inr: 29500, by: 'before flying', rank: 0,
     link: 'https://www.goniyo.com/' },
   { cat: 'Money & SIM', jay: 'no', kind: 'card', d: 1, date: 'before flying',
-    place: 'both phones', name: 'Japan eSIM', sub: '10–20 GB',
-    detail: 'Ubigi/Airalo · activate on landing',
-    platform: 'Airalo', price: '~₹1,000 each', inr: 2000, by: 'before flying', rank: 0,
-    link: 'https://www.airalo.com/japan-esim' },
+    place: 'both phones', name: 'Japan eSIM ×2', sub: 'her 30 GB · him 25 GB',
+    detail: 'BOUGHT 16 Dec ✓ · HER: Klook Sakura Mobile (Docomo) 30 GB / 20 days from 18 Dec — open the QR link at HKG airport Wi-Fi on 18 Dec, NEVER delete it (installs once) · HIM: Ubigi 25 GB / 30 days on the S23 — line OFF until Narita; after the iPhone buy: delete on S23 (on Wi-Fi) → Ubigi app on iPhone → Settings → Re-install my Ubigi eSIM · HKG transit = airport Wi-Fi',
+    platform: 'Klook / Ubigi', price: '₹3,269 + US$32', inr: 6070, by: 'ORDERED ✓', rank: 0, done: true,
+    link: 'https://www.klook.com/en-IN/bookings' },
 ]
 
 const NO_BOOKING = [
