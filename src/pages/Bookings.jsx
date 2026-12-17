@@ -57,7 +57,7 @@ const ITEMS = [
   // ——— Rail & transfers ———
   { cat: 'Rail & transfers', jay: 'yes', kind: 'train', d: 22.4, date: '22 Dec', time: '10:30',
     from: 'Shinjuku', to: 'Shimoyoshida', name: 'Fuji Excursion 15',
-    detail: 'BOOKED 30 Nov · Car 1 seats 12A+12B · arr 12:11 · TICKETLESS e-ticket — tap Suica at the gate (base fare ~¥2,480 pp from balance) · 09:30 was already sold out · free cancel to 21 Dec 21:00 JST',
+    detail: 'BOOKED 30 Nov · Car 1 seats 12A+12B · arr 12:11 · TICKETLESS e-ticket — ⚠ both Suica numbers (JE…) must be attached on Eki-net → Your Reservations first (night 1, same as the Kagayaki) · then tap Suica at the gate (base fare ~¥2,480 pp from balance) · 09:30 was already sold out · free cancel to 21 Dec 21:00 JST',
     platform: 'Eki-net', price: '¥3,240 + Suica', inr: 9800, by: 'BOOKED ✓', rank: 0, done: true,
     link: 'https://www.eki-net.com/en/jreast-train-reservation/Top/Index' },
   { cat: 'Rail & transfers', jay: 'yes', kind: 'car', d: 23.4, date: '23 Dec', time: '08:40',
