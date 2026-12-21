@@ -57,6 +57,7 @@ export const RATINGS = {
 // One SHORT point per entry — Timeline renders each day's flags as a single heads-up box.
 export const FLAGS = {
   1:  [
+    { level: 'info',  text: "📓 WHAT HAPPENED: landed fine, but NO Welcome Suica at Narita — got ¥50,000 cash from the ATM instead. Driver met us; hotel online check-in (aipass QR) worked at the self-check-in machine." },
     { level: 'info',  text: 'TICKETED: CX672 HYD 02:05 → HKG → CX500 lands NRT T2 20:20 (PNR EC••••). Bags: 1×23 kg + 7 kg cabin each.' },
     { level: 'alert', text: '✈ HYD TONIGHT (17→18 Dec, IST): at the airport by 23:15 · check-in counter closes 01:05 (give her Cathay membership no. at the counter — private PDF) · boarding ~01:20 · gate closes 01:45 · dep 02:05. HKG: CX500 boarding ~14:35, gate closes 15:05.' },
     { level: 'info',  text: '🔋 POWER BANKS: Spigen 20K ≈ 74 Wh + Zebronics 10K ≈ 37 Wh — both fine (<100 Wh). CABIN bag only, one in each bag · no using/charging them on board (Cathay/HK rule) · keep in seat pocket or under seat, not the overhead bin. Seat USB charges phones.' },
@@ -65,22 +66,23 @@ export const FLAGS = {
     { level: 'alert', text: '⏱ RUNNING LATE? Out of customs after 21:30 → buy only the 2 Suicas on B1 (try Visa •4905 first — the machine takes cards; cash if it rejects) and get cash tomorrow. After 21:45 → skip B1, go straight to the driver; Suica + cash tomorrow (Day 2).' },
     { level: 'info',  text: '🍙 DINNER = the hot meal on CX500 (~16:30 HK time) — eat all of it. Late snack: konbini by the hotel (🌱 her: ume/kombu onigiri, plain rice, fruit, chips — skip cup noodles & most sandwiches).' },
     { level: 'alert', text: '😴 LIGHTS OUT 23:45 · alarm 07:00. Too tired? Do the Suica-number linking on Day 2 evening — still 3 days of buffer.' },
-    { level: 'alert', text: '🏨 AT THE HOTEL, 10 min before sleep: (a) photo the landing stickers → Visit Japan Web → Tax-free shopping → register both. (b) Attach both Suica numbers (printed on the back of each card, JE…) to the 22-Dec and 23-Dec train tickets on the JR East site (Eki-net → Your Reservations).' },
-    { level: 'info',  text: '📱 Tomorrow 16:20 (🎲 optional) = iPhone attempt #1 at Bic Camera AKIBA, 15 min from here. Daily 08:30 stock check on biccamera.com from then on.' },
+    { level: 'alert', text: '🏨 AT THE HOTEL, 10 min before sleep: (a) photo the landing stickers → Visit Japan Web → Tax-free shopping → register both. (b) Attach both Suica numbers (printed on the back of each card, JE…) to the 23-Dec Kagayaki ticket (the 22-Dec Fuji ticket needs no link) on the JR East site (Eki-net → Your Reservations).' },
     { level: 'info',  text: '📲 Tonight on hotel Wi-Fi: GO taxi app verification · USJ app + MyDisney accounts ready (passes get scanned in the night before each park).' },
   ],
   2:  [
+    { level: 'info',  text: "📓 WHAT HAPPENED: bought 2 regular Suicas at JR Asakusabashi on the way to sumo. After Senso-ji we skipped Skytree and went straight to Akihabara → iPhone 18 Pro 512 BLACK bought at Bic Camera AKIBA, Apple list ¥254,800 (tax ¥23,163 back at Narita). Two days later Yodobashi Akiba had black, burgundy AND glacier 512 sold out — buying on the spot was right." },
     { level: 'alert', text: '🧘 EASY DAY: only SUMO is fixed. Senso-ji + Nakamise at a slow pace (rest at the hotel first if tired). Everything after that — Skytree base, Bic AKIBA iPhone try, Yodobashi, soba dinner — is 🎲 optional: do what you feel like.' },
     { level: 'alert', text: '🎫 NO SUICA FROM NARITA? Leave 08:50: 7-Eleven ATM ¥50,000 first → JR Asakusabashi machine → English → regular Suica ×2 (~¥2,000 cash each incl. ¥500 deposit). Queue/slow? Buy 2 paper tickets to Ryogoku (~¥150) and get the Suicas at Ryogoku after the show. Link both numbers tonight.' },
     { level: 'info',  text: 'SUMO BOOKED ✓ 10:00 — Japanticket #••3691 · show the QR email at the door.' },
     { level: 'info',  text: '🖌 BUY THE GOSHUINCHO at Senso-ji today (stamp office left of the main hall, ~¥2,000 cash incl. the first stamp). 10 stamp stops are mapped over the trip (11 stamps with the Okusha extra), ¥300–500 each, cash — the 🖌 line on each temple stop says where the office is.' },
     { level: 'info',  text: 'Eiko Bldg 2-3F, 1 min from JR Ryogoku EAST exit · doors 09:45.' },
     { level: 'info',  text: 'No refund on the day itself; cancel link lives in the email until then.' },
-    { level: 'alert', text: '📱 iPhone attempt #1 TONIGHT 16:20: Bic Camera AKIBA (Apple list price — Yodobashi is ~10% dearer, never buy the phone there). Board ◯ → tax-free counter, passport, •4905, refund to card later. ✗ → ask お取り寄せ.' },
+    { level: 'info',  text: '✅ iPhone DONE 19 Dec at Bic AKIBA — no more stock checks.' },
     { level: 'info',  text: 'Then Yodobashi-Akiba 17:00: Orient Star price check · UNIQLO 7F Heattech for Fuji · kairo. Dinner 17:45 — Matsuya last order 19:00 on Saturdays.' },
     { level: 'info',  text: '🌱 CoCo Ichibanya veg curry no longer exists — her fallback in Tokyo is T\'s Tantan inside Tokyo Station.' },
   ],
   3:  [
+    { level: 'info',  text: "📓 WHAT HAPPENED: Shibuya Sky ROOFTOP CLOSED (rain + snow) — indoor deck only. Seiko boutique (Dream Square) was OUT of SARJ011 → bought his SARJ011 + her Citizen at Bic Camera Shibuya Hachiko-guchi instead. HER anniversary watch = Seiko LUKIA automatic from Seiko Dream Square (replaces the Orient Star plan). UNIQLO + GU Ginza too. All tax-free." },
     { level: 'info',  text: 'Shibuya Sky BOOKED ✓ — 16:40–16:59 entry (#••99WE). PASSPORTS at the gate, no QR. Be on 14F by 16:35; late = reassigned.' },
     { level: 'info',  text: 'Order flipped: Hachiko + Scramble at 16:00 FIRST, then up for blue hour — sunset 16:32, city lights switch on while you are on the roof.' },
     { level: 'alert', text: 'The one hard time today: leave UNIQLO by 15:30 for the 15:40 Ginza line. Itoya and Nissan are the things to drop if the morning runs long.' },
@@ -88,11 +90,9 @@ export const FLAGS = {
     { level: 'info',  text: 'Call Bic ahead for the 100-piece Yukiakari.' },
     { level: 'alert', text: '💳 Every tax-free till: “credit card refund” → Visa •4905. Never cash, never mix.' },
     { level: 'info',  text: 'At Bic: confirm refund operator + register Cathay-miles link BEFORE paying.' },
-    { level: 'alert', text: '📱 iPhone: board ◯ = buy NOW, at the counter, passport out. NEVER prepay online pickup.' },
-    { level: 'info',  text: '📱 If ✗: ask お取り寄せ (store transfer) · next windows: Kyoto Stn D7–9 · Umeda D10 · Namba D12 · Ikebukuro D13.' },
-    { level: 'info',  text: '📱 Last resorts: Apple pickup order (no refund, −₹13k) → Black/Silver 512.' },
   ],
   4:  [
+    { level: 'info',  text: "📓 WHAT HAPPENED: at the gate 07:40 but stood in RAIN for over an hour; sun only came out in the evening. Lesson: check the morning forecast + carry konbini umbrellas (¥500–800)." },
     { level: 'info',  text: '🧺 Laundry #1 tonight (ERA 2F, ¥100 coins, ~90 min) — days 1–4 go clean into the Kyoto bags.' },
     { level: 'alert', text: '🎢 FULL GAME PLAN in the Parks tab. Gate queue by 08:05; at the scan STOP and buy DPA #1 Frozen Journey (¥2,500 pp) in the app before walking anywhere.' },
     { level: 'info',  text: 'DPA order: Frozen 08:15 → Soaring ~09:20 → Toy Story ~10:20 = ¥14,000/2. Needs 3-D Secure on •4905 → Indian SIM on.' },
@@ -102,11 +102,13 @@ export const FLAGS = {
     { level: 'info',  text: 'Already done before flying: MyDisney account made, Klook tickets scanned into the app (camera, not screenshots).' },
   ],
   5:  [
-    { level: 'info',  text: 'Best Fuji-visibility season. Lows −5 to −8 °C — thermals + kairo heat packs.' },
-    { level: 'alert', text: 'FRONT DESK 07:45: send the two big suitcases to ERA Kyoto by Yamato (arrive 23 Dec, hotel holds them). Carry only the cabin trolley + backpack for Fuji + Kanazawa.' },
-    { level: 'info',  text: 'After Chureito: 13:18 Fuji Excursion 93 (weekday express, small fee) — fallback 13:52 local. Leave the pagoda by 12:50.' },
-    { level: 'info',  text: 'Boat is CLOSED on Tuesdays — lakeside hour = ropeway (¥1,800) or shore path, done by 15:30, sunset 16:35.' },
-    { level: 'info',  text: '🌱 Her lunch: Plant Nation (11–20, fully plant-based). Hoto Fudou broth is meat — his only. SEIKOUKI dinner is NOT booked: reserve at check-in.' },
+    { level: 'info',  text: "📓 STATUS (21 Dec night): both big bags BOOKED with Yamato via the hotel's QR — drop at the ERA front desk 07:45, delivered to ERA Kyoto Toji on 23 Dec (hotel holds them). Carry only 2 wheeled cabins + laptop bag." },
+    { level: 'alert', text: "🚃 TRAINS: hotel 09:15 → JR Asakusabashi: TOP UP both Suicas to ¥3,500+ (cash) → Chuo-Sobu (yellow) direct to Shinjuku ~25 min → 特急 platforms → FUJI EXCURSION 15, 10:30, Car 1 12A+12B. NOTHING to pick up: the Eki-net ticket is express-fee-only (¥1,620 pp paid); the base fare ~¥2,480 pp comes off the Suica at the Shimoyoshida exit. No IC link needed for this train." },
+    { level: 'alert', text: "🧳 SHIMOYOSHIDA 12:11: grab coin lockers for the 2 cabins + laptop bag the moment you get off (they fill fast). Lockers full → take the gentler slope path beside the 398 steps, never drag up the main stairs. Steps may be icy after the snow." },
+    { level: 'info',  text: "🚃 After the pagoda → back to Shimoyoshida → Kawaguchiko (3 stops, ~15 min): 13:00 local (Suica only) · 13:18 Fuji Excursion 93 (Suica + small express fee at the window) · 13:52 local. Nothing pre-booked, nothing needed." },
+    { level: 'alert', text: "🏨 NEW ORDER: Kawaguchiko Stn → TAXI to Mizno (~10 min, ~¥1,500) → drop bags, book rooftop bath + SEIKOUKI dinner at the desk → THEN lakeside path / Kachi-kachi ropeway (¥1,800, last up ~16:00; boat closed Tuesdays) → lakeshore by 16:15 for sunset 16:36." },
+    { level: 'info',  text: "🌤 FORECAST (isfujivisible, 21 Dec 16:00): pagoda AND hotel are both on the NORTH (Kawaguchiko) side — Fuji VISIBLE 10/10 morning and afternoon, 0 mm rain, ~2 °C midday, below zero early. Recheck at 07:00. Carry umbrellas anyway." },
+    { level: 'info',  text: "Lows −5 to −8 °C — thermals + kairo heat packs." },
   ],
   6:  [
     { level: 'alert', text: 'TOKYO STATION 11:00: collect the 24-Dec PAPER tickets at the JR EAST machine/counter (physical •4905 + reservation no. + PIN/phone digits — codes in the private PDF). If it fails or the bus is late, skip it → Kanazawa Stn machine on arrival 14:22, before the taxi.' },
@@ -124,7 +126,6 @@ export const FLAGS = {
     { level: 'info',  text: 'Midnight mass 21:00, Kawaramachi Cathedral (6 min from Pontocho) — optional, confirm +81 75-231-4785. Check in at ERA Toji after.' },
   ],
   8:  [
-    { level: 'info',  text: '📱 iPhone unbought? 🎲 Yodobashi Kyoto 17:35 (5 min north of the station; Bic Kyoto CLOSED 2023). Buy only if sticker − 10% beats Apple ¥254,800.' },
     { level: 'info',  text: 'Order fixed: Sanjusangendo → Keihan to Gion → Kennin-ji → Hanamikoji. Board the SOUTHBOUND 206 at Gion (via Kiyomizu-michi), not the Kitaoji loop.' },
     { level: 'info',  text: 'Osaka evening hop was cut on purpose — early night after the 14-hour Christmas Eve.' },
     { level: 'info',  text: 'Optional: Kyoto Symphony Beethoven 9th, 19:00 Concert Hall, ¥3.5–6k (the 26th is sold out).' },
@@ -138,7 +139,7 @@ export const FLAGS = {
     { level: 'alert', text: 'Castle keep: TODAY is the last open day before the 28 Dec–1 Jan closure.' },
     { level: 'info',  text: '🧳 OPTIONAL with four cases: Kintetsu Toji is 1 min from the ERA door — 1 stop to Kyoto, ¥160, skips the 13-min walk.' },
     { level: 'info',  text: 'Bags to DEL style first (7-min walk from Osaka Stn, 10 min at the desk) → Loop line 10:25 → keep by 10:55. Nothing this morning is timed; the Special Rapid runs every 15 min.' },
-    { level: 'info',  text: 'Yodobashi Umeda (09:30–22:00): Seiko/Orient Star 10–25% off + points + tax refund.' },
+    { level: 'info',  text: '⌚ All watches already bought (SARJ011, Lukia, Citizen) — Yodobashi Umeda is browse-only now.' },
     { level: 'info',  text: '💳 Refund = card → Visa •4905 (standing rule).' },
   ],
   11: [
@@ -154,7 +155,6 @@ export const FLAGS = {
     { level: 'alert', text: 'FRONT DESK 09:15: Yamato the big bags → ERA Tokyo Higashi Kanda, delivery date 30 Dec, 14–16:00 (year-end needs the dated sticker). Keep 2 nights + NYE/teamLab outfits in the cabin bags.' },
     { level: 'info',  text: 'Hotel is in Fukushima-ku: Hanshin Fukushima → Osaka-Namba direct (6 min). Home via JR Shin-Imamiya → Loop line → Fukushima.' },
     { level: 'info',  text: '29 Dec = Kuromon osechi crush + tourist prices — two bites, lunch on Dotonbori (🌱 Pivot Base). Tsutenkaku needs a pre-booked timed slot (16:00).' },
-    { level: 'info',  text: '📱 🎲 Bic Camera Namba (Bic pricing) = iPhone window if still unbought, 10:00–21:00, 5 min from Dotonbori.' },
   ],
   13: [
     { level: 'alert', todo: true, text: '🎬 Doomsday tickets for 30 Dec open Mon 28 Dec 00:00 JST = Sun 27 Dec 20:30 IST — book a 13:30–14:15 字幕 show: Wald 9 Dolby Cinema (KINEZO) or TOHO Shinjuku Infinity Vision (vit).' },
@@ -164,7 +164,6 @@ export const FLAGS = {
     { level: 'info',  text: 'Movie first = bags to the ERA desk (10 min), then the TOEI SHINJUKU line from Bakuroyokoyama (5-min walk) direct to Shinjuku-sanchome — 14 min, Wald 9 is above exit C1. Door to door ~25 min, you are at the cinema ~13:00 for 13:30. Not JR.' },
     { level: 'info',  text: '👟 Converse ×2 tonight, one evening: White atelier (ON Cat Street, custom print — ask first if a print can finish today) 17:00 → Converse Store (Takeshita side, ready Made-in-Japan / ADDICT) by 18:45, closes 20:00. No print possible = buy ready. Nothing Converse on 3 Jan.' },
     { level: 'info',  text: '30 Dec year-end hours for both Converse stores + Mameya + Gyozaro: not published yet — re-check 20 Dec.' },
-    { level: 'info',  text: '📱 LAST tax-free iPhone window: Bic Camera Shinjuku East (3 min from Wald 9) — AFTER the show, 20 min, only if still unbought; it costs you Koffee Mameya.' },
   ],
   14: [
     { level: 'info',  text: 'teamLab BOOKED ✓ — QR appears after 00:00 on 31 Dec; screenshot it on hotel Wi-Fi.' },
@@ -196,6 +195,7 @@ export const FLAGS = {
   ],
   18: [
     { level: 'alert', text: 'T2 3F customs kiosk BEFORE bag drop — ALL tax-free goods + receipts physically on you.' },
+    { level: 'info',  text: '🧾 J-TaxRefund (on HIS passport): 5 purchases, ¥48,427 back → Visa •4905 (refund method set 21 Dec). Bic AKIBA iPhone · Seiko Dream Square Lukia · GU + UNIQLO Ginza · Bic Shibuya SARJ011 + Citizen. He must carry/show ALL of it, incl. her watches. Allow 30–45 min extra.' },
     { level: 'info',  text: 'GREEN = done in seconds · RED = show the goods · only then check the bags.' },
     { level: 'info',  text: '💳 All refunds → •4905, so NO cash-machine stops — the kiosk scan is the only step.' },
     { level: 'info',  text: '🚕 CAR BOOKED (Booking.com Taxis #••7507, Get-e people carrier, 5 bags): pickup 09:00 at the hotel door → Narita T2 ~10:15. Counter opens 11:40, closes 13:25. Driver details arrive 3 Jan.' },

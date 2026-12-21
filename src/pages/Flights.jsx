@@ -126,7 +126,6 @@ export default function Flights() {
             <p className="fl2-todo"><i /> <span><b>No extra bag can be prepaid on this fare</b> — 23 kg each is the hard line; weigh both bags on 3 Jan.</span></p>
             <p className="fl2-todo"><i /> <span><b>HYD times (IST)</b> — at the airport by 23:15 · counter closes 01:05 · boarding ~01:20 · gate closes 01:45. HKG: CX500 boarding ~14:35, gate closes 15:05.</span></p>
             <p className="fl2-todo"><i /> <span><b>Power banks</b> — Spigen ≈74 Wh + Zebronics ≈37 Wh: cabin only, one per bag, no use on board, seat pocket not overhead bin.</span></p>
-            <p className="fl2-todo"><i /> <span><b>DigiYatra</b> for the 02:05 HYD departure — add the boarding pass the night before.</span></p>
             <p className="fl2-todo"><i /> <span><b>Tax-free goods in cabin/hand</b> on 4 Jan — customs check at NRT T2 before bag drop; check-in closes 13:25.</span></p>
           </div>
         </section>
