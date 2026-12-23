@@ -920,7 +920,7 @@
       "lng": 136.6555,
       "type": "hotel",
       "costIncluded": null,
-      "notes": "Hand in the key. Big bags were shipped by Yamato and are already waiting at the Kyoto hotel. Tickets: each passport pouch holds 3 paper tickets — 乗車券 (base fare, whole trip) + 新幹線特急券 かがやき (Car 9) + 特急券 サンダーバード (Car 6). The 7th paper 領収書 is just the receipt — never put it in a gate. Money for the day ≈ ¥25,000 for two incl. kimono; carry ¥15,000 cash."
+      "notes": "Hand in the key. Big bags were shipped by Yamato and are already waiting at the Kyoto hotel. Tickets: each passport pouch holds 4 paper tickets — 乗車券 (fare) + 新幹線特急券 SUPER EXP (express fee, both trains) + 新幹線指定券 Kagayaki seat (Car 9) + 指定券 Thunderbird seat (Car 6). Divyani: 10-E + 8-A (windows), Shivendra: 10-D + 8-B. The big クレジットカード利用明細 is the card receipt — never into a gate. Money for the day ≈ ¥25,000 for two incl. kimono; carry ¥15,000 cash."
     },
     {
       "day": 7,
@@ -946,7 +946,7 @@
       "lng": 136.64773,
       "type": "transit",
       "costIncluded": null,
-      "notes": "Follow 新幹線 / Shinkansen signs. At the gate each person STACKS 乗車券 + かがやき and feeds BOTH into the slot together — TAKE BOTH BACK (needed again). Platform: find CAR 9 (numbers painted on the floor). Seats 10D + 10E. 40-min ride — eat the bakery food on board (normal on this train). Big bag: overhead, or behind the last row of the car. NO Suica tap on any train this morning. 🚉 Station stamp at the ticket office if time.",
+      "notes": "Follow 新幹線 / Shinkansen signs. At the gate each person stacks 3 tickets — 乗車券 + 新幹線特急券 + Kagayaki seat — and feeds them in together; TAKE ALL BACK (needed again). Platform: find CAR 9 (numbers painted on the floor). Seats 10D + 10E. 40-min ride — eat the bakery food on board (normal on this train). Big bag: overhead, or behind the last row of the car. NO Suica tap on any train this morning. 🚉 Station stamp at the ticket office if time.",
       "transit": "12-min walk from Omicho down Hyakumangoku-odori to Kanazawa Stn."
     },
     {
@@ -959,7 +959,7 @@
       "lng": 136.0757,
       "type": "transit",
       "costIncluded": null,
-      "notes": "Get off, follow サンダーバード / Thunderbird / 在来線 signs — TWO FLOORS DOWN through the 乗換改札 transfer gate. Feed ALL 3 tickets together: the gate keeps the Kagayaki ticket and RETURNS 2 — take them. Platform 33, Car 6, seats 8A + 8B (A side = Lake Biwa view ~20 min in). Walk straight there, no shopping. Gate rejects? Staff window right beside it. Kagayaki late and you miss it? The same tickets work on the next Thunderbird — show them at the gate.",
+      "notes": "Get off, follow サンダーバード / Thunderbird / 在来線 signs — TWO FLOORS DOWN to the 乗換改札 transfer gate. 4 tickets each = too many for the machine → use the STAFFED gate (有人改札, booth at the side), show all 4, take back 3. Platform 33, Car 6, seats 8A + 8B (A side = Lake Biwa view ~20 min in). Walk straight there, no shopping. Gate rejects? Staff window right beside it. Kagayaki late and you miss it? The same tickets work on the next Thunderbird — show them at the gate.",
       "transit": "Kagayaki 503 Kanazawa 09:46 → Tsuruga 10:26 · Thunderbird 16 Tsuruga 10:44 → Kyoto 11:39"
     },
     {
@@ -972,7 +972,7 @@
       "lng": 135.7608,
       "type": "transit",
       "costIncluded": null,
-      "notes": "Thunderbird 16 arrives 11:39. Feed your last 2 tickets (乗車券 + サンダーバード) into the exit gate — it keeps them; paper tickets done. If the train announced 米原 / Maibara (wind reroute, +30–60 min): taxi straight to the kimono shop and call Okamoto to say you are late.",
+      "notes": "Thunderbird 16 arrives 11:39. Feed 3 tickets (乗車券 + 特急券 + Thunderbird seat) into the exit gate — it keeps them; paper tickets done. If the train announced 米原 / Maibara (wind reroute, +30–60 min): taxi straight to the kimono shop and call Okamoto to say you are late.",
       "transit": "Kagayaki 503 Kanazawa 09:46 → Tsuruga 10:26 (Shinkansen platform 3F). TRANSFER: down two levels through the 乗換改札 transfer gate to the Thunderbird platform 33 on 1F — signed, 8 min needed, you have 18. Thunderbird 16 dep 10:44 → Kyoto 11:39. Miss it because 503 was late? Same ticket is honoured on the next Thunderbird — show both tickets at the transfer gate. Off the train in Kyoto: 10F Ramen Koji is up the escalators on the Karasuma (north) side."
     },
     {
