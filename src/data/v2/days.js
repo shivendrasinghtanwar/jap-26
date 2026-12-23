@@ -120,6 +120,9 @@ export const FLAGS = {
     { level: 'info',  text: "🌱 Show staff: 肉・魚・だし（かつお・煮干し）は食べられません = no meat, fish or dashi stock. Hoto, udon, soba, oden, miso soup = dashi traps." },
   ],
   6:  [
+    { level: 'info',  text: "🍔 DEPENDABLE CHAINS (her): CoCo Ichibanya — order ONLY the 'Vegetarian Curry' sauce (the 'vegetable curry' uses MEAT sauce) + veg/spinach/cheese toppings · ~¥1,000 · say 'bejitarian karē' and confirm · T's Tantan (Tokyo Stn GRANSTA, ECUTE Ueno, ECUTE Akihabara) — fully vegan, whole menu safe · ~¥1,200 · Komeda's Coffee — free morning toast with a drink until 11:00 · her: toast / ogura (red bean) / Shiro-Noir · avoid soups, ham, katsu · MOS Burger — Green Burger (teriyaki) is fully plant · not every branch has it · Starbucks / Doutor / Tully's / Excelsior — soy/oat milk + plain pastries, toast; Starbucks labels 'plant-based' · avoid sandwiches (ham/tuna) · Saizeriya — RISKY: margherita pizza, focaccia, plain salad only (arrabbiata has chicken+pork) · Gusto/family restaurants: skip for her (soups/sauces = meat/bonito) · Sushiro/Kura — her: kappa maki, natto maki, edamame, fries only · NO inari, miso soup, tamago, chawanmushi · Konbini — her: SHIO onigiri, plain bread, fruit, nuts, yogurt, soy milk · reject labels かつお / 魚介エキス / だし / 肉 · ume & kombu onigiri usually have bonito · Phrase card: 肉・魚・だし（かつお・煮干し）は食べられません" },
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — LUNCH 14:30 station: ① CoCo Ichibanya VEGETARIAN curry (not 'vegetable') ② Forus mall restaurant floor (washrooms) ③ station Starbucks/bakery · COFFEE 16:15: ① Sabo Yanagi-an, Higashi Chaya 2F (LO 16:30) ② Sway Coffee near Kenrokuen · DINNER: ① Marichou-K (Omicho↔Higashi Chaya) soy-milk veg ramen ~¥1,000, say no egg ② Ramen Taruzo, Katamachi 2F, plant-based miso ramen, opens 18/19:00 ③ Coil near Omicho rolls ¥1,280 (her: no tamagoyaki)" },
+    { level: 'info',  text: '📓 WHAT HAPPENED: Suicas moved into Apple Wallet → NEW card numbers → the Eki-net Kagayaki link died → got PAPER tickets at the Tokyo Stn ticket office. No time for the 24-Dec tickets → print them at the Kanazawa Stn machine on arrival. LESSON: a Wallet Suica has a different number from the plastic card.' },
     { level: 'alert', text: 'TOKYO STATION 11:00: collect the 24-Dec PAPER tickets at the JR EAST machine/counter (physical •4905 + reservation no. + PIN/phone digits — codes in the private PDF). If it fails or the bus is late, skip it → Kanazawa Stn machine on arrival 14:22, before the taxi.' },
     { level: 'alert', text: 'DAYLIGHT: sunset 16:42. Taxi from the station → 5-min bag drop at Forza → Oyama Shrine 14:40 (stamp office shuts 16:30, so it goes first) → castle-park walk → Kenrokuen 15:05–16:05 → Higashi Chaya 16:15. No December light-up exists.' },
     { level: 'info',  text: 'Sunrise 06:51 (not 07:45). Mizno shuttle only confirmed for afternoons — taxi to the 08:40 bus. Bus cancelled? Fujikyu local → Otsuki → JR express; change the Kagayaki seat free in Eki-net.' },
@@ -127,6 +130,7 @@ export const FLAGS = {
     { level: 'info',  text: '🌱 Her dinner: Aashirwad (076-262-2170). Oden pots are bonito dashi — his only. Ippudo has no plant-based here.' },
   ],
   7:  [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — BREAKFAST: ① station Starbucks ~07:00 ② Hyakubangai/Rinto bakery ③ Komeda if near · TRAIN FOOD: bakery bread + konbini SHIO onigiri only (no veg ekiben exists) · LUNCH Kiyomizu: ① Higashiyama Yasui vegan ramen ¥950 ② Waco Crepes (vegan options) · DINNER Kawaramachi: ① Chao Chao Gyoza vegan gyoza ② Kyoto Engine Ramen (2 vegan ramens, go before 18:00) ③ Mumokuteki Cafe Teramachi all-vegan (~¥1,800) / Takashimaya restaurant floor" },
     { level: 'info',  text: '🎄 EVENING = NO BOOKINGS: ROHM Illumination 18:00 (free, 2026 dates re-check 20 Dec) → Hankyu back → Christmas cake at Takashimaya B1 before 20:00 → walk-in dinner on Teramachi (🌱 AIN SOPH. Journey) → Pontocho lanterns → mass only if you feel like it.' },
     { level: 'alert', text: 'Arrival is 11:39 (Thunderbird 16). Lunch is on the train (buy at Kanazawa). Strong wind reroutes it via Maibara (+30–60 min): taxi straight to Okamoto, call them. No hotel drop today — bags go with you to the kimono shop (lockers) or Hachijo coin lockers.' },
     { level: 'info',  text: 'Tsuruga: down two levels through the transfer gate (8 min, you have 18). Missed it? Same ticket, next Thunderbird.' },
@@ -135,16 +139,19 @@ export const FLAGS = {
     { level: 'info',  text: 'Midnight mass 21:00, Kawaramachi Cathedral (6 min from Pontocho) — optional, confirm +81 75-231-4785. Check in at ERA Toji after.' },
   ],
   8:  [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — COFFEE/LUNCH Fushimi Inari: ① Vermillion Cafe 7 min from JR Inari (vegan muffins/avocado toast, kitchen to ~14:00) ② CoCo / station cafés back at Kyoto Stn · GION: ① Uno Yukiko Gion fully vegan soy-milk ramen 11–20:30 (tiny, queue) ② Kyoto Engine Ramen downtown · DINNER at the station lights: ① Uno Ramen, Kyoto Stn 10F Ramen Koji, fully vegan 11–22 (him: any shop there) ② MERCY Vegan Factory, Hachijo exit B1, 18–22 ③ station Starbucks/Komeda" },
     { level: 'info',  text: 'Order fixed: Sanjusangendo → Keihan to Gion → Kennin-ji → Hanamikoji. Board the SOUTHBOUND 206 at Gion (via Kiyomizu-michi), not the Kitaoji loop.' },
     { level: 'info',  text: 'Osaka evening hop was cut on purpose — early night after the 14-hour Christmas Eve.' },
     { level: 'info',  text: 'Optional: Kyoto Symphony Beethoven 9th, 19:00 Concert Hall, ¥3.5–6k (the 26th is sold out).' },
   ],
   9:  [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — LUNCH = Shigetsu 12:30 (booked) · COFFEE Arashiyama: ① Arabica by the bridge ② Musubi Cafe near Togetsukyo (mostly vegan, closes early) ③ Nakagawa Hatsumeido — ask for the VEGAN rice burger · DINNER near Toji/Station: ① MERCY Vegan Factory B1 Elite Inn 18–22 ② Uno Ramen Kyoto Stn 10F ③ Hachidori Table near Toji (plant-based snacks/coffee)" },
     { level: 'info',  text: '🧺 Laundry #2 at 17:00 (ERA Kyoto 1F, Suica ok) — before the evening queue; this load must last to 1 Jan.' },
     { level: 'alert', todo: true, text: 'BOOK BY 23 DEC: Shigetsu shojin lunch 12:45 inside Tenryu-ji — tenryuji.com / +81 75-882-9725 (09–17 JST, 3 days ahead for two).' },
     { level: 'info',  text: 'Order: Shigetsu 12:45 → bridge + Arabica 14:15 → bamboo grove 15:15 (crowds thin after 15:00). Monkey park dropped (closes 16:00).' },
   ],
   10: [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — LUNCH castle: ① Ramen Kiou Morinomiya (2 vegan ramens, go early, sells out) ② Plant-based Cafe Andpon (all vegan, 10 min, CHECK open Sun) ③ JO-TERRACE Starbucks + mall washroom · DINNER Umeda: ① Barefoot Curry LINKS UMEDA 8F (Yodobashi bldg) veg thali/dal, 11–23 ② Genmian, Umeda EST, all vegan 11–22 ③ BINDU Indian, Grand Front 7F" },
     { level: 'alert', text: 'Castle keep: TODAY is the last open day before the 28 Dec–1 Jan closure.' },
     { level: 'info',  text: '🧳 OPTIONAL with four cases: Kintetsu Toji is 1 min from the ERA door — 1 stop to Kyoto, ¥160, skips the 13-min walk.' },
     { level: 'info',  text: 'Bags to DEL style first (7-min walk from Osaka Stn, 10 min at the desk) → Loop line 10:25 → keep by 10:55. Nothing this morning is timed; the Special Rapid runs every 15 min.' },
@@ -152,6 +159,7 @@ export const FLAGS = {
     { level: 'info',  text: '💳 Refund = card → Visa •4905 (standing rule).' },
   ],
   11: [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — BREAKFAST 06:00: nothing seated is open → buy konbini bread/fruit/yogurt/shio onigiri the NIGHT BEFORE, eat at the hotel · IN PARK: green plant-based icon; Three Broomsticks veg stew is ~¥2,700 · CITYWALK after 19:45: ① MOS Burger — Green Burger (teriyaki, fully plant) ② Starbucks · skip McDonald's fries (beef fat)" },
     { level: 'alert', text: '🎢 FULL GAME PLAN in the Parks tab. Security queue by 07:05, gates ~07:45. At the scan: open the app → try for a FREE Nintendo World midday ticket, then walk to Flying Dinosaur (NOT Nintendo).' },
     { level: 'alert', text: 'EXIT IS 19:45, NOT 18:15 — Mario Kart 17:40 and Mine Cart 18:10 are inside the 17:40 Nintendo entry. Hotel ~20:30.' },
     { level: 'info',  text: 'Express covers Mario Kart · Mine Cart · Forbidden Journey · JAWS. Rope-drop order for the rest: Flying Dinosaur → Jurassic Park → Hollywood Dream (single rider).' },
@@ -160,12 +168,14 @@ export const FLAGS = {
     { level: 'info',  text: 'Night before: register both Studio Passes in the USJ app. Power-Up Band ¥4,900 only if the midday slot comes through.' },
   ],
   12: [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — BREAKFAST: ① Komeda JR Fukushima 2F from 07:00 (free morning toast with ogura) ② DEL style 7-Eleven · LUNCH Dotonbori: ① Pivot Base, Nakaza Kuidaore 1F, fully vegan 11:30–22:30 (vegan takoyaki) ② Spice Kingdom, Namba CITY 1F veg menu · DINNER: ① Shinsekai Paprika Shokudo Vegan, vegan kushikatsu ~¥1,000, 17:30–21 (check Instagram, closes randomly) ② Gyozaoh Dotonbori veg gyoza from 17:00 ③ Namba CITY/Parks restaurant floors · COFFEE: Starbucks/Doutor/Komeda inside Namba CITY (washrooms)" },
     { level: 'info',  text: '🧺 Laundry #3 after dinner (DEL style 4F/9F, Suica ok) — cabin-bag clothes only, the big bags are already in transit.' },
     { level: 'alert', text: 'FRONT DESK 09:15: Yamato the big bags → ERA Tokyo Higashi Kanda, delivery date 30 Dec, 14–16:00 (year-end needs the dated sticker). Keep 2 nights + NYE/teamLab outfits in the cabin bags.' },
     { level: 'info',  text: 'Hotel is in Fukushima-ku: Hanshin Fukushima → Osaka-Namba direct (6 min). Home via JR Shin-Imamiya → Loop line → Fukushima.' },
     { level: 'info',  text: '29 Dec = Kuromon osechi crush + tourist prices — two bites, lunch on Dotonbori (🌱 Pivot Base). Tsutenkaku needs a pre-booked timed slot (16:00).' },
   ],
   13: [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — LUNCH Tokyo Stn 12:00: ① T's Tantan GRANSTA, fully vegan (whole menu safe) ② Soranoiro Ramen Street, ask VEGAN shio/shoyu ③ CoCo VEGETARIAN curry · DINNER Harajuku: ① Kyushu Jangara Harajuku vegan ramen ~¥1,100, 10–22 ② Nataraj Omotesando Indian, vegan options, to 23:00 · Aloha Salads CLOSED 31 Dec–4 Jan" },
     { level: 'alert', todo: true, text: '🎬 Doomsday tickets for 30 Dec open Mon 28 Dec 00:00 JST = Sun 27 Dec 20:30 IST — book a 13:30–14:15 字幕 show: Wald 9 Dolby Cinema (KINEZO) or TOHO Shinjuku Infinity Vision (vit).' },
     { level: 'alert', text: 'NO IMAX for Doomsday in Japan — Dune 3 holds every IMAX screen. Ikebukuro dropped; Shinjuku is the venue.' },
     { level: 'info',  text: 'Register KINEZO (tjoy.jp) on hotel Wi-Fi during Tokyo leg 1 — geo-blocked from India. TOHO vit works from anywhere (guest checkout, English).' },
@@ -175,6 +185,7 @@ export const FLAGS = {
     { level: 'info',  text: '30 Dec year-end hours for both Converse stores + Mameya + Gyozaro: not published yet — re-check 20 Dec.' },
   ],
   14: [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — NYE — chains close EARLY (Gusto shut 16:00 last year) · LUNCH: ① T's Tantan ECUTE UENO inside JR gates, 7–23, fully vegan — most dependable stop ② Vegan Ramen UZU at teamLab (¥1,320+) · DINNER by 17:30: ① T's Tantan Ueno/Akihabara ② CoCo Hamamatsucho VEGETARIAN curry · konbini 24 h for midnight" },
     { level: 'info',  text: 'teamLab BOOKED ✓ — QR appears after 00:00 on 31 Dec; screenshot it on hotel Wi-Fi.' },
     { level: 'info',  text: 'Afternoon deliberately EMPTY — rest before midnight.' },
     { level: 'alert', text: 'NYE trains: Tokyo Metro and Toei run NO all-night service. Only JR runs through (Yamanote, Chuo-Sobu local). Route home = walk Hamamatsucho → Yamanote → Akihabara → Sobu to Bakurocho / taxi via GO app.' },
@@ -182,6 +193,7 @@ export const FLAGS = {
     { level: 'info',  text: '👖 Hinoya denim is in this arcade — it’s planned for 3 Jan (D17); today just locate it.' },
   ],
   15: [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — 1 JAN — most independents shut · BREAKFAST: Komeda/konbini near hotel · LUNCH + DINNER Solamachi (open from 1 Jan): ① Coconoha 4F veg menu + English menu ② food-fair stalls / CoCo · fallback dinner T's Tantan ECUTE Akihabara" },
     { level: 'info',  text: '🧺 Laundry #4 at 20:30 (ERA 2F) — last wash; fly home with one dirty day, not a week.' },
     { level: 'alert', text: '1 Jan: Uniqlo GINZA is CLOSED (its one day off). Takashimaya closed too. Bic Camera open 10:00 (🎲 "fukubako" lucky boxes, non-refundable, only if you want one). Konbini, chains, Skytree all open.' },
     { level: 'info',  text: 'Meiji Jingu at 11:00 = 1.5–2 h in the forest queue, done ~13:30 in daylight. Then lunch under Skytree and a 15:30 slot so you are on the deck for sunset 16:38. Early night.' },
@@ -189,6 +201,7 @@ export const FLAGS = {
     { level: 'info',  text: '🎲 Sumida Aquarium, inside Skytree Town, open 1 Jan, ¥2,500 pp — zero transit, skip freely.' },
   ],
   16: [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — LUNCH Tokyo Stn: ① T's Tantan GRANSTA ② Soranoiro vegan · GINZA: ① 2foods Ginza Loft vegan curry/omurice ~¥1,300 ② KOMEDA is □ Higashi-Ginza (Komeda's all-plant café, 7–22) ③ Kyushu Jangara Ginza vegan ramen · coffee: Starbucks/Tully's anywhere" },
     { level: 'info',  text: 'Nijubashi security line by 10:15 for the ~11:50 appearance (recent pattern 10:10 · 11:00 · 11:50 · 13:30 · 14:20; entry 09:30–14:10). The 2027 notice lands late Dec on kunaicho.go.jp — recheck on 30 Dec. An 08:15 start only adds 2 h of standing.' },
     { level: 'info',  text: 'Meiji Jingu hatsumode: before 09:00 or after 16:00 today — otherwise 1–3 h in the forest.' },
     { level: 'info',  text: 'Dept stores reopen today with lucky bags (Isetan, Mitsukoshi) — crowds from 10:00.' },
@@ -196,6 +209,7 @@ export const FLAGS = {
     { level: 'info',  text: '🎲 If Ginza is too much after 4 h of crowds: rest at the hotel 14:00–16:00 and come back just for the lights + dinner.' },
   ],
   17: [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — LUNCH Ueno: ① T's Tantan ECUTE UENO ② Guruatsu Vegetarian bento, Higashi-Ueno · DINNER Ginza: ① KOMEDA is □ ② Kyushu Jangara Ginza ③ 2foods Ginza Loft · treat: Ain Soph Ginza (¥1,800+)" },
     { level: 'info',  text: 'NO DAY TRIP — Tokyo day: Hinoya (Ameyoko) 10:35 → Ueno lunch → Ginza line → Ginza hatsu-uri 14:00–19:00 → Ginza Lion.' },
     { level: 'info',  text: '👖 Hinoya 10:30–20:10 normally; 3 Jan hatsu-uri hours UNVERIFIED — re-check 20 Dec. Raw denim: try on, buy snug, free hemming ~20 min.' },
     { level: 'info',  text: '👟 No Converse today — both stores were 30 Dec.' },
@@ -203,6 +217,7 @@ export const FLAGS = {
     { level: 'info',  text: 'Spend down the Welcome Suica at a konbini — the balance is not refundable.' },
   ],
   18: [
+    { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — BREAKFAST before 09:00: konbini / Komeda or Doutor near Bakuroyokoyama · NARITA T2: ① T's Tantan T2 4F before security (may have moved — check) ② N's Court (200+ seats, vegetarian tag) ③ Tully's T2" },
     { level: 'alert', text: 'T2 3F customs kiosk BEFORE bag drop — ALL tax-free goods + receipts physically on you.' },
     { level: 'info',  text: '🧾 J-TaxRefund (on HIS passport): 5 purchases, ¥48,427 back → Visa •4905 (refund method set 21 Dec). Bic AKIBA iPhone · Seiko Dream Square Lukia · GU + UNIQLO Ginza · Bic Shibuya SARJ011 + Citizen. He must carry/show ALL of it, incl. her watches. Allow 30–45 min extra.' },
     { level: 'info',  text: 'GREEN = done in seconds · RED = show the goods · only then check the bags.' },
