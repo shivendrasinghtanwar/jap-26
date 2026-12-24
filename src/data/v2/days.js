@@ -144,9 +144,10 @@ export const FLAGS = {
     { level: 'info',  text: 'Midnight mass 21:00, Kawaramachi Cathedral (6 min from Pontocho) — optional, confirm +81 75-231-4785. Check in at ERA Toji after.' },
   ],
   8:  [
+    { level: 'alert', text: "✅ RELAXED PLAN (agreed 24 Dec): 3 main places only — 08:00 hotel breakfast → 08:46 JR Nara line → Inari → 09:00 FUSHIMI INARI (stamp right of main hall, walk up to Yotsutsuji viewpoint ~40 min, back) → 11:30 taxi/GO to Gion → 12:00 lunch Uno Yukiko vegan ramen → 13:30 GION Hanamikoji + Shirakawa canal → 15:00 YASAKA SHRINE (stamp left of main hall) → 15:30–17:00 FREE → 17:00 GO taxi to Kyoto Station → 17:15 station lights (last night) + eki stamp → 18:30 Ramen Street 10F (her: Uno Ramen) → 19:30 hotel. Sanjusangendo, Kennin-ji, Momotaro Jeans = optional only." },
+    { level: 'alert', text: "☕ FREE-TIME OPTIONS 15:30–17:00 (all optional, near Yasaka): ⭐ Kagizen Yoshifusa — kuzukiri in black-sugar syrup, seated, fully plant-based, ~¥1,500 · Gion Tsujiri — matcha parfait/latte upstairs, queue, ~¥1,500 · Starbucks Ninenzaka — tatami rooms in a 100-year-old house, ~¥700 · Yasaka Kōshin-dō — colourful cloth-ball temple by the pagoda, free · Kamo River sunset ~16:40 from Shijo bridge, free" },
     { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — COFFEE/LUNCH Fushimi Inari: ① Vermillion Cafe 7 min from JR Inari (vegan muffins/avocado toast, kitchen to ~14:00) ② CoCo / station cafés back at Kyoto Stn · GION: ① Uno Yukiko Gion fully vegan soy-milk ramen 11–20:30 (tiny, queue) ② Kyoto Engine Ramen downtown · DINNER at the station lights: ① Uno Ramen, Kyoto Stn 10F Ramen Koji, fully vegan 11–22 (him: any shop there) ② MERCY Vegan Factory, Hachijo exit B1, 18–22 ③ station Starbucks/Komeda" },
-    { level: 'info',  text: 'Order fixed: Sanjusangendo → Keihan to Gion → Kennin-ji → Hanamikoji. Board the SOUTHBOUND 206 at Gion (via Kiyomizu-michi), not the Kitaoji loop.' },
-    { level: 'info',  text: 'Osaka evening hop was cut on purpose — early night after the 14-hour Christmas Eve.' },
+        { level: 'info',  text: 'Osaka evening hop was cut on purpose — early night after the 14-hour Christmas Eve.' },
     { level: 'info',  text: 'Optional: Kyoto Symphony Beethoven 9th, 19:00 Concert Hall, ¥3.5–6k (the 26th is sold out).' },
   ],
   9:  [
