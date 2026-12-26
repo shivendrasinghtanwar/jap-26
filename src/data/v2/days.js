@@ -162,6 +162,7 @@ export const FLAGS = {
     { level: 'alert', text: '🧳 CHALLENGE #1 — 2 big + 2 cabin + laptop: Kintetsu Toji → Kyoto (lifts) → JR Special Rapid from the END of the platform; full train? let it go. Osaka Stn → hotel = WALK (taxi won’t fit the bags).' },
     { level: 'info',  text: 'Must-do: ⭐ Osaka Castle (¥1,200 pp) · ⭐ Umeda Sky sunset 16:54 (¥2,000 pp, buy on the spot). Nap optional. Grand Front / station = anytime. Sleep by 21:30 — USJ breakfast 06:00.' },
     { level: 'info',  text: '⌚ Yodobashi cut — already done. 🎬 Doomsday: book Mon ~08:00 from a USJ queue, not at midnight.' },
+    { level: 'info',  text: '🥞 SWEETS: after dinner → FLIPPER’S Umeda EST soufflé pancakes (walk-in, Sun last order 21:30, 5 min from LINKS). Happy Pancake (Shiawase) = 2 h+ waits, book only via the DEL desk phone at bag drop. Hankyu Umeda B1 food hall = Japanese sweets (warabi mochi, dorayaki, matcha).' },
     { level: 'info',  text: '💳 Refund = card → Visa •4905 (standing rule).' },
   ],
   11: [
@@ -179,6 +180,7 @@ export const FLAGS = {
     { level: 'alert', text: 'FRONT DESK 09:15: Yamato the big bags → ERA Tokyo Higashi Kanda, delivery date 30 Dec, 14–16:00 (year-end needs the dated sticker). Keep 2 nights + NYE/teamLab outfits in the cabin bags.' },
     { level: 'info',  text: 'Hotel is in Fukushima-ku: Hanshin Fukushima → Osaka-Namba direct (6 min). Home via JR Shin-Imamiya → Loop line → Fukushima.' },
     { level: 'alert', text: '⛩ Katsuo-ji (Divyani’s pick) replaces Kuromon: out 09:30 after Yamato → Midosuji to Minoh-Kayano → bus/taxi → temple 10:30–11:30 → Midosuji straight to Namba. 29 Dec hours NOT confirmed — check that morning. Tsutenkaku now 🎲 optional.' },
+    { level: 'info',  text: '🍰 SWEETS in Namba: Rikuro Ojisan jiggly cheesecake (takeaway, ~¥1,000 whole) · Urth Caffe Namba Parks soufflé pancakes. Hours not checked.' },
   ],
   13: [
     { level: 'info',  text: "🍽 FOOD (her = no meat/fish/dashi; ¥1,000–1,500 pp; seated + washroom) — LUNCH Tokyo Stn 12:00: ① T's Tantan GRANSTA, fully vegan (whole menu safe) ② Soranoiro Ramen Street, ask VEGAN shio/shoyu ③ CoCo VEGETARIAN curry · DINNER Harajuku: ① Kyushu Jangara Harajuku vegan ramen ~¥1,100, 10–22 ② Nataraj Omotesando Indian, vegan options, to 23:00 · Aloha Salads CLOSED 31 Dec–4 Jan" },

@@ -1702,7 +1702,20 @@
     {
       "day": 10,
       "seq": 13,
-      "time": "19:15",
+      "time": "19:00",
+      "title": "🥞 OPTIONAL — FLIPPER’S Umeda EST (soufflé pancakes)",
+      "place": "FLIPPER'S Umeda EST",
+      "lat": 34.7046,
+      "lng": 135.497,
+      "type": "food",
+      "costIncluded": null,
+      "notes": "Walk-in, 11:00–23:00, Sunday last order 21:30. Famous wobbly “kiseki” soufflé pancakes (strawberry is the favourite). ~20 min cook time, short wait possible. Her: egg + dairy, no meat/fish. Alternative Shiawase no Pancake (Higashi-Umeda) has 2 h+ holiday waits and last order 19:15–19:40 — only if the DEL desk books it by phone (06-6313-8888) at the 10:20 bag drop.",
+      "transit": "5-min walk from LINKS UMEDA to Umeda EST (west side of Osaka Stn)."
+    },
+    {
+      "day": 10,
+      "seq": 14,
+      "time": "19:45",
       "title": "🏪 Konbini — USJ breakfast + kairo",
       "place": "7-Eleven near DEL style Shin-Umeda",
       "lat": 34.6999,
@@ -1713,8 +1726,8 @@
     },
     {
       "day": 10,
-      "seq": 14,
-      "time": "20:00",
+      "seq": 15,
+      "time": "20:15",
       "title": "Hotel — pack USJ bag · sleep by 21:30",
       "place": "DEL style Osaka Shin-Umeda by Daiwa Roynet",
       "lat": 34.70057,
@@ -1863,7 +1876,7 @@
       "lng": 135.5013,
       "type": "attraction",
       "costIncluded": null,
-      "notes": "Shinsaibashi shopping street is at 34.6739, 135.5012",
+      "notes": "Shinsaibashi shopping street is at 34.6739, 135.5012 🍰 SWEETS: Rikuro Ojisan jiggly cheesecake (Namba main shop, takeaway, ~¥1,000 whole — hours not checked) · Urth Caffe Namba Parks soufflé pancakes (~11–22, not confirmed).",
       "blurb": "Dotonbori is Osaka's neon-lit canalside entertainment district, famed for the Glico running-man sign and giant mechanical crab, with the Shinsaibashi shopping arcade running north.",
       "transit": "Bus/taxi back to Minoh-Kayano → Midosuji line straight to Namba, ~50 min, no change. Lunch on Dotonbori: Pivot Base (vegan takoyaki)."
     },
